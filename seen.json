@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/thtbee_/status/2124768084280103400",
-      "https://x.com/thtbee_/status/2124768084280103400"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/buildwithhassan/status/2124592847277965342",
-      "https://x.com/buildwithhassan/status/2124592847277965342"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bowmandown/what-it-really-costs-to-run-an-ai-agent-247-in-2027-the-server-bill-vs-the-model-bill-1li2",
-      "https://dev.to/bowmandown/what-it-really-costs-to-run-an-ai-agent-247-in-2027-the-server-bill-vs-the-model-bill-1li2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
-      "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/parallel-decisions-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/parallel-decisions-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/kimi-k3-1-pro-is-now-available-in-token-pass",
-      "https://vercel.com/changelog/kimi-k3-1-pro-is-now-available-in-token-pass"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/minimax-h3-image-and-highspeed-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/minimax-h3-image-and-highspeed-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zxpmail/after-ai-maxes-out-language-the-real-split-is-not-human-vs-machine-36h6",
-      "https://dev.to/zxpmail/after-ai-maxes-out-language-the-real-split-is-not-human-vs-machine-36h6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aiexplore369zoho/model-distillation-explained-a-bigger-model-wrote-420-questions-for-49-cents-and-three-small-4862",
-      "https://dev.to/aiexplore369zoho/model-distillation-explained-a-bigger-model-wrote-420-questions-for-49-cents-and-three-small-4862"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/henadz_453c70fee36bf148a4/apollo-clay-alternative-why-12mo-byok-live-google-search-grounding-beats-stale-b2b-databases-5bom",
-      "https://dev.to/henadz_453c70fee36bf148a4/apollo-clay-alternative-why-12mo-byok-live-google-search-grounding-beats-stale-b2b-databases-5bom"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tapixai/we-publish-every-llm-api-price-and-you-can-check-it-with-one-curl-33bm",
-      "https://dev.to/tapixai/we-publish-every-llm-api-price-and-you-can-check-it-with-one-curl-33bm",
-      "https://tapixai.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/abdullah_almania_be4b69d4/how-to-install-ollama-for-a-private-ai-on-your-pc-4dmc",
-      "https://dev.to/abdullah_almania_be4b69d4/how-to-install-ollama-for-a-private-ai-on-your-pc-4dmc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/free_ai_guides/status/2124820515617710290",
       "https://x.com/free_ai_guides/status/2124820515617710290"
     ],
@@ -3505,6 +3420,90 @@
     "keys": [
       "official:https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
       "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nateherk/status/2126717440440553716",
+      "https://x.com/nateherk/status/2126717440440553716"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/feresberbeche/prompt-injection-in-ai-incident-response-when-your-logs-talk-back-2hnk",
+      "https://dev.to/feresberbeche/prompt-injection-in-ai-incident-response-when-your-logs-talk-back-2hnk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
+      "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/internet-traffic-2026-us-election/",
+      "https://blog.cloudflare.com/internet-traffic-2026-us-election"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/priority-projects-now-in-public-beta",
+      "https://vercel.com/changelog/priority-projects-now-in-public-beta"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
+      "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/vercel-x",
+      "https://vercel.com/blog/vercel-x"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+      "https://blog.cloudflare.com/quad9-withdrawal-from-france"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/standard-build-billing-new-teams",
+      "https://vercel.com/changelog/standard-build-billing-new-teams"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion",
+      "https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
+      "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off"
     ],
     "alerted": false
   }
