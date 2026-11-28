@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.producthunt.com/products/mobile-agent-testers",
-      "https://producthunt.com/products/mobile-agent-testers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgDXQ3NCdyg/its-legit-devin-is-cognitions-autonomous-ai-software-engineer-not-just",
-      "https://threads.com/@meta.ai/post/DgDXQ3NCdyg/its-legit-devin-is-cognitions-autonomous-ai-software-engineer-not-just"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai8888uk/i-cancelled-6-ai-subscriptions-and-replaced-them-with-one-api-honest-30-day-notes-4ge5",
-      "https://dev.to/ai8888uk/i-cancelled-6-ai-subscriptions-and-replaced-them-with-one-api-honest-30-day-notes-4ge5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
-      "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "https://blog.cloudflare.com/internet-traffic-2026-us-election"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/priority-projects-now-in-public-beta",
       "https://vercel.com/changelog/priority-projects-now-in-public-beta"
     ],
@@ -3503,6 +3468,41 @@
     "keys": [
       "community:https://dev.to/shipcraftlabs/we-audited-266mo-in-common-developer-saas-bills-here-is-the-clean-open-source-docker-stack-5ic",
       "https://dev.to/shipcraftlabs/we-audited-266mo-in-common-developer-saas-bills-here-is-the-clean-open-source-docker-stack-5ic"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1",
+      "https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/amrithesh_dev/speed-over-accuracy-googles-deepcrossattention-slashes-latency-by-3x-heres-why-it-matters-45e3",
+      "https://dev.to/amrithesh_dev/speed-over-accuracy-googles-deepcrossattention-slashes-latency-by-3x-heres-why-it-matters-45e3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/phantera/i-priced-a-eu36000-sdr-the-real-bill-was-closer-to-eu66000-28j3",
+      "https://dev.to/phantera/i-priced-a-eu36000-sdr-the-real-bill-was-closer-to-eu66000-28j3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/woojinlim530/how-i-built-a-100-on-device-ai-reflection-journal-with-apples-foundation-models-framework-zero-29ef",
+      "https://dev.to/woojinlim530/how-i-built-a-100-on-device-ai-reflection-journal-with-apples-foundation-models-framework-zero-29ef"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c",
+      "https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c"
     ],
     "alerted": false
   }
