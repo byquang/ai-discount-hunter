@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@tech_elyra/post/DgClzWhmwTm/most-people-are-paying-monthly-for-ai-tools-they-could-run-for-free-on-their",
-      "https://threads.com/@tech_elyra/post/DgClzWhmwTm/most-people-are-paying-monthly-for-ai-tools-they-could-run-for-free-on-their"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/buildwithrajath/status/2124090048723427462",
       "https://x.com/buildwithrajath/status/2124090048723427462"
     ],
@@ -3506,6 +3499,13 @@
     "keys": [
       "community:https://dev.to/zait_dioses/instagram-blocked-my-scraper-in-one-request-so-i-stopped-scraping-instagram-500g",
       "https://dev.to/zait_dioses/instagram-blocked-my-scraper-in-one-request-so-i-stopped-scraping-instagram-500g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50678270",
+      "https://orion-launcher.com/en"
     ],
     "alerted": false
   }
