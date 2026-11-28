@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
-      "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/983719",
       "https://ozbargain.com.au/node/983719",
       "https://rolepath.com.au/"
@@ -3504,6 +3497,13 @@
     "keys": [
       "open-web:https://www.paleycenter.org/events/how-to-prompt-but-think-for-yourself",
       "https://paleycenter.org/events/how-to-prompt-but-think-for-yourself"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/984667",
+      "https://ozbargain.com.au/node/984667"
     ],
     "alerted": false
   }
