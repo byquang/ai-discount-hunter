@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/free_ai_guides/status/2124820515617710290",
-      "https://x.com/free_ai_guides/status/2124820515617710290"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@shakeuplearning/post/DgDxlIvFL5R/make-holiday-life-a-little-easier-get-ai-for-the-holidays-prompts-to-simplify",
-      "https://threads.com/@shakeuplearning/post/DgDxlIvFL5R/make-holiday-life-a-little-easier-get-ai-for-the-holidays-prompts-to-simplify"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai-ksk/z-image-turbo-four-second-generation-and-bilingual-text-that-actually-renders-7og",
-      "https://dev.to/ai-ksk/z-image-turbo-four-second-generation-and-bilingual-text-that-actually-renders-7og"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/ai-ksk/flux2-dev-a-32b-image-model-a-12gb-floor-and-a-48gb-reality-23i3",
       "https://dev.to/ai-ksk/flux2-dev-a-32b-image-model-a-12gb-floor-and-a-48gb-reality-23i3"
     ],
@@ -3504,6 +3483,27 @@
     "keys": [
       "official:https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
       "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50683217",
+      "https://proffer.codes/for-developers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50683085",
+      "https://moai.studio/SUMOMARKET"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50682866",
+      "https://lmwarden.com/leanprompt/audits"
     ],
     "alerted": false
   }
