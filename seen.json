@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/priority-projects-now-in-public-beta",
-      "https://vercel.com/changelog/priority-projects-now-in-public-beta"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
-      "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/vercel-x",
-      "https://vercel.com/blog/vercel-x"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-      "https://blog.cloudflare.com/quad9-withdrawal-from-france"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/standard-build-billing-new-teams",
-      "https://vercel.com/changelog/standard-build-billing-new-teams"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion",
-      "https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
-      "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50609394",
-      "https://news.ycombinator.com/item?id=50609394"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/thtbee_/status/2124768084280103400",
       "https://x.com/thtbee_/status/2124768084280103400"
     ],
@@ -3503,6 +3440,71 @@
     "keys": [
       "community:https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c",
       "https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ribbonpost.com/free/ai-tools",
+      "https://ribbonpost.com/free/ai-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://rushtechhub.com/use-cases/ai-coding-tools",
+      "https://rushtechhub.com/use-cases/ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://gadgetsnow.indiatimes.com/tech-news/snap-easy-lens-cli-brings-ai-coding-tools-to-snapchat-creation/articleshow/135980142.cms",
+      "https://gadgetsnow.indiatimes.com/tech-news/snap-easy-lens-cli-brings-ai-coding-tools-to-snapchat-creation/articleshow/135980142.cms"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.musicradar.com/live/news/black-friday-plugin-deals-2026-4",
+      "https://musicradar.com/live/news/black-friday-plugin-deals-2026-4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://wreg.com/news/business/ap-business/ap-necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending",
+      "https://wreg.com/news/business/ap-business/ap-necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/983719",
+      "https://ozbargain.com.au/node/983719",
+      "https://rolepath.com.au/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
+      "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/983682",
+      "https://ozbargain.com.au/node/983682",
+      "https://tomverse.app/pricing"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
+      "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026"
     ],
     "alerted": false
   }
