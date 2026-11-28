@@ -1,50 +1,6 @@
 [
   {
     "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "https://blog.cloudflare.com/phpaftershell-waf-protection"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/nginx2root/",
-      "https://blog.cloudflare.com/nginx2root"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/",
-      "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick",
-      "https://quick.aws.com/sn?offer_type=sp-quick-promo"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/",
-      "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/984667",
-      "https://ozbargain.com.au/node/984667",
-      "https://erla.app/black-friday"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "official:https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
       "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite"
     ],
@@ -3506,6 +3462,48 @@
     "keys": [
       "community:https://dev.to/lbase-novaapi/the-exact-fields-nine-coding-agents-ask-for-when-you-point-them-at-an-openai-compatible-gateway-mlf",
       "https://dev.to/lbase-novaapi/the-exact-fields-nine-coding-agents-ask-for-when-you-point-them-at-an-openai-compatible-gateway-mlf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.ncl.ac.uk/students/notices-and-events/events/event-items/durham-build-day",
+      "https://ncl.ac.uk/students/notices-and-events/events/event-items/durham-build-day"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=2JkPiDQC7iY",
+      "https://youtube.com/watch?v=2JkPiDQC7iY"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/alicialyttlejamaica/videos/comment-ai-life-and-join-me-on-our-free-ai-life-summit/956953110607985",
+      "https://facebook.com/alicialyttlejamaica/videos/comment-ai-life-and-join-me-on-our-free-ai-life-summit/956953110607985"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/elevenlabsio/videos/this-black-friday-get-access-to-more-the-year-of-more-is-here-a-creator-competit/1473388841391419",
+      "https://facebook.com/elevenlabsio/videos/this-black-friday-get-access-to-more-the-year-of-more-is-here-a-creator-competit/1473388841391419"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/theninjamarketer/videos/today-is-the-day-at-100-pm-et-im-going-live-to-show-you-how-to-take-advantage-of/2227304074816146",
+      "https://facebook.com/theninjamarketer/videos/today-is-the-day-at-100-pm-et-im-going-live-to-show-you-how-to-take-advantage-of/2227304074816146"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.paleycenter.org/events/how-to-prompt-but-think-for-yourself",
+      "https://paleycenter.org/events/how-to-prompt-but-think-for-yourself"
     ],
     "alerted": false
   }
