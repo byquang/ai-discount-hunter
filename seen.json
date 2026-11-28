@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@shakeuplearning/post/DgBMxkYlNQe/make-holiday-life-a-little-easier-get-ai-for-the-holidays-prompts-to-simplify",
-      "https://threads.com/@shakeuplearning/post/DgBMxkYlNQe/make-holiday-life-a-little-easier-get-ai-for-the-holidays-prompts-to-simplify"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50606386",
-      "https://plantsresearch.pro/chess-lab"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@tr_thanq.1503/post/Df_yiuUGiKN/em-nh%E1%BA%ADn-n%C3%A2ng-devin-ai-g%C3%B3i-max-plan-200-th%C3%A1ng-gi%C3%A1-c%E1%BB%B1c-k%E1%BB%B3-y%C3%AAu-th%C6%B0%C6%A1ngx%C3%A0i-%C4%91%C6%B0%E1%BB%A3c-c%C3%A1c-m",
-      "https://threads.com/@tr_thanq.1503/post/Df_yiuUGiKN/em-nh%E1%BA%ADn-n%C3%A2ng-devin-ai-g%C3%B3i-max-plan-200-th%C3%A1ng-gi%C3%A1-c%E1%BB%B1c-k%E1%BB%B3-y%C3%AAu-th%C6%B0%C6%A1ngx%C3%A0i-%C4%91%C6%B0%E1%BB%A3c-c%C3%A1c-m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@claudeyoudaily/post/DgAm_eRGsEn/breaking-i-made-in-my-first-month-as-a-virtual-assistant-claude-helped-me-find",
-      "https://threads.com/@claudeyoudaily/post/DgAm_eRGsEn/breaking-i-made-in-my-first-month-as-a-virtual-assistant-claude-helped-me-find"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/birmeya/status/2124576753817354311",
-      "https://x.com/birmeya/status/2124576753817354311"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/TechElyra/status/2124449838083547228",
-      "https://x.com/TechElyra/status/2124449838083547228"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@tech_elyra/post/DgClzWhmwTm/most-people-are-paying-monthly-for-ai-tools-they-could-run-for-free-on-their",
       "https://threads.com/@tech_elyra/post/DgClzWhmwTm/most-people-are-paying-monthly-for-ai-tools-they-could-run-for-free-on-their"
     ],
@@ -3506,6 +3464,48 @@
     "keys": [
       "open-web:https://www.facebook.com/medicalfuturist/videos/is-this-how-physicians-will-interact-with-their-ai-agents-in-the-future-i-just-c/1501497145133327",
       "https://facebook.com/medicalfuturist/videos/is-this-how-physicians-will-interact-with-their-ai-agents-in-the-future-i-just-c/1501497145133327"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/jacob_posel/status/2126437961419866598",
+      "https://x.com/jacob_posel/status/2126437961419866598"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dbsoul/my-morning-check-tried-again-90-seconds-later-on-4-of-the-7-mornings-that-needed-it-the-second-1ocn",
+      "https://dev.to/dbsoul/my-morning-check-tried-again-90-seconds-later-on-4-of-the-7-mornings-that-needed-it-the-second-1ocn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/codestilt/codestilt-120-4bai",
+      "https://dev.to/codestilt/codestilt-120-4bai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
+      "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tokenlean/dont-hardcode-llm-prices-a-nightly-price-check-job-for-your-agent-budget-14cb",
+      "https://dev.to/tokenlean/dont-hardcode-llm-prices-a-nightly-price-check-job-for-your-agent-budget-14cb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zait_dioses/instagram-blocked-my-scraper-in-one-request-so-i-stopped-scraping-instagram-500g",
+      "https://dev.to/zait_dioses/instagram-blocked-my-scraper-in-one-request-so-i-stopped-scraping-instagram-500g"
     ],
     "alerted": false
   }
