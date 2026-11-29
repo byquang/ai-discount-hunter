@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "reddit:1y2onwo",
-      "https://reddit.com/r/ClaudeAI/comments/1y2onwo/free_unused_200_api_credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "reddit:1y47iuv",
-      "https://reddit.com/r/vibecoding/comments/1y47iuv/claude_free_or_pro_for_short_coding_sessions"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/shiva_kannan_bb2a214af6c0/why-your-lovable-app-looks-done-at-80-and-then-burns-150-credits-adding-details-one-by-one-3nhb",
       "https://dev.to/shiva_kannan_bb2a214af6c0/why-your-lovable-app-looks-done-at-80-and-then-burns-150-credits-adding-details-one-by-one-3nhb"
     ],
@@ -3504,6 +3490,20 @@
     "keys": [
       "open-web:https://tech.yahoo.com/articles/why-dropped-samsung-notes-google-200710828.html",
       "https://tech.yahoo.com/articles/why-dropped-samsung-notes-google-200710828.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50690687",
+      "https://wideband.dev/app?promo=HACKERNEWS"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50690320",
+      "https://vetal.dev/xray"
     ],
     "alerted": false
   }
