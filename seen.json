@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/theunforgottenhaven/videos/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/4737409426535446",
-      "https://facebook.com/theunforgottenhaven/videos/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/4737409426535446"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://colab.research.google.com/drive/1ktf9wnAE8gfzk7RUdY12gsHVw65sHlFf",
-      "https://colab.research.google.com/drive/1ktf9wnAE8gfzk7RUdY12gsHVw65sHlFf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.aalto.fi/en/events/python-for-scientific-computing-24-26112026",
-      "https://aalto.fi/en/events/python-for-scientific-computing-24-26112026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://eweb.tei.org/eweb/DynamicPage.aspx?webcode=EventInfo&Reg_evt_key=af63a69f-1ece-46ab-869b-019497ae7b18",
-      "https://eweb.tei.org/eweb/DynamicPage.aspx?Reg_evt_key=af63a69f-1ece-46ab-869b-019497ae7b18&webcode=EventInfo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/theunforgottenhaven/posts/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/1583531740469591",
-      "https://facebook.com/theunforgottenhaven/posts/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/1583531740469591"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgD7OhKvUkZ",
-      "https://instagram.com/p/DgD7OhKvUkZ"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.isba.org/barnews/2026/11/dontmisstheseupcomingpracticetoolboxseriesseminars",
       "https://isba.org/barnews/2026/11/dontmisstheseupcomingpracticetoolboxseriesseminars"
     ],
@@ -3504,6 +3462,48 @@
     "keys": [
       "reddit:1y7s0do",
       "https://reddit.com/r/vibecoding/comments/1y7s0do/drop_your_vibecoded_app_here_38_free_lifetime"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/uehara/checking-new-mail-is-not-task-management-when-an-ai-handles-your-email-give-each-email-an-id-and-lgn",
+      "https://dev.to/uehara/checking-new-mail-is-not-task-management-when-an-ai-handles-your-email-give-each-email-an-id-and-lgn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shivaysinghrajput/your-ai-chats-are-about-to-be-auctioned-and-your-privacy-policy-wont-save-them-506k",
+      "https://dev.to/shivaysinghrajput/your-ai-chats-are-about-to-be-auctioned-and-your-privacy-policy-wont-save-them-506k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/proofforge_live/is-your-graphql-api-wide-open-a-10-minute-check-for-ai-built-apps-4j3c",
+      "https://dev.to/proofforge_live/is-your-graphql-api-wide-open-a-10-minute-check-for-ai-built-apps-4j3c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50684905",
+      "https://oreshkin-model-atlas.cybertest.workers.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
+      "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+      "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai"
     ],
     "alerted": false
   }
