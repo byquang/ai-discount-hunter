@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/paullovelace/gpt-62-sol-is-now-in-chatgpt-main-chat-and-free-users-are-still-waiting-4754",
-      "https://dev.to/paullovelace/gpt-62-sol-is-now-in-chatgpt-main-chat-and-free-users-are-still-waiting-4754"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aimarket24/where-to-sell-mcp-servers-in-2026-registry-github-or-marketplace-1nnm",
-      "https://dev.to/aimarket24/where-to-sell-mcp-servers-in-2026-registry-github-or-marketplace-1nnm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/markfulton/indie-hacker-revenue-in-2026-what-the-verified-data-says-about-small-ai-products-26pg",
-      "https://dev.to/markfulton/indie-hacker-revenue-in-2026-what-the-verified-data-says-about-small-ai-products-26pg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50625761",
-      "https://news.ycombinator.com/item?id=50625761"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/9falcons/how-to-choose-your-first-ai-automation-workflow-in-2027-3gk4",
       "https://dev.to/9falcons/how-to-choose-your-first-ai-automation-workflow-in-2027-3gk4"
     ],
@@ -3504,6 +3476,34 @@
     "keys": [
       "community:https://dev.to/sonia_bobrik_1939cdddd79d/the-quiet-shift-why-your-architecture-now-matters-more-than-your-model-40hi",
       "https://dev.to/sonia_bobrik_1939cdddd79d/the-quiet-shift-why-your-architecture-now-matters-more-than-your-model-40hi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83",
+      "https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techleadsclub/build-a-signal-based-outbound-experiment-with-ai-cold-outreach-4ig3",
+      "https://dev.to/techleadsclub/build-a-signal-based-outbound-experiment-with-ai-cold-outreach-4ig3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/proofforge_live/buying-an-ai-built-app-what-a-security-check-can-and-cannot-tell-you-530p",
+      "https://dev.to/proofforge_live/buying-an-ai-built-app-what-a-security-check-can-and-cannot-tell-you-530p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cynora/hybrid-search-in-postgres-vs-bm25-vectors-with-rrf-measured-on-300-scifact-queries-4cl",
+      "https://dev.to/cynora/hybrid-search-in-postgres-vs-bm25-vectors-with-rrf-measured-on-300-scifact-queries-4cl"
     ],
     "alerted": false
   }
