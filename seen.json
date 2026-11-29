@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/dnaiacademy/rules-or-llms-for-purchase-requests-designing-a-control-flow-for-small-businesses-53ce",
-      "https://dev.to/dnaiacademy/rules-or-llms-for-purchase-requests-designing-a-control-flow-for-small-businesses-53ce"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/isabelle_dubuis_d858453d7/ai-ad-disclosure-is-not-claim-proof-a-two-ledger-launch-checklist-4d4c",
-      "https://dev.to/isabelle_dubuis_d858453d7/ai-ad-disclosure-is-not-claim-proof-a-two-ledger-launch-checklist-4d4c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofai/how-to-check-your-thesis-or-dissertation-for-ai-before-submission-india-2je5",
-      "https://dev.to/proofai/how-to-check-your-thesis-or-dissertation-for-ai-before-submission-india-2je5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shawdaimarie/epistemic-honesty-in-formal-verification-guarding-against-reward-hacking-and-spec-gaps-5gng",
-      "https://dev.to/shawdaimarie/epistemic-honesty-in-formal-verification-guarding-against-reward-hacking-and-spec-gaps-5gng"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
-      "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/",
-      "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/undefinedKi/status/2124968257912512698",
       "https://x.com/undefinedKi/status/2124968257912512698"
     ],
@@ -3504,6 +3462,48 @@
     "keys": [
       "community:https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae",
       "https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/TryMapleAI/status/2126716908216926312",
+      "https://x.com/TryMapleAI/status/2126716908216926312"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alirezaai/freedom-of-social-media-or-a-tool-for-harassment-and-abuse-o0m",
+      "https://dev.to/alirezaai/freedom-of-social-media-or-a-tool-for-harassment-and-abuse-o0m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co",
+      "https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/moonya_ai_84a1d03cbdd2aff/he-says-his-app-makes-200k-a-year-from-short-videos-the-five-step-model-you-can-copy-20ap",
+      "https://dev.to/moonya_ai_84a1d03cbdd2aff/he-says-his-app-makes-200k-a-year-from-short-videos-the-five-step-model-you-can-copy-20ap"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chartslibraryui/data-visualization-in-the-age-of-ai-when-anyone-can-make-a-chart-trust-is-the-hard-part-59kn",
+      "https://dev.to/chartslibraryui/data-visualization-in-the-age-of-ai-when-anyone-can-make-a-chart-trust-is-the-hard-part-59kn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c",
+      "https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c"
     ],
     "alerted": false
   }
