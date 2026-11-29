@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "hn:50618910",
-      "https://news.ycombinator.com/item?id=50618910"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.facebook.com/theunforgottenhaven/videos/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/4737409426535446",
       "https://facebook.com/theunforgottenhaven/videos/its-the-gobble-till-you-wobble-turkey-shuffle-update-as-always-we-have-been-bles/4737409426535446"
     ],
@@ -3504,6 +3497,13 @@
     "keys": [
       "community:https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3",
       "https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "reddit:1y7s0do",
+      "https://reddit.com/r/vibecoding/comments/1y7s0do/drop_your_vibecoded_app_here_38_free_lifetime"
     ],
     "alerted": false
   }
