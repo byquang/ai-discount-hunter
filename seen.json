@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/shiva_kannan_bb2a214af6c0/why-your-lovable-app-looks-done-at-80-and-then-burns-150-credits-adding-details-one-by-one-3nhb",
-      "https://dev.to/shiva_kannan_bb2a214af6c0/why-your-lovable-app-looks-done-at-80-and-then-burns-150-credits-adding-details-one-by-one-3nhb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/felipe0liveira/agents-are-getting-their-own-sandboxes-gateways-and-factories-pa6",
-      "https://dev.to/felipe0liveira/agents-are-getting-their-own-sandboxes-gateways-and-factories-pa6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/frankchu/perplexity-fell-014-nats-when-i-trained-on-75-code-295f",
-      "https://dev.to/frankchu/perplexity-fell-014-nats-when-i-trained-on-75-code-295f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/frankchu/64-of-agent-spend-went-to-failed-runs-i-re-ran-the-data-k5p",
       "https://dev.to/frankchu/64-of-agent-spend-went-to-failed-runs-i-re-ran-the-data-k5p"
     ],
@@ -3504,6 +3483,27 @@
     "keys": [
       "hn:50690320",
       "https://vetal.dev/xray"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/contentplane/we-built-an-ai-presentation-maker-that-turns-a-sentence-into-a-designed-deck-3flh",
+      "https://dev.to/contentplane/we-built-an-ai-presentation-maker-that-turns-a-sentence-into-a-designed-deck-3flh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4",
+      "https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb",
+      "https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb"
     ],
     "alerted": false
   }
