@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "hn:50627633",
-      "https://aisma.ai/developers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50627625",
       "https://ribbonarchitect.com/"
     ],
@@ -3504,6 +3497,13 @@
     "keys": [
       "community:https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l",
       "https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b",
+      "https://semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b"
     ],
     "alerted": false
   }
