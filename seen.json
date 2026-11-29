@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "hn:50614327",
-      "https://codeyam.com/apps/cadyam"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50612033",
-      "https://blobbyapp.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50611887",
-      "https://top10q.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
-      "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50617240",
-      "https://certnudge.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50612762",
-      "https://securevibe-dev.vercel.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50611402",
-      "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50619761",
-      "https://github.com/hendrikdemir/budget"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50618910",
       "https://news.ycombinator.com/item?id=50618910"
     ],
@@ -3504,6 +3441,69 @@
     "keys": [
       "open-web:https://www.instagram.com/p/Df4JKH6lF-t",
       "https://instagram.com/p/Df4JKH6lF-t"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Sabrina_Ramonov/status/2126733008329965832",
+      "https://x.com/Sabrina_Ramonov/status/2126733008329965832"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/noahkagan/status/2126304120441110665",
+      "https://x.com/noahkagan/status/2126304120441110665"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@thetripathi58/video/DgRMUnqudZV/video-cap-cut-pro-users-dreamina-just-unlocked-perks-sign-in-and-claim-up-to-free",
+      "https://threads.com/@thetripathi58/video/DgRMUnqudZV/video-cap-cut-pro-users-dreamina-just-unlocked-perks-sign-in-and-claim-up-to-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/itsalexvacca/status/2126714525139567047",
+      "https://x.com/itsalexvacca/status/2126714525139567047"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh",
+      "https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thasha/part-40-quality-cost-or-latency-which-wins-46jh",
+      "https://dev.to/thasha/part-40-quality-cost-or-latency-which-wins-46jh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/oliveiratc/31-verifiable-apis-for-ai-agents-with-zero-signup-http-x402-v2-33-tool-mcp-server-credit-card-909",
+      "https://dev.to/oliveiratc/31-verifiable-apis-for-ai-agents-with-zero-signup-http-x402-v2-33-tool-mcp-server-credit-card-909"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/weiyi_wang_5fbdb721f38016/i-shipped-12-indie-ai-e-commerce-micro-products-chrome-extension-8-apify-actors-2-rapidapi-59o7",
+      "https://dev.to/weiyi_wang_5fbdb721f38016/i-shipped-12-indie-ai-e-commerce-micro-products-chrome-extension-8-apify-actors-2-rapidapi-59o7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3",
+      "https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3"
     ],
     "alerted": false
   }
