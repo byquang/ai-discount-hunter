@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/frankchu/64-of-agent-spend-went-to-failed-runs-i-re-ran-the-data-k5p",
-      "https://dev.to/frankchu/64-of-agent-spend-went-to-failed-runs-i-re-ran-the-data-k5p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/giulianaolmos/a-daily-job-finder-with-n8n-tavily-and-openai-4m4i",
-      "https://dev.to/giulianaolmos/a-daily-job-finder-with-n8n-tavily-and-openai-4m4i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50628249",
-      "https://usestorypass.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "hn:50627633",
       "https://aisma.ai/developers"
     ],
@@ -3504,6 +3483,27 @@
     "keys": [
       "community:https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb",
       "https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aiworkflowlab/how-to-set-up-an-ai-art-shop-in-a-day-shopify-systemeio-14m8",
+      "https://dev.to/aiworkflowlab/how-to-set-up-an-ai-art-shop-in-a-day-shopify-systemeio-14m8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ehsan_rabbani_ac42a9d8606/i-tracked-which-ai-subscriptions-actually-paid-for-themselves-in-30-days-5798",
+      "https://dev.to/ehsan_rabbani_ac42a9d8606/i-tracked-which-ai-subscriptions-actually-paid-for-themselves-in-30-days-5798"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l",
+      "https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l"
     ],
     "alerted": false
   }
