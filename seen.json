@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/OrangeDigitalCenterLB/posts/entrepreneurs-finish-the-year-with-new-skills-for-your-business-applications-are/1140554452063867",
-      "https://facebook.com/OrangeDigitalCenterLB/posts/entrepreneurs-finish-the-year-with-new-skills-for-your-business-applications-are/1140554452063867"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.instagram.com/p/Dfi1VcLy_Fh",
       "https://instagram.com/p/Dfi1VcLy_Fh"
     ],
@@ -3504,6 +3497,13 @@
     "keys": [
       "community:https://dev.to/argentic/i-wrote-a-benchmark-my-own-product-lost-a-row-and-i-pulled-two-comparisons-2lab",
       "https://dev.to/argentic/i-wrote-a-benchmark-my-own-product-lost-a-row-and-i-pulled-two-comparisons-2lab"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "reddit:1y8ak4e",
+      "https://reddit.com/r/ClaudeAI/comments/1y8ak4e/how_do_extra_credit_works_10_dollars_gone_in_just"
     ],
     "alerted": false
   }
