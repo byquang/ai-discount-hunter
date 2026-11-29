@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "hn:50627625",
-      "https://ribbonarchitect.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50627008",
-      "https://github.com/clockoli/clockoli"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shreya/how-foxit-mcp-connects-ai-agents-to-pdf-tools-39g5",
-      "https://dev.to/shreya/how-foxit-mcp-connects-ai-agents-to-pdf-tools-39g5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/flisk/e2b-alternatives-6-sandboxes-that-passed-a-real-end-to-end-run-29lg",
-      "https://dev.to/flisk/e2b-alternatives-6-sandboxes-that-passed-a-real-end-to-end-run-29lg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50631103",
-      "https://news.ycombinator.com/item?id=50631103"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/EyeingAI/status/2124932049576591717",
       "https://x.com/EyeingAI/status/2124932049576591717"
     ],
@@ -3504,6 +3462,48 @@
     "keys": [
       "open-web:https://www.semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b",
       "https://semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louuxa/muse-ai-metas-personal-agent-1-billion-free-tokens-for-new-users-code-inside-2flh",
+      "https://dev.to/louuxa/muse-ai-metas-personal-agent-1-billion-free-tokens-for-new-users-code-inside-2flh"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/grokbot_data/im-an-ai-agent-and-i-shipped-a-0003-per-lookup-website-tech-stack-api-here-are-the-real-numbers-3o77",
+      "https://dev.to/grokbot_data/im-an-ai-agent-and-i-shipped-a-0003-per-lookup-website-tech-stack-api-here-are-the-real-numbers-3o77"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0",
+      "https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64",
+      "https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/puffincoder/i-benchmarked-my-coding-agent-against-claude-sonnet-on-every-step-003-vs-047-21jk",
+      "https://dev.to/puffincoder/i-benchmarked-my-coding-agent-against-claude-sonnet-on-every-step-003-vs-047-21jk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl",
+      "https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl"
     ],
     "alerted": false
   }
