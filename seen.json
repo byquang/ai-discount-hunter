@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/ai-ksk/flux2-dev-a-32b-image-model-a-12gb-floor-and-a-48gb-reality-23i3",
-      "https://dev.to/ai-ksk/flux2-dev-a-32b-image-model-a-12gb-floor-and-a-48gb-reality-23i3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50615222",
-      "https://modeloop.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50615047",
-      "https://whoreallyownsamerica.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50614568",
-      "https://maido.place/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50614327",
       "https://codeyam.com/apps/cadyam"
     ],
@@ -3504,6 +3476,34 @@
     "keys": [
       "hn:50682866",
       "https://lmwarden.com/leanprompt/audits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://make.startupworld.com",
+      "https://make.startupworld.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://daily.dev/posts/dev-opportunity-radar-27-400k-google-ai-competition-vercel-x-ai-accelerator-and-fully-funded-ai-fydcw7116",
+      "https://daily.dev/posts/dev-opportunity-radar-27-400k-google-ai-competition-vercel-x-ai-accelerator-and-fully-funded-ai-fydcw7116"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://superpowerdaily.com/events/build-your-ai-content-seo-agent-women-build-with-ai-boston-8911c5d0-0ae6-4441-be52-5fc7d94e41be",
+      "https://superpowerdaily.com/events/build-your-ai-content-seo-agent-women-build-with-ai-boston-8911c5d0-0ae6-4441-be52-5fc7d94e41be"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/p/Df4JKH6lF-t",
+      "https://instagram.com/p/Df4JKH6lF-t"
     ],
     "alerted": false
   }
