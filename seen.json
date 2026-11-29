@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/undefinedKi/status/2124968257912512698",
-      "https://x.com/undefinedKi/status/2124968257912512698"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/avneer_bh/status/2124836719128383897",
-      "https://x.com/avneer_bh/status/2124836719128383897"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sbcinternational/an-ai-policy-for-smes-that-people-actually-follow-4bce",
-      "https://dev.to/sbcinternational/an-ai-policy-for-smes-that-people-actually-follow-4bce"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/martinpisacreta/my-autonomous-agent-made-037-in-7-weeks-so-i-gave-claude-code-a-second-brain-j23",
-      "https://dev.to/martinpisacreta/my-autonomous-agent-made-037-in-7-weeks-so-i-gave-claude-code-a-second-brain-j23"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/java4shell-waf-protection/",
-      "https://blog.cloudflare.com/java4shell-waf-protection"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/eve-is-now-generally-available",
-      "https://vercel.com/blog/eve-is-now-generally-available"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management",
-      "https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-      "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://fabricso.envirogadget.com",
-      "https://fabricso.envirogadget.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.facebook.com/OrangeDigitalCenterLB/posts/entrepreneurs-finish-the-year-with-new-skills-for-your-business-applications-are/1140554452063867",
       "https://facebook.com/OrangeDigitalCenterLB/posts/entrepreneurs-finish-the-year-with-new-skills-for-your-business-applications-are/1140554452063867"
     ],
@@ -3504,6 +3434,76 @@
     "keys": [
       "community:https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c",
       "https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgUGhRRFqhW/breaking-claude-can-now-write-days-of-instagram-hooks-like-a-month-content-team",
+      "https://threads.com/@agentprompts.ai/post/DgUGhRRFqhW/breaking-claude-can-now-write-days-of-instagram-hooks-like-a-month-content-team"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theneoworld.io/post/DgTxorsiLUb/open-ai-is-giving-chat-gpt-plus-for-freeeeee-limited-time-only-you-can-claim",
+      "https://threads.com/@theneoworld.io/post/DgTxorsiLUb/open-ai-is-giving-chat-gpt-plus-for-freeeeee-limited-time-only-you-can-claim"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd",
+      "https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/refvio/ai-new-year-photos-with-the-same-face-6-scenes-4gc9",
+      "https://dev.to/refvio/ai-new-year-photos-with-the-same-face-6-scenes-4gc9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yuxiang3_6e3eeced3fdbd146/budget-ai-short-drama-retakes-with-python-5e6c",
+      "https://dev.to/yuxiang3_6e3eeced3fdbd146/budget-ai-short-drama-retakes-with-python-5e6c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/damogallagher/aws-quick-in-november-plugins-flows-a-web-app-and-what-the-plans-cost-59f7",
+      "https://dev.to/damogallagher/aws-quick-in-november-plugins-flows-a-web-app-and-what-the-plans-cost-59f7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/imveersolanki/google-workspace-now-wants-your-ai-agent-on-mcp-what-changes-by-feb-1-2027-1nmf",
+      "https://dev.to/imveersolanki/google-workspace-now-wants-your-ai-agent-on-mcp-what-changes-by-feb-1-2027-1nmf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+      "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/argentic/i-wrote-a-benchmark-my-own-product-lost-a-row-and-i-pulled-two-comparisons-2lab",
+      "https://dev.to/argentic/i-wrote-a-benchmark-my-own-product-lost-a-row-and-i-pulled-two-comparisons-2lab"
     ],
     "alerted": false
   }
