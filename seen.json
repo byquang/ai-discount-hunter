@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/chickfiladraper/videos/cow-calendars-are-here-for-purchase-chick-fil-a-draper-from-today-nov-16th-until/2720764505107256",
-      "https://facebook.com/chickfiladraper/videos/cow-calendars-are-here-for-purchase-chick-fil-a-draper-from-today-nov-16th-until/2720764505107256"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.bestofpalmbeachcounty.com/palm-beach-county-events?_evDiscoveryPath=%2Fevent%2F45016589a-karate-for-kids-6-15",
-      "https://bestofpalmbeachcounty.com/palm-beach-county-events?_evDiscoveryPath=%2Fevent%2F45016589a-karate-for-kids-6-15"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.cobbk12.org/griffin",
-      "https://cobbk12.org/griffin"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://en.softonic.com/articles/quentin-tarantinos-westerns-are-now-free-to-stream-django-unchained-and-the-hateful-eight",
-      "https://en.softonic.com/articles/quentin-tarantinos-westerns-are-now-free-to-stream-django-unchained-and-the-hateful-eight"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.oaklandca.gov/Home",
       "https://oaklandca.gov/Home"
     ],
@@ -3504,6 +3476,34 @@
     "keys": [
       "community:https://dev.to/kentkandiforge/i-stopped-measuring-how-much-context-reaches-my-agents-now-i-count-how-often-i-have-to-correct-3lp4",
       "https://dev.to/kentkandiforge/i-stopped-measuring-how-much-context-reaches-my-agents-now-i-count-how-often-i-have-to-correct-3lp4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/toolifyhubtools/removebg-shuts-down-tomorrow-so-i-shipped-my-free-in-browser-alternative-2p3n",
+      "https://dev.to/toolifyhubtools/removebg-shuts-down-tomorrow-so-i-shipped-my-free-in-browser-alternative-2p3n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11",
+      "https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sohel_ahmed_43118ea146970/how-much-does-a-chatbot-cost-for-a-small-business-in-2026-1h22",
+      "https://dev.to/sohel_ahmed_43118ea146970/how-much-does-a-chatbot-cost-for-a-small-business-in-2026-1h22"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36",
+      "https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36"
     ],
     "alerted": false
   }
