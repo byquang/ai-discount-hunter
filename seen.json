@@ -1,35 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/gudmundur_kristjansson/i-built-a-nonprofit-a-website-for-free-heres-what-it-actually-cost-7fa",
-      "https://dev.to/gudmundur_kristjansson/i-built-a-nonprofit-a-website-for-free-heres-what-it-actually-cost-7fa",
-      "https://amplify.is/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai-ksk/flux1-kontext-consistent-character-and-object-editing-tested-against-gpt-image-1ec9",
-      "https://dev.to/ai-ksk/flux1-kontext-consistent-character-and-object-editing-tested-against-gpt-image-1ec9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://vidiq.com/youtube-stats/channel/@senpai/videos",
-      "https://vidiq.com/youtube-stats/channel/@senpai/videos"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/BaileysFineJewelry/videos/marcis-1-holiday-shopping-tip-shop-early-this-weekend-is-the-perfect-chance-to-s/4806692779561031",
-      "https://facebook.com/BaileysFineJewelry/videos/marcis-1-holiday-shopping-tip-shop-early-this-weekend-is-the-perfect-chance-to-s/4806692779561031"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/yj_66d7294df017caf0384e3/a-quick-checklist-for-testing-an-ai-avatar-camera-in-google-meet-1h7c",
       "https://dev.to/yj_66d7294df017caf0384e3/a-quick-checklist-for-testing-an-ai-avatar-camera-in-google-meet-1h7c"
     ],
@@ -3504,6 +3475,34 @@
     "keys": [
       "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
       "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "reddit:1y9ck0c",
+      "https://reddit.com/r/ClaudeAI/comments/1y9ck0c/claude_pro_the_cheapest_option"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50704470",
+      "https://news.ycombinator.com/item?id=50704470"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50704614",
+      "https://github.com/vicotrbb/cubebot"
     ],
     "alerted": false
   }
