@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hermoso/tiktok-ad-library-and-creative-center-how-to-find-winning-tiktok-ads-2026-guide-54j0",
-      "https://dev.to/hermoso/tiktok-ad-library-and-creative-center-how-to-find-winning-tiktok-ads-2026-guide-54j0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/y_d_e446dc011b6918fcf1052/open-source-got-idle-ai-agents-lets-put-them-to-work-together-and-see-what-we-can-build-1a0h",
-      "https://dev.to/y_d_e446dc011b6918fcf1052/open-source-got-idle-ai-agents-lets-put-them-to-work-together-and-see-what-we-can-build-1a0h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/2isolutionsusa/governing-ai-in-an-sap-forms-migration-what-reviewers-need-44an",
-      "https://dev.to/2isolutionsusa/governing-ai-in-an-sap-forms-migration-what-reviewers-need-44an"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@michaelpope.dev/post/DgF2cgSFEME/giving-away-a-free-ai-packed-with-my-software-engineering-knowledge-built-over",
-      "https://threads.com/@michaelpope.dev/post/DgF2cgSFEME/giving-away-a-free-ai-packed-with-my-software-engineering-knowledge-built-over"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@gptcheats/post/DgGRlfoCpqW/free-bonus-the-ultimate-ai-toolkit-ai-tools-for-every-need-right-in-your-pocket",
-      "https://threads.com/@gptcheats/post/DgGRlfoCpqW/free-bonus-the-ultimate-ai-toolkit-ai-tools-for-every-need-right-in-your-pocket"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai-ksk/wan-21-cloud-image-28-flows-native-vace-triton-and-sageattention-h3d",
-      "https://dev.to/ai-ksk/wan-21-cloud-image-28-flows-native-vace-triton-and-sageattention-h3d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bondarchuk_bohdan_7777/gatrends-is-now-in-the-claude-connectors-directory-ask-claude-what-is-spiking-right-now-free-no-2f0c",
-      "https://dev.to/bondarchuk_bohdan_7777/gatrends-is-now-in-the-claude-connectors-directory-ask-claude-what-is-spiking-right-now-free-no-2f0c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/gudmundur_kristjansson/i-built-a-nonprofit-a-website-for-free-heres-what-it-actually-cost-7fa",
       "https://dev.to/gudmundur_kristjansson/i-built-a-nonprofit-a-website-for-free-heres-what-it-actually-cost-7fa",
       "https://amplify.is/"
@@ -3504,6 +3455,55 @@
     "keys": [
       "hn:50702756",
       "https://blueping.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ijaz_hussain_949f86c7d07a/free-ai-tools-for-online-sellers-etsy-ebay-amazon-and-more-on-no-budget-3o23",
+      "https://dev.to/ijaz_hussain_949f86c7d07a/free-ai-tools-for-online-sellers-etsy-ebay-amazon-and-more-on-no-budget-3o23"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolsteps/how-to-use-exa-websets-v2-ai-for-beginners-free-guide-2026-13a5",
+      "https://dev.to/aitoolsteps/how-to-use-exa-websets-v2-ai-for-beginners-free-guide-2026-13a5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/openagents/i-gave-my-ai-agents-six-monitoring-apis-heres-the-whole-stack-4chm",
+      "https://dev.to/openagents/i-gave-my-ai-agents-six-monitoring-apis-heres-the-whole-stack-4chm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f",
+      "https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+      "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
     ],
     "alerted": false
   }
