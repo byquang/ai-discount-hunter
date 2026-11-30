@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-namedrop-ai-for-beginners-free-guide-2026-mdo",
-      "https://dev.to/aitoolsteps/how-to-use-namedrop-ai-for-beginners-free-guide-2026-mdo"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/hermoso/tiktok-ad-library-and-creative-center-how-to-find-winning-tiktok-ads-2026-guide-54j0",
       "https://dev.to/hermoso/tiktok-ad-library-and-creative-center-how-to-find-winning-tiktok-ads-2026-guide-54j0"
     ],
@@ -3504,6 +3490,20 @@
     "keys": [
       "community:https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83",
       "https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.musicradar.com/live/news/cyber-monday-plugin-deals-2026",
+      "https://musicradar.com/live/news/cyber-monday-plugin-deals-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50702756",
+      "https://blueping.dev/"
     ],
     "alerted": false
   }
