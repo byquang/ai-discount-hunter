@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hensting/we-audited-1190-websites-selling-to-ai-agents-75-dont-say-who-they-are-4ij0",
-      "https://dev.to/hensting/we-audited-1190-websites-selling-to-ai-agents-75-dont-say-who-they-are-4ij0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50639615",
-      "https://lightscale.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chmoez/wordpress-to-nextjs-migration-keep-wordpress-modernize-the-frontend-lh1",
-      "https://dev.to/chmoez/wordpress-to-nextjs-migration-keep-wordpress-modernize-the-frontend-lh1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vikasprogrammer/how-to-deploy-a-claude-code-app-2026-tutorial-1a9d",
-      "https://dev.to/vikasprogrammer/how-to-deploy-a-claude-code-app-2026-tutorial-1a9d"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/wonderpick/why-google-news-cbmi-base64-decoding-broke-in-2026-pure-http-fix-free-online-decoder-589",
-      "https://dev.to/wonderpick/why-google-news-cbmi-base64-decoding-broke-in-2026-pure-http-fix-free-online-decoder-589"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/spaisee/maples-privacy-bet-could-redefine-how-ai-agents-earn-trust-4b9c",
-      "https://dev.to/spaisee/maples-privacy-bet-could-redefine-how-ai-agents-earn-trust-4b9c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rpgbyters/chatgpt-just-stopped-being-a-chatbot-4deh",
-      "https://dev.to/rpgbyters/chatgpt-just-stopped-being-a-chatbot-4deh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/buluo/qwen4-max-architecture-explained-24t-parameters-71b-active-and-three-visual-tests-2ep4",
-      "https://dev.to/buluo/qwen4-max-architecture-explained-24t-parameters-71b-active-and-three-visual-tests-2ep4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/vybe-4",
-      "https://producthunt.com/products/vybe-4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@vaiurenetwork/post/DgGqLyfks4r/ai-tools-for-month-byte-plus-black-friday-is-live-starter-reg-growth-reg-pro",
-      "https://threads.com/@vaiurenetwork/post/DgGqLyfks4r/ai-tools-for-month-byte-plus-black-friday-is-live-starter-reg-growth-reg-pro"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/timur_sharapudin_db08a63f/how-we-turn-any-learning-goal-into-a-game-map-product-breakdown-flc",
       "https://dev.to/timur_sharapudin_db08a63f/how-we-turn-any-learning-goal-into-a-game-map-product-breakdown-flc"
     ],
@@ -3504,6 +3434,76 @@
     "keys": [
       "community:https://dev.to/abhishekninja_writer/setting-up-context7-mcp-and-cli-skills-to-ground-ai-coding-agents-in-live-docs-18ed",
       "https://dev.to/abhishekninja_writer/setting-up-context7-mcp-and-cli-skills-to-ground-ai-coding-agents-in-live-docs-18ed"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@leadgenman/video/DgWLzF0jqiO/video-you-can-apply-to-get-claude-ultra-a-month-free-for-months-through-anthropics",
+      "https://threads.com/@leadgenman/video/DgWLzF0jqiO/video-you-can-apply-to-get-claude-ultra-a-month-free-for-months-through-anthropics"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@aluncreative/post/DgV9vwnleo2/the-black-friday-sale-ends-tonight-the-question-i-got-most-in-my-free-live-how",
+      "https://threads.com/@aluncreative/post/DgV9vwnleo2/the-black-friday-sale-ends-tonight-the-question-i-got-most-in-my-free-live-how"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@mktpavlenko/post/DgU8IeczaGL/video-everyones-posting-the-google-ai-student-deal-this-week-fine-one-more-for-the",
+      "https://threads.com/@mktpavlenko/post/DgU8IeczaGL/video-everyones-posting-the-google-ai-student-deal-this-week-fine-one-more-for-the"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kashifmustafa_ak/ai-for-hvac-and-plumbing-companies-6-automations-worth-building-first-1ak",
+      "https://dev.to/kashifmustafa_ak/ai-for-hvac-and-plumbing-companies-6-automations-worth-building-first-1ak"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+      "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jamilxt/rocketnew-is-shutting-down-move-your-app-out-before-december-5-2jaa",
+      "https://dev.to/jamilxt/rocketnew-is-shutting-down-move-your-app-out-before-december-5-2jaa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/felipe0liveira/when-rags-judge-can-be-gamed-and-knowledge-becomes-a-factory-line-47ob",
+      "https://dev.to/felipe0liveira/when-rags-judge-can-be-gamed-and-knowledge-becomes-a-factory-line-47ob"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/proofforge_live/7-questions-to-ask-before-you-accept-an-ai-built-app-from-a-developer-or-seller-acg",
+      "https://dev.to/proofforge_live/7-questions-to-ask-before-you-accept-an-ai-built-app-from-a-developer-or-seller-acg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tooljet/gpt-6-luna-vs-auto-which-tooljet-ai-builder-model-to-use-45h1",
+      "https://dev.to/tooljet/gpt-6-luna-vs-auto-which-tooljet-ai-builder-model-to-use-45h1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tabishhassan5121472/local-llm-macbook-test-a-long-prompt-more-than-doubled-the-ram-from-84-gb-to-177-gb-5hn",
+      "https://dev.to/tabishhassan5121472/local-llm-macbook-test-a-long-prompt-more-than-doubled-the-ram-from-84-gb-to-177-gb-5hn"
     ],
     "alerted": false
   }
