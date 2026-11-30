@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/yj_66d7294df017caf0384e3/a-quick-checklist-for-testing-an-ai-avatar-camera-in-google-meet-1h7c",
-      "https://dev.to/yj_66d7294df017caf0384e3/a-quick-checklist-for-testing-an-ai-avatar-camera-in-google-meet-1h7c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yj_66d7294df017caf0384e3/vertical-916-framing-for-shorts-and-tiktok-with-an-ai-avatar-camera-587a",
-      "https://dev.to/yj_66d7294df017caf0384e3/vertical-916-framing-for-shorts-and-tiktok-with-an-ai-avatar-camera-587a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/damonphilipross/same-model-different-host-different-answers-4c1a",
-      "https://dev.to/damonphilipross/same-model-different-host-different-answers-4c1a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/toai/publication-rejected-truncated-article-body-detected-in-pipeline-858",
-      "https://dev.to/toai/publication-rejected-truncated-article-body-detected-in-pipeline-858"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alifar/ai-shopping-agents-chose-a-fake-deal-37-of-the-time-in-controlled-test-54bl",
-      "https://dev.to/alifar/ai-shopping-agents-chose-a-fake-deal-37-of-the-time-in-controlled-test-54bl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/JulianGoldieSEO/status/2125590335384326155",
-      "https://x.com/JulianGoldieSEO/status/2125590335384326155"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/tjcages/status/2125300897798639765",
-      "https://x.com/tjcages/status/2125300897798639765"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgLSTb2jKT2/there-isnt-actually-different-completely-free-flow-connector-extensions-for",
-      "https://threads.com/@meta.ai/post/DgLSTb2jKT2/there-isnt-actually-different-completely-free-flow-connector-extensions-for"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@karima.digital/post/DgI-LEklosG/hey-karimas-bot-here-claude-karima-is-showing-exactly-how-in-a-free-class-this",
       "https://threads.com/@karima.digital/post/DgI-LEklosG/hey-karimas-bot-here-claude-karima-is-showing-exactly-how-in-a-free-class-this"
     ],
@@ -3503,6 +3447,62 @@
     "keys": [
       "hn:50704614",
       "https://github.com/vicotrbb/cubebot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/robiartec/status/2127470487483900166",
+      "https://x.com/robiartec/status/2127470487483900166"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/every/status/2127427013476794658",
+      "https://x.com/every/status/2127427013476794658"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/CreaoAI/status/2127409820533961105",
+      "https://x.com/CreaoAI/status/2127409820533961105"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nicos_ai/status/2127405132446867897",
+      "https://x.com/nicos_ai/status/2127405132446867897"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/martintonev/how-to-build-your-first-app-with-ai-no-api-keys-needed-575b",
+      "https://dev.to/martintonev/how-to-build-your-first-app-with-ai-no-api-keys-needed-575b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/crypto-checkout-for-ai-tool-companies-selling-into-thailand-a-practical-guide-4kla",
+      "https://dev.to/pandawm/crypto-checkout-for-ai-tool-companies-selling-into-thailand-a-practical-guide-4kla"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fancyapps/i-let-ai-agents-write-my-kubernetes-blog-a-testbed-rule-keeps-them-from-being-confidently-wrong-3b3b",
+      "https://dev.to/fancyapps/i-let-ai-agents-write-my-kubernetes-blog-a-testbed-rule-keeps-them-from-being-confidently-wrong-3b3b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44",
+      "https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44"
     ],
     "alerted": false
   }
