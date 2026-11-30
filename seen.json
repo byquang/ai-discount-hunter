@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@karima.digital/post/DgI-LEklosG/hey-karimas-bot-here-claude-karima-is-showing-exactly-how-in-a-free-class-this",
-      "https://threads.com/@karima.digital/post/DgI-LEklosG/hey-karimas-bot-here-claude-karima-is-showing-exactly-how-in-a-free-class-this"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgHz4XXihCT/that-screenshot-is-real-but-its-not-a-public-code-its-a-targeted-promo-open-ai",
-      "https://threads.com/@meta.ai/post/DgHz4XXihCT/that-screenshot-is-real-but-its-not-a-public-code-its-a-targeted-promo-open-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@techyoudaily/post/DgHekKjGxY8/ai-tools-hours-of-research-yours-for-save-hours-every-week-ai-tools-for-content",
-      "https://threads.com/@techyoudaily/post/DgHekKjGxY8/ai-tools-hours-of-research-yours-for-save-hours-every-week-ai-tools-for-content"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@ditchthattextbook/post/DgIZI4qiIFP/black-friday-deal-get-off-your-ditch-summit-ticket-discover-fresh-ideas",
-      "https://threads.com/@ditchthattextbook/post/DgIZI4qiIFP/black-friday-deal-get-off-your-ditch-summit-ticket-discover-fresh-ideas"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ghosts/what-32919-mcp-servers-tell-us-about-the-ecosystem-november-2026-13cf",
-      "https://dev.to/ghosts/what-32919-mcp-servers-tell-us-about-the-ecosystem-november-2026-13cf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/yagyaraj_sharma_6cd410179/unveiling-the-mysterious-satoshi-nakamoto-25-lesser-known-facts-revealed-5gi9",
       "https://dev.to/yagyaraj_sharma_6cd410179/unveiling-the-mysterious-satoshi-nakamoto-25-lesser-known-facts-revealed-5gi9"
     ],
@@ -3503,6 +3468,41 @@
     "keys": [
       "community:https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44",
       "https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gopigugan/how-i-review-ai-generated-code-without-slowing-my-team-down-by-gopi-gugan-2had",
+      "https://dev.to/gopigugan/how-i-review-ai-generated-code-without-slowing-my-team-down-by-gopi-gugan-2had"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jr23_xd/zero-data-retention-llm-apis-what-each-provider-keeps-4d31",
+      "https://dev.to/jr23_xd/zero-data-retention-llm-apis-what-each-provider-keeps-4d31"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf",
+      "https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rizeiki_f687ede5aac5d9d24/sixth-sense-labs-sense-teaching-robots-from-real-human-work-1kpd",
+      "https://dev.to/rizeiki_f687ede5aac5d9d24/sixth-sense-labs-sense-teaching-robots-from-real-human-work-1kpd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl",
+      "https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl"
     ],
     "alerted": false
   }
