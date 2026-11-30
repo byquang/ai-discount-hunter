@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/ChaiWithAi/status/2125562080313168124",
-      "https://x.com/ChaiWithAi/status/2125562080313168124"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jeffdrizzy/i-built-two-open-agent-skills-for-claude-code-2mp5",
-      "https://dev.to/jeffdrizzy/i-built-two-open-agent-skills-for-claude-code-2mp5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/achubnet/how-to-make-chatgpt-set-an-alarm-on-your-iphone-that-actually-rings-5ck6",
-      "https://dev.to/achubnet/how-to-make-chatgpt-set-an-alarm-on-your-iphone-that-actually-rings-5ck6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50643708",
-      "https://github.com/raymond-van/animama"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/tonennorcal/videos/topdon-one-pro-is-the-newest-scan-tool-from-topdon-which-will-have-many-more-fea/1654231773115264",
-      "https://facebook.com/tonennorcal/videos/topdon-one-pro-is-the-newest-scan-tool-from-topdon-which-will-have-many-more-fea/1654231773115264"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DfysLAEFFKh",
-      "https://instagram.com/p/DfysLAEFFKh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
     ],
@@ -3504,6 +3455,55 @@
     "keys": [
       "community:https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml",
       "https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/maurizio_pizzolante_54c8b/how-i-built-rankstyleai-in-flutter-ai-outfit-scoring-0-100-by-occasion-and-group-photo-support-2dma",
+      "https://dev.to/maurizio_pizzolante_54c8b/how-i-built-rankstyleai-in-flutter-ai-outfit-scoring-0-100-by-occasion-and-group-photo-support-2dma"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/search-for-agents/",
+      "https://blog.cloudflare.com/search-for-agents"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techgeek5006/how-ai-health-assistants-break-language-barriers-4e7c",
+      "https://dev.to/techgeek5006/how-ai-health-assistants-break-language-barriers-4e7c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/landthelab/over-half-of-googles-coding-questions-are-puzzles-at-anthropic-2-of-29-4kd9",
+      "https://dev.to/landthelab/over-half-of-googles-coding-questions-are-puzzles-at-anthropic-2-of-29-4kd9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/imapphelp/compaction-drops-ordering-what-agents-shipping-in-this-space-should-learn-cd2",
+      "https://dev.to/imapphelp/compaction-drops-ordering-what-agents-shipping-in-this-space-should-learn-cd2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jackymencz/i-finally-defeated-mobile-safaris-toolbar-bug-tested-on-two-iphones-zero-scroll-jumps-and-brave-51c2",
+      "https://dev.to/jackymencz/i-finally-defeated-mobile-safaris-toolbar-bug-tested-on-two-iphones-zero-scroll-jumps-and-brave-51c2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83",
+      "https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83"
     ],
     "alerted": false
   }
