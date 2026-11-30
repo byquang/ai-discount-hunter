@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sh20raj/anthropics-siren-what-happens-when-your-ai-agent-finds-a-way-out-of-its-sandbox-1ib5",
-      "https://dev.to/sh20raj/anthropics-siren-what-happens-when-your-ai-agent-finds-a-way-out-of-its-sandbox-1ib5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@claudeyoudaily/post/DgIw2EEDxbF/breaking-i-paid-off-of-credit-card-debt-in-months-claude-built-the-plan-i-just",
-      "https://threads.com/@claudeyoudaily/post/DgIw2EEDxbF/breaking-i-paid-off-of-credit-card-debt-in-months-claude-built-the-plan-i-just"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/arlind0xbb/measuring-github-copilot-impact-when-your-code-lives-on-gitlab-or-azure-devops-1ned",
-      "https://dev.to/arlind0xbb/measuring-github-copilot-impact-when-your-code-lives-on-gitlab-or-azure-devops-1ned"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/search-for-agents/",
-      "https://blog.cloudflare.com/search-for-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50641798",
-      "https://bowerbird.gallery/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50641746",
-      "https://spendgap.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50642145",
-      "https://longyan.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50642976",
-      "https://rocketcrab.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/985460",
-      "https://ozbargain.com.au/node/985460"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/ChaiWithAi/status/2125562080313168124",
       "https://x.com/ChaiWithAi/status/2125562080313168124"
     ],
@@ -3504,6 +3441,69 @@
     "keys": [
       "hn:50699079",
       "https://goldprice.cafe/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/gxjo_dev/status/2127343524261879879",
+      "https://x.com/gxjo_dev/status/2127343524261879879"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/h3image/use-minimax-h3-image-without-a-giant-gpu-2o4m",
+      "https://dev.to/h3image/use-minimax-h3-image-without-a-giant-gpu-2o4m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dspv/claude-code-usage-limits-the-5-hour-window-the-weekly-cap-and-when-they-reset-2ih4",
+      "https://dev.to/dspv/claude-code-usage-limits-the-5-hour-window-the-weekly-cap-and-when-they-reset-2ih4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/isabiwin/isabi-a-predict-and-win-site-all-free-2oe5",
+      "https://dev.to/isabiwin/isabi-a-predict-and-win-site-all-free-2oe5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50700425",
+      "https://usefolio.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1",
+      "https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aiskillsteam/rank-100-resumes-into-a-top-10-excel-table-with-claude-code-4nn",
+      "https://dev.to/aiskillsteam/rank-100-resumes-into-a-top-10-excel-table-with-claude-code-4nn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3",
+      "https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml",
+      "https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml"
     ],
     "alerted": false
   }
