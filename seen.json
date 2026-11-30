@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.oaklandca.gov/Home",
-      "https://oaklandca.gov/Home"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50635452",
-      "https://news.ycombinator.com/item?id=50635452"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/swarms_corp/status/2125373279263490294",
-      "https://x.com/swarms_corp/status/2125373279263490294"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://x.com/Argona0x/status/2124935195870572962",
       "https://x.com/Argona0x/status/2124935195870572962"
     ],
@@ -3504,6 +3483,27 @@
     "keys": [
       "community:https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36",
       "https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.twinkl.co.uk/giveaway/communitycollectionnov",
+      "https://twinkl.co.uk/giveaway/communitycollectionnov"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.sliderrevolution.com/wordpress-popups",
+      "https://sliderrevolution.com/wordpress-popups"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://6amtech.com/blog/black-friday-software-deals",
+      "https://6amtech.com/blog/black-friday-software-deals"
     ],
     "alerted": false
   }
