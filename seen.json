@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/carlosbergman84/orinoco-studio-50-ai-series-engines-on-digen-the-full-catalogue-1hgo",
-      "https://dev.to/carlosbergman84/orinoco-studio-50-ai-series-engines-on-digen-the-full-catalogue-1hgo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/authentic_outboardparts_/buy-mephedrone-4-mmc-25dd",
-      "https://dev.to/authentic_outboardparts_/buy-mephedrone-4-mmc-25dd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mir_arshadalitalpur_1b3/your-telecom-ai-agent-is-not-cutting-calls-it-is-delaying-them-1ahc",
-      "https://dev.to/mir_arshadalitalpur_1b3/your-telecom-ai-agent-is-not-cutting-calls-it-is-delaying-them-1ahc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/patrick_obrien_9d32049d27/i-gave-my-install-prompt-to-lovable-v0-bolt-and-claude-code-heres-what-broke-233i",
-      "https://dev.to/patrick_obrien_9d32049d27/i-gave-my-install-prompt-to-lovable-v0-bolt-and-claude-code-heres-what-broke-233i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/b2_brands_e749bb8ab3ddac6/offline-cicd-testing-for-mcp-tool-poisoning-iso-20022-sepa-xml-zero-saas-lock-in-d0j",
       "https://dev.to/b2_brands_e749bb8ab3ddac6/offline-cicd-testing-for-mcp-tool-poisoning-iso-20022-sepa-xml-zero-saas-lock-in-d0j"
     ],
@@ -3502,6 +3474,34 @@
     "keys": [
       "hn:50720905",
       "https://gitdb.net/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50721911",
+      "https://chromewebstore.google.com/detail/linkedai-â-smart-linkedin/pjbdjikbmncplbhiljcdipkhoidklngp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50721854",
+      "https://github.com/stageproof/stageproof"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50715407",
+      "https://almondpass.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50713729",
+      "https://github.com/CyberTimon/RapidRAW"
     ],
     "alerted": false
   }
