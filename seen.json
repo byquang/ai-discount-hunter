@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/boban_dev/how-to-publish-your-first-app-online-without-a-developer-11il",
-      "https://dev.to/boban_dev/how-to-publish-your-first-app-online-without-a-developer-11il"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/m_khanna_60581d1c1b2b65c0/microbiome-therapeutics-market-trends-report-future-growth-segment-overview-and-leading-417i",
-      "https://dev.to/m_khanna_60581d1c1b2b65c0/microbiome-therapeutics-market-trends-report-future-growth-segment-overview-and-leading-417i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/oal36ar/i-turn-youtube-tutorials-into-skills-for-my-coding-agent-heres-how-it-works-37h6",
-      "https://dev.to/oal36ar/i-turn-youtube-tutorials-into-skills-for-my-coding-agent-heres-how-it-works-37h6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.powerfulai.tools/blog/is-zcode-free",
-      "https://powerfulai.tools/blog/is-zcode-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://chatcut.io/blog/best-ai-agents-for-video-editing",
-      "https://chatcut.io/blog/best-ai-agents-for-video-editing"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.instagram.com/reel/DfzQRaiBSok",
       "https://instagram.com/reel/DfzQRaiBSok"
     ],
@@ -3502,6 +3467,41 @@
     "keys": [
       "community:https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10",
       "https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50716004",
+      "https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50715512",
+      "https://github.com/kanbn/subscriber.dev"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50715241",
+      "https://noelist.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50715160",
+      "https://mcmindmap.com/Home"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50716122",
+      "https://warnthecanary.com/"
     ],
     "alerted": false
   }
