@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/tymes_ai/why-does-ai-feels-so-fast-in-2026-dim",
-      "https://dev.to/tymes_ai/why-does-ai-feels-so-fast-in-2026-dim"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/observeri_technologies_4b/cyber-risk-management-software-ai-quantification-and-predictive-scoring-518p",
-      "https://dev.to/observeri_technologies_4b/cyber-risk-management-software-ai-quantification-and-predictive-scoring-518p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/itsalexvacca/status/2125323866641973274",
       "https://x.com/itsalexvacca/status/2125323866641973274"
     ],
@@ -3502,6 +3488,20 @@
     "keys": [
       "hn:50717511",
       "https://github.com/VelornLabs/velorn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50718448",
+      "https://sidequestpays.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50718019",
+      "https://relayrunner.dev/"
     ],
     "alerted": false
   }
