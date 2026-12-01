@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/unveiling-the-mysterious-satoshi-nakamoto-25-lesser-known-facts-revealed-5gi9",
-      "https://dev.to/yagyaraj_sharma_6cd410179/unveiling-the-mysterious-satoshi-nakamoto-25-lesser-known-facts-revealed-5gi9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-nov-26-ai-solves-math-while-the-bill-comes-due-29l6",
-      "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-nov-26-ai-solves-math-while-the-bill-comes-due-29l6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/the-humble-hero-of-the-kitchen-why-midsize-knives-deserve-your-attention-2717",
-      "https://dev.to/yagyaraj_sharma_6cd410179/the-humble-hero-of-the-kitchen-why-midsize-knives-deserve-your-attention-2717"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/a9xlabs/a9x-labs-677-ai-models-in-one-workspace-honest-review-of-the-unified-platform-27ld",
-      "https://dev.to/a9xlabs/a9x-labs-677-ai-models-in-one-workspace-honest-review-of-the-unified-platform-27ld"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/TrendSpider/status/2125688474548515125",
-      "https://x.com/TrendSpider/status/2125688474548515125"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/FundamentEdge/status/2125667165202481521",
-      "https://x.com/FundamentEdge/status/2125667165202481521"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/ericdjav/status/2125662868720734239",
-      "https://x.com/ericdjav/status/2125662868720734239"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sandscale/canary-tokens-in-agent-sandboxes-tripwires-that-tell-you-when-a-run-goes-rogue-2f1l",
       "https://dev.to/sandscale/canary-tokens-in-agent-sandboxes-tripwires-that-tell-you-when-a-run-goes-rogue-2f1l"
     ],
@@ -3503,6 +3454,55 @@
     "keys": [
       "community:https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl",
       "https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/swarms_corp/status/2127506332702146647",
+      "https://x.com/swarms_corp/status/2127506332702146647"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@atlas_creed/post/DgWe3bHFhcm/for-the-free-version-yes-you-get-credits-words-per-credit-or-words-per-day-you",
+      "https://threads.com/@atlas_creed/post/DgWe3bHFhcm/for-the-free-version-yes-you-get-credits-words-per-credit-or-words-per-day-you"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/li_yi_dcec96bf2647dec1b7e/9-blog-posts-184-views-0-googlebot-fetches-auditing-a-content-pipeline-i-forgot-i-had-5bkk",
+      "https://dev.to/li_yi_dcec96bf2647dec1b7e/9-blog-posts-184-views-0-googlebot-fetches-auditing-a-content-pipeline-i-forgot-i-had-5bkk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/daenadigital/i-backtested-2-famous-trading-rules-against-spy-both-lost-3n5j",
+      "https://dev.to/daenadigital/i-backtested-2-famous-trading-rules-against-spy-both-lost-3n5j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/abel_chang/keep-coding-when-your-ai-tool-hits-its-limit-pointing-claude-code-and-codex-at-other-api-endpoints-1n6j",
+      "https://dev.to/abel_chang/keep-coding-when-your-ai-tool-hits-its-limit-pointing-claude-code-and-codex-at-other-api-endpoints-1n6j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/karanyadav97/offline-nda-contract-redlining-iso-32000-2-pdf-forensics-on-macos-m1-m4-in-airplane-mode-181g",
+      "https://dev.to/karanyadav97/offline-nda-contract-redlining-iso-32000-2-pdf-forensics-on-macos-m1-m4-in-airplane-mode-181g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl",
+      "https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl"
     ],
     "alerted": false
   }
