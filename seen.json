@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.instagram.com/reel/DfzQRaiBSok",
-      "https://instagram.com/reel/DfzQRaiBSok"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgMQ6mWFpGj/breaking-claude-can-now-plan-your-entire-move-boxes-to-utilities-in-one-weekend",
-      "https://threads.com/@agentprompts.ai/post/DgMQ6mWFpGj/breaking-claude-can-now-plan-your-entire-move-boxes-to-utilities-in-one-weekend"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@thechronicceo/post/DgMOf20FBip/ok-so-im-a-little-unhinged-but-this-is-not-new-news-what-is-new-news-is-that-im",
-      "https://threads.com/@thechronicceo/post/DgMOf20FBip/ok-so-im-a-little-unhinged-but-this-is-not-new-news-what-is-new-news-is-that-im"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/artur46222/the-smart-home-how-household-gadgets-collect-our-data-n4e",
-      "https://dev.to/artur46222/the-smart-home-how-household-gadgets-collect-our-data-n4e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sasco_smart_c126022fe465a/leading-audio-visual-system-brands-transforming-home-entertainment-aj2",
-      "https://dev.to/sasco_smart_c126022fe465a/leading-audio-visual-system-brands-transforming-home-entertainment-aj2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/tymes_ai/why-does-ai-feels-so-fast-in-2026-dim",
       "https://dev.to/tymes_ai/why-does-ai-feels-so-fast-in-2026-dim"
     ],
@@ -3502,6 +3467,41 @@
     "keys": [
       "hn:50716122",
       "https://warnthecanary.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://smartremotegigs.com/best-free-ai-code-assistant",
+      "https://smartremotegigs.com/best-free-ai-code-assistant"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026",
+      "https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:http://www.news1.net/fashion.php",
+      "https://news1.net/fashion.php"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/context-dev",
+      "https://producthunt.com/products/context-dev"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50717511",
+      "https://github.com/VelornLabs/velorn"
     ],
     "alerted": false
   }
