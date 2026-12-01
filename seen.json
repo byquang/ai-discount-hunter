@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/maviapi/cheapest-flights-out-of-berlin-with-one-curl-call-534m",
-      "https://dev.to/maviapi/cheapest-flights-out-of-berlin-with-one-curl-call-534m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/eric_culus/lovables-new-security-checks-what-runs-before-publish-and-what-doesnt-1p92",
-      "https://dev.to/eric_culus/lovables-new-security-checks-what-runs-before-publish-and-what-doesnt-1p92"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/affineofficial/every-new-agent-session-starts-empty-i-wrote-a-wiki-packer-for-that-4li4",
-      "https://dev.to/affineofficial/every-new-agent-session-starts-empty-i-wrote-a-wiki-packer-for-that-4li4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Beth_Kindig/status/2125804342825701612",
-      "https://x.com/Beth_Kindig/status/2125804342825701612"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/allen_explains/status/2125290671150121250",
-      "https://x.com/allen_explains/status/2125290671150121250"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mango7777/gemini-4-neon-arrives-with-1m-context-3-token-pricing-and-top-coding-agent-scores-2hkp",
-      "https://dev.to/mango7777/gemini-4-neon-arrives-with-1m-context-3-token-pricing-and-top-coding-agent-scores-2hkp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/extaileohappy/building-extai-leo-happy-a-high-speed-mv3-chrome-ai-copilot-with-byok-privacy-live-web-search-3510",
-      "https://dev.to/extaileohappy/building-extai-leo-happy-a-high-speed-mv3-chrome-ai-copilot-with-byok-privacy-live-web-search-3510"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/boban_dev/how-to-publish-your-first-app-online-without-a-developer-11il",
       "https://dev.to/boban_dev/how-to-publish-your-first-app-online-without-a-developer-11il"
     ],
@@ -3502,6 +3453,55 @@
     "keys": [
       "hn:50711937",
       "https://news.ycombinator.com/item?id=50711937"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/iphonegalaxymd/status/2127515513345741000",
+      "https://x.com/iphonegalaxymd/status/2127515513345741000"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@brandondull/post/DgX3VxKm1GJ/im-ending-my-adobe-subscription-this-the-last-month-you-getting-off-me",
+      "https://threads.com/@brandondull/post/DgX3VxKm1GJ/im-ending-my-adobe-subscription-this-the-last-month-you-getting-off-me"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/neuralcoretech/mistral-clipstral-exploring-multimodal-embeddings-for-image-and-video-search-2pko",
+      "https://dev.to/neuralcoretech/mistral-clipstral-exploring-multimodal-embeddings-for-image-and-video-search-2pko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/felix-parker/from-customer-opinion-to-actionable-insight-how-ai-voice-agents-improve-feedback-collection-2md7",
+      "https://dev.to/felix-parker/from-customer-opinion-to-actionable-insight-how-ai-voice-agents-improve-feedback-collection-2md7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50713441",
+      "https://news.ycombinator.com/item?id=50713441"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50713246",
+      "https://roadiecalling.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10",
+      "https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10"
     ],
     "alerted": false
   }
