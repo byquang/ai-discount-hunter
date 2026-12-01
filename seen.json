@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sandscale/canary-tokens-in-agent-sandboxes-tripwires-that-tell-you-when-a-run-goes-rogue-2f1l",
-      "https://dev.to/sandscale/canary-tokens-in-agent-sandboxes-tripwires-that-tell-you-when-a-run-goes-rogue-2f1l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/istiancollect/ask-questions-of-your-documents-with-notebooklm-with-citations-2hmg",
-      "https://dev.to/istiancollect/ask-questions-of-your-documents-with-notebooklm-with-citations-2hmg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sandscale/giving-a-coding-agent-git-access-pats-deploy-keys-and-github-app-tokens-compared-4hic",
-      "https://dev.to/sandscale/giving-a-coding-agent-git-access-pats-deploy-keys-and-github-app-tokens-compared-4hic"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kling4ai-production/what-is-magi-2-480b-moe-architecture-30s-1080p-audio-video-and-benchmarks-416h",
-      "https://dev.to/kling4ai-production/what-is-magi-2-480b-moe-architecture-30s-1080p-audio-video-and-benchmarks-416h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sandscale/what-to-log-for-every-agent-run-a-structured-logging-schema-you-can-query-later-ap7",
-      "https://dev.to/sandscale/what-to-log-for-every-agent-run-a-structured-logging-schema-you-can-query-later-ap7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/lw_y_cc0e8114599c56bc1b44/why-most-ai-side-hustles-fail-and-the-4-that-actually-work-in-2026-1ecc",
       "https://dev.to/lw_y_cc0e8114599c56bc1b44/why-most-ai-side-hustles-fail-and-the-4-that-actually-work-in-2026-1ecc"
     ],
@@ -3503,6 +3468,41 @@
     "keys": [
       "community:https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl",
       "https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/liambraus/status/2127487366227284032",
+      "https://x.com/liambraus/status/2127487366227284032"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@naziur_ceo/post/DgXfUg1HNjx/video-claude-ai-pricing-breakdown-thinking-about-paying-for-claude-ai-dont-subscribe",
+      "https://threads.com/@naziur_ceo/post/DgXfUg1HNjx/video-claude-ai-pricing-breakdown-thinking-about-paying-for-claude-ai-dont-subscribe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@letsdodizz/post/DgXgCDeElJ6/video-comment-claude-for-the-link-create-cinematic-videos-professional-product-ads",
+      "https://threads.com/@letsdodizz/post/DgXgCDeElJ6/video-comment-claude-for-the-link-create-cinematic-videos-professional-product-ads"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/glitchruneseeker/sixth-sense-labs-and-sense-turning-real-world-work-into-robot-training-data-43o",
+      "https://dev.to/glitchruneseeker/sixth-sense-labs-and-sense-turning-real-world-work-into-robot-training-data-43o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl",
+      "https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl"
     ],
     "alerted": false
   }
