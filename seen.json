@@ -1,70 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://medium.com/@prasannavaidya/black-friday-saas-deals-2026-20-best-offers-92fb9328787d",
-      "https://medium.com/@prasannavaidya/black-friday-saas-deals-2026-20-best-offers-92fb9328787d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://squirrelscan.com/learn/lighthouse-alternative",
-      "https://squirrelscan.com/learn/lighthouse-alternative"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://kudelskisecurity.com/research/sandboxing-coding-agents",
-      "https://kudelskisecurity.com/research/sandboxing-coding-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/ai_explorer25/status/2125784104348041649",
-      "https://x.com/ai_explorer25/status/2125784104348041649"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/CreaoAI/status/2125749819667062837",
-      "https://x.com/CreaoAI/status/2125749819667062837"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/Beth_Kindig/status/2125735145252528171",
-      "https://x.com/Beth_Kindig/status/2125735145252528171"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/belcore/try-belcores-long-term-memory-from-any-mcp-client-claude-desktop-cursor-in-two-minutes-2ind",
-      "https://dev.to/belcore/try-belcores-long-term-memory-from-any-mcp-client-claude-desktop-cursor-in-two-minutes-2ind",
-      "https://belcore.xyz/developers/signup"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/elabstudio/i-extracted-text-from-3-famous-ai-papers-with-a-pdf-scraper-and-checked-it-against-pdftotext-52la",
-      "https://dev.to/elabstudio/i-extracted-text-from-3-famous-ai-papers-with-a-pdf-scraper-and-checked-it-against-pdftotext-52la"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ayush_singh321/my-simulation-exaggerated-the-cost-of-my-own-safety-feature-565p",
-      "https://dev.to/ayush_singh321/my-simulation-exaggerated-the-cost-of-my-own-safety-feature-565p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/maviapi/cheapest-flights-out-of-berlin-with-one-curl-call-534m",
       "https://dev.to/maviapi/cheapest-flights-out-of-berlin-with-one-curl-call-534m"
     ],
@@ -3505,5 +3441,68 @@
       "https://vitalmetrics.org/register?promo=ozbargain"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/nicos_ai/status/2127471936812847168",
+      "https://x.com/nicos_ai/status/2127471936812847168"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@sdv_stm/post/DgXvU98iBGV/video-claude-ultra-is-free-for-months-get-access-to-claude-code-cowork-powerful-ai",
+      "https://threads.com/@sdv_stm/post/DgXvU98iBGV/video-claude-ultra-is-free-for-months-get-access-to-claude-code-cowork-powerful-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DgY3XkbkVqS/discounted-paid-pro-still-paid-pro-so-you-keep-the-full-lineup-the-black-friday",
+      "https://threads.com/@meta.ai/post/DgY3XkbkVqS/discounted-paid-pro-still-paid-pro-so-you-keep-the-full-lineup-the-black-friday"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/qunirice_verase_1ab0caeba/running-gemini-on-a-low-memory-android-phone-adb-setup-and-checks-3jm6",
+      "https://dev.to/qunirice_verase_1ab0caeba/running-gemini-on-a-low-memory-android-phone-adb-setup-and-checks-3jm6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/forexinworld/aix-gold-mt5-ea-exploring-an-ai-assisted-gold-trading-robot-for-metatrader-5-1j90",
+      "https://dev.to/forexinworld/aix-gold-mt5-ea-exploring-an-ai-assisted-gold-trading-robot-for-metatrader-5-1j90"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/anshul_saxena_915abf828d3/prediction-market-api-integration-a-guide-to-connecting-external-prediction-markets-1n6g",
+      "https://dev.to/anshul_saxena_915abf828d3/prediction-market-api-integration-a-guide-to-connecting-external-prediction-markets-1n6g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mir_arshadalitalpur_1b3/europe-doesnt-just-write-the-rules-it-builds-the-products-for-them-zizkadb-the-european-34d5",
+      "https://dev.to/mir_arshadalitalpur_1b3/europe-doesnt-just-write-the-rules-it-builds-the-products-for-them-zizkadb-the-european-34d5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/svgmaker-io/making-an-svg-by-chatting-from-a-prompt-to-a-file-you-can-use-2l5n",
+      "https://dev.to/svgmaker-io/making-an-svg-by-chatting-from-a-prompt-to-a-file-you-can-use-2l5n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50711937",
+      "https://news.ycombinator.com/item?id=50711937"
+    ],
+    "alerted": false
   }
 ]
