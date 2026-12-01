@@ -1,28 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/lw_y_cc0e8114599c56bc1b44/why-most-ai-side-hustles-fail-and-the-4-that-actually-work-in-2026-1ecc",
-      "https://dev.to/lw_y_cc0e8114599c56bc1b44/why-most-ai-side-hustles-fail-and-the-4-that-actually-work-in-2026-1ecc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/baiwei/how-to-direct-consistent-ai-video-characters-with-magi-2s-20-multimodal-reference-slots-image1-4nd",
-      "https://dev.to/baiwei/how-to-direct-consistent-ai-video-characters-with-magi-2s-20-multimodal-reference-slots-image1-4nd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/984459",
-      "https://ozbargain.com.au/node/984459",
-      "https://vitalmetrics.org/register?promo=ozbargain"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "open-web:https://www.taskade.com/blog/best-ai-tutors",
       "https://taskade.com/blog/best-ai-tutors"
     ],
@@ -3503,6 +3481,27 @@
     "keys": [
       "community:https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl",
       "https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freebuff.com/blog/dont-choose-warp-for-free-ai-coding",
+      "https://freebuff.com/blog/dont-choose-warp-for-free-ai-coding"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.macrumors.com/guide/gemini",
+      "https://macrumors.com/guide/gemini"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://redcircle.com/shows/marketmondays",
+      "https://redcircle.com/shows/marketmondays"
     ],
     "alerted": false
   }
