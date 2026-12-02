@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/creatorvideolab26/capcut-template-alternatives-in-2026-single-photo-ai-choreography-pet-video-generators-compared-24b3",
-      "https://dev.to/creatorvideolab26/capcut-template-alternatives-in-2026-single-photo-ai-choreography-pet-video-generators-compared-24b3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/martin_jones_5af8a972f62a/how-to-cut-llm-api-costs-by-50-75-using-prompt-caching-deepseek-off-peak-windows-gbf",
-      "https://dev.to/martin_jones_5af8a972f62a/how-to-cut-llm-api-costs-by-50-75-using-prompt-caching-deepseek-off-peak-windows-gbf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/builditomi/were-hiring-40-interns-in-india-to-learn-how-ai-products-get-built-4i7k",
-      "https://dev.to/builditomi/were-hiring-40-interns-in-india-to-learn-how-ai-products-get-built-4i7k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/axfab/when-ai-memory-gets-in-the-way-my-assistant-kept-remembering-the-rules-i-wanted-to-forget-4do4",
-      "https://dev.to/axfab/when-ai-memory-gets-in-the-way-my-assistant-kept-remembering-the-rules-i-wanted-to-forget-4do4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50656925",
-      "https://github.com/graphvein/graphvein"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/member_c785b49d/running-a-one-person-content-studio-with-an-ai-agent-my-month-with-muse-plus-a-working-invite-16no",
-      "https://dev.to/member_c785b49d/running-a-one-person-content-studio-with-an-ai-agent-my-month-with-muse-plus-a-working-invite-16no"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/61590479344628/videos/this-is-how-id-master-claude-in-2026/1686558836453297",
-      "https://facebook.com/61590479344628/videos/this-is-how-id-master-claude-in-2026/1686558836453297"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.clickondetroit.com/business/2026/11/26/necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending",
-      "https://clickondetroit.com/business/2026/11/26/necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/CreaoAI/status/2125749951212953682",
       "https://x.com/CreaoAI/status/2125749951212953682"
     ],
@@ -3502,6 +3446,62 @@
     "keys": [
       "community:https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e",
       "https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/zentalksai/status/2127799306908549286",
+      "https://x.com/zentalksai/status/2127799306908549286"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/AmitSha77280075/status/2127681607515750427",
+      "https://x.com/AmitSha77280075/status/2127681607515750427"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0",
+      "https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aiskillsteam/i-built-a-telegram-ai-employee-on-n8n-that-stays-quiet-in-chat-314b",
+      "https://dev.to/aiskillsteam/i-built-a-telegram-ai-employee-on-n8n-that-stays-quiet-in-chat-314b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7",
+      "https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/apivolta/how-to-calculate-llm-api-cost-per-request-2026-token-math-40n3",
+      "https://dev.to/apivolta/how-to-calculate-llm-api-cost-per-request-2026-token-math-40n3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50726040",
+      "https://visualci.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od",
+      "https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od"
     ],
     "alerted": false
   }
