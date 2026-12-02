@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/AcadianaMall/posts/black-friday-giveaway-for-friday-1127-jcpenney-will-open-at-5am-gate-to-enter-th/1598953868934520",
-      "https://facebook.com/AcadianaMall/posts/black-friday-giveaway-for-friday-1127-jcpenney-will-open-at-5am-gate-to-enter-th/1598953868934520"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/Df9lrbYvYe9",
-      "https://instagram.com/reel/Df9lrbYvYe9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/DgNhFJPB2iY",
-      "https://instagram.com/reel/DgNhFJPB2iY"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://rhodeislandcurrent.com/2026/11/26/buy-nothing-day-free-coat-exchange-in-providence-turns-30",
-      "https://rhodeislandcurrent.com/2026/11/26/buy-nothing-day-free-coat-exchange-in-providence-turns-30"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50661473",
-      "https://scolast.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/haltakov/status/2125983102736470233",
-      "https://x.com/haltakov/status/2125983102736470233"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgMWEJoljE1/breaking-claude-can-now-script-a-week-of-instagram-stories-like-a-month",
-      "https://threads.com/@agentprompts.ai/post/DgMWEJoljE1/breaking-claude-can-now-script-a-week-of-instagram-stories-like-a-month"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/sklyarov/status/2125909266691211591",
       "https://x.com/sklyarov/status/2125909266691211591"
     ],
@@ -3504,6 +3455,55 @@
     "keys": [
       "community:https://dev.to/shaik_ashfaaqhamja_600d1/i-made-my-laptop-watch-a-2-hour-podcast-so-i-dont-have-to-3jfi",
       "https://dev.to/shaik_ashfaaqhamja_600d1/i-made-my-laptop-watch-a-2-hour-podcast-so-i-dont-have-to-3jfi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/genspark_ai/status/2128174475476930880",
+      "https://x.com/genspark_ai/status/2128174475476930880"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/Dgc6TWooIrB/the-debt-payoff-explainer-act-as-a-debt-counselor-and-teacher-explain-my",
+      "https://threads.com/@agentprompts.ai/post/Dgc6TWooIrB/the-debt-payoff-explainer-act-as-a-debt-counselor-and-teacher-explain-my"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/felipe0liveira/kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes-4f1a",
+      "https://dev.to/felipe0liveira/kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes-4f1a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nick_railcall/railcall-de-parameter-model-routing-benchmark-deutsch-4b6m",
+      "https://dev.to/nick_railcall/railcall-de-parameter-model-routing-benchmark-deutsch-4b6m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50735827",
+      "https://newprojectplus.com/apps/pickalot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16",
+      "https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16"
     ],
     "alerted": false
   }
