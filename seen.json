@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/CreaoAI/status/2125749951212953682",
-      "https://x.com/CreaoAI/status/2125749951212953682"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@agentprompts.ai/post/DgNEnAAoFPw/start-here-it-shows-where-every-dollar-really-goes-the-money-map-system-act-as",
       "https://threads.com/@agentprompts.ai/post/DgNEnAAoFPw/start-here-it-shows-where-every-dollar-really-goes-the-money-map-system-act-as"
     ],
@@ -3502,6 +3495,13 @@
     "keys": [
       "community:https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od",
       "https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/tailwing",
+      "https://producthunt.com/products/tailwing"
     ],
     "alerted": false
   }
