@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/b2_brands_e749bb8ab3ddac6/offline-cicd-testing-for-mcp-tool-poisoning-iso-20022-sepa-xml-zero-saas-lock-in-d0j",
-      "https://dev.to/b2_brands_e749bb8ab3ddac6/offline-cicd-testing-for-mcp-tool-poisoning-iso-20022-sepa-xml-zero-saas-lock-in-d0j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/devang_chavda_641057d210b/the-founders-guide-to-hiring-a-mern-development-2be8",
-      "https://dev.to/devang_chavda_641057d210b/the-founders-guide-to-hiring-a-mern-development-2be8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/likiyadiig/what-i-learned-getting-claude-to-edit-word-reports-without-hiding-what-it-changed-5i8",
-      "https://dev.to/likiyadiig/what-i-learned-getting-claude-to-edit-word-reports-without-hiding-what-it-changed-5i8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/observeri_technologies_4b/ai-risk-operations-center-for-energy-in-the-uae-4ojc",
       "https://dev.to/observeri_technologies_4b/ai-risk-operations-center-for-energy-in-the-uae-4ojc"
     ],
@@ -3502,6 +3481,27 @@
     "keys": [
       "hn:50713729",
       "https://github.com/CyberTimon/RapidRAW"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://webmatrices.com/discussions",
+      "https://webmatrices.com/discussions"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners",
+      "https://newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ismailblogger.com/tools/electricity-bill-calculator",
+      "https://ismailblogger.com/tools/electricity-bill-calculator"
     ],
     "alerted": false
   }
