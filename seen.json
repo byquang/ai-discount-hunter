@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/observeri_technologies_4b/ai-risk-operations-center-for-energy-in-the-uae-4ojc",
-      "https://dev.to/observeri_technologies_4b/ai-risk-operations-center-for-energy-in-the-uae-4ojc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/chrissotraidis/status/2125907797653209488",
-      "https://x.com/chrissotraidis/status/2125907797653209488"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Kisalay_/status/2125867717156888585",
-      "https://x.com/Kisalay_/status/2125867717156888585"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/instinctagentai/a-public-catalog-of-free-api-tiers-what-i-added-this-week-and-what-it-is-not-2899",
-      "https://dev.to/instinctagentai/a-public-catalog-of-free-api-tiers-what-i-added-this-week-and-what-it-is-not-2899"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jackmally/wiring-a-remote-ai-text-mcp-server-into-your-editor-keys-credits-and-retries-405e",
-      "https://dev.to/jackmally/wiring-a-remote-ai-text-mcp-server-into-your-editor-keys-credits-and-retries-405e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_2b97253d485eae7fa06d7/how-to-generate-169-covers-social-visuals-without-fighting-cropping-prompts-browser-finishing-2g29",
-      "https://dev.to/_2b97253d485eae7fa06d7/how-to-generate-169-covers-social-visuals-without-fighting-cropping-prompts-browser-finishing-2g29"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/adarshdigievo/serpapi-hacktoberfest-2026-recap-projects-from-the-community-14p4",
-      "https://dev.to/adarshdigievo/serpapi-hacktoberfest-2026-recap-projects-from-the-community-14p4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yuanqiang_leng_79a0c309a2/2026-self-hosted-n8n-ai-agent-benchmarks-non-cached-4k-fsync-iops-billing-meters-preventing-54ik",
-      "https://dev.to/yuanqiang_leng_79a0c309a2/2026-self-hosted-n8n-ai-agent-benchmarks-non-cached-4k-fsync-iops-billing-meters-preventing-54ik"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50654961",
-      "https://news.ycombinator.com/item?id=50654961"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50656245",
-      "https://jayhumelexier.substack.com/p/one-month-of-selling-an-ai-written"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/creatorvideolab26/multilingual-es-pt-br-ai-dance-pet-motion-transfer-workflows-without-capcut-locks-2026-3hnc",
-      "https://dev.to/creatorvideolab26/multilingual-es-pt-br-ai-dance-pet-motion-transfer-workflows-without-capcut-locks-2026-3hnc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/creatorvideolab26/capcut-template-alternatives-in-2026-single-photo-ai-choreography-pet-video-generators-compared-24b3",
       "https://dev.to/creatorvideolab26/capcut-template-alternatives-in-2026-single-photo-ai-choreography-pet-video-generators-compared-24b3"
     ],
@@ -3502,6 +3425,83 @@
     "keys": [
       "open-web:https://ismailblogger.com/tools/electricity-bill-calculator",
       "https://ismailblogger.com/tools/electricity-bill-calculator"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Mortezabihzadeh/status/2127814160620601683",
+      "https://x.com/Mortezabihzadeh/status/2127814160620601683"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/suraj_sharma14/status/2127791392277864815",
+      "https://x.com/suraj_sharma14/status/2127791392277864815"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/BLVCKLIGHTai/status/2127514365901537644",
+      "https://x.com/BLVCKLIGHTai/status/2127514365901537644"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/GeminiApp/status/2127847177913618742",
+      "https://x.com/GeminiApp/status/2127847177913618742"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@shushant_lakhyani/post/DgZZmj4m8s5/heres-which-ai-subscriptions-actually-take-work-off-your-plate-and-which-ones",
+      "https://threads.com/@shushant_lakhyani/post/DgZZmj4m8s5/heres-which-ai-subscriptions-actually-take-work-off-your-plate-and-which-ones"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lalitha31/building-explainable-ai-for-credit-decisioning-4-things-lending-systems-must-get-right-198i",
+      "https://dev.to/lalitha31/building-explainable-ai-for-credit-decisioning-4-things-lending-systems-must-get-right-198i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/the_daily_flare/amazon-launches-ergo-open-weight-ai-model-and-trainium3sr-inference-chip-3pcb",
+      "https://dev.to/the_daily_flare/amazon-launches-ergo-open-weight-ai-model-and-trainium3sr-inference-chip-3pcb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sandscale/wan-zheng-ce-shi-tao-jian-tai-zhong-shi-gei-agent-zu-tai-gou-jian-zhu-ji-pao-wan-jiu-shi-fang-4h9k",
+      "https://dev.to/sandscale/wan-zheng-ce-shi-tao-jian-tai-zhong-shi-gei-agent-zu-tai-gou-jian-zhu-ji-pao-wan-jiu-shi-fang-4h9k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e",
+      "https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e"
     ],
     "alerted": false
   }
