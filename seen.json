@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/noor.ul.aiiin/videos/how-many-minis-can-you-fit-in-1-scoop-how-it-works-1-download-the-gold-apple-app/1026442703039900",
-      "https://facebook.com/noor.ul.aiiin/videos/how-many-minis-can-you-fit-in-1-scoop-how-it-works-1-download-the-gold-apple-app/1026442703039900"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/lorenzo_pravata/status/2125994421917216917",
-      "https://x.com/lorenzo_pravata/status/2125994421917216917"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/mjovanovictech/status/2125927345584324735",
-      "https://x.com/mjovanovictech/status/2125927345584324735"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@infanodes/post/DgL0GypCbem/codebuff-charged-to-a-month-those-plans-are-closed-now-and-paid-service-ends",
-      "https://threads.com/@infanodes/post/DgL0GypCbem/codebuff-charged-to-a-month-those-plans-are-closed-now-and-paid-service-ends"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgNEzGSoEb4/the-debt-payoff-planner-act-as-a-debt-counselor-and-teacher-teach-me-how-to-pay",
-      "https://threads.com/@agentprompts.ai/post/DgNEzGSoEb4/the-debt-payoff-planner-act-as-a-debt-counselor-and-teacher-teach-me-how-to-pay"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-i3f",
       "https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-i3f"
     ],
@@ -3502,6 +3467,41 @@
     "keys": [
       "open-web:https://www.medscape.com/viewarticle/cardiologists-drivers-seat-ai-echo-success-2026a10018zf",
       "https://medscape.com/viewarticle/cardiologists-drivers-seat-ai-echo-success-2026a10018zf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50729554",
+      "https://turnshift.app/tools/team-calendar"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50729495",
+      "https://ephemera.streefland.co.uk/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50728873",
+      "https://drawdy.io/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50729877",
+      "https://bureauofseconds.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50729761",
+      "https://github.com/sqwishai/ippon"
     ],
     "alerted": false
   }
