@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.producthunt.com/products/remove-silence",
-      "https://producthunt.com/products/remove-silence"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50664795",
-      "https://europeinstead.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/cultofmac/status/2126055987631333755",
-      "https://x.com/cultofmac/status/2126055987631333755"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/HomeRunPredict/status/2126032297111515302",
-      "https://x.com/HomeRunPredict/status/2126032297111515302"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/CreaoAI/status/2125953295856681240",
-      "https://x.com/CreaoAI/status/2125953295856681240"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@adocomplete/post/DgNmmgNlh8E/reminder-your-claude-max-or-team-plan-comes-with-monthly-api-credits-as-well-on",
-      "https://threads.com/@adocomplete/post/DgNmmgNlh8E/reminder-your-claude-max-or-team-plan-comes-with-monthly-api-credits-as-well-on"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@everydev.ai/post/DgOjhADifH1/hit-your-claude-code-usage-limit-mid-task-and-lose-your-flow-spec-with-code-is",
-      "https://threads.com/@everydev.ai/post/DgOjhADifH1/hit-your-claude-code-usage-limit-mid-task-and-lose-your-flow-spec-with-code-is"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@infanodes/post/DgOnFOjGxAW/the-deadline-matters-code-producthunt-gets-off-the-first-month-of-pro-but-only",
-      "https://threads.com/@infanodes/post/DgOnFOjGxAW/the-deadline-matters-code-producthunt-gets-off-the-first-month-of-pro-but-only"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/technaom/eight-things-happened-in-ai-today-the-one-worth-your-attention-is-gemini-4-neon-4c27",
       "https://dev.to/technaom/eight-things-happened-in-ai-today-the-one-worth-your-attention-is-gemini-4-neon-4c27"
     ],
@@ -3503,6 +3447,62 @@
     "keys": [
       "hn:50746555",
       "https://slashlink.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://creditforstartups.com/students/github-copilot-student",
+      "https://creditforstartups.com/students/github-copilot-student"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://felloai.com/claude-student-discount",
+      "https://felloai.com/claude-student-discount"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.hostinger.com/au/tutorials/agentic-ai-frameworks",
+      "https://hostinger.com/au/tutorials/agentic-ai-frameworks"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.g2.com/products/emergentlabs-emergent/reviews",
+      "https://g2.com/products/emergentlabs-emergent/reviews"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://savibm.com/blog",
+      "https://savibm.com/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.translastars.com/university",
+      "https://translastars.com/university"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50748009",
+      "https://verisky.app/sail"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50747466",
+      "https://depthfield.photo/"
     ],
     "alerted": false
   }
