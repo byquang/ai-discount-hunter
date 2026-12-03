@@ -1,63 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/sklyarov/status/2125909266691211591",
-      "https://x.com/sklyarov/status/2125909266691211591"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/germey/one-coding-budget-multiple-models-configure-opencode-with-the-acedatacloud-coding-plan-20fj",
-      "https://dev.to/germey/one-coding-budget-multiple-models-configure-opencode-with-the-acedatacloud-coding-plan-20fj",
-      "https://platform.acedata.cloud/services/coding"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aidy029/best-codex-design-skills-for-2027-an-honest-shortlist-no-rankings-no-hype-2bn1",
-      "https://dev.to/aidy029/best-codex-design-skills-for-2027-an-honest-shortlist-no-rankings-no-hype-2bn1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/toolpotion/ai-writing-assistants-in-2026-pick-the-job-not-the-leaderboard-400n",
-      "https://dev.to/toolpotion/ai-writing-assistants-in-2026-pick-the-job-not-the-leaderboard-400n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/leopixtv/the-3-photo-input-pattern-for-automated-e-commerce-product-videos-without-prompt-engineering-hbn",
-      "https://dev.to/leopixtv/the-3-photo-input-pattern-for-automated-e-commerce-product-videos-without-prompt-engineering-hbn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/AGTPinsights/status/2126117142957277672",
-      "https://x.com/AGTPinsights/status/2126117142957277672"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/swapnakpanda/status/2125962331620565027",
-      "https://x.com/swapnakpanda/status/2125962331620565027"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/rubenhassid/status/2125922524575707539",
-      "https://x.com/rubenhassid/status/2125922524575707539"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/shivaysinghrajput/openai-merged-your-chatgpt-and-codex-budgets-heres-how-to-survive-the-shared-meter-3k85",
       "https://dev.to/shivaysinghrajput/openai-merged-your-chatgpt-and-codex-budgets-heres-how-to-survive-the-shared-meter-3k85"
     ],
@@ -3504,6 +3447,62 @@
     "keys": [
       "community:https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16",
       "https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/aakashgupta/status/2128184824091586666",
+      "https://x.com/aakashgupta/status/2128184824091586666"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/NamanBansal0611/status/2128176773854884324",
+      "https://x.com/NamanBansal0611/status/2128176773854884324"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/itsalexvacca/status/2128172584667914405",
+      "https://x.com/itsalexvacca/status/2128172584667914405"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/Dgc5j1EIEyU/breaking-claude-can-now-teach-you-money-basics-like-a-hour-financial-planner",
+      "https://threads.com/@agentprompts.ai/post/Dgc5j1EIEyU/breaking-claude-can-now-teach-you-money-basics-like-a-hour-financial-planner"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theaiimpact/post/DgcRLRPoN2W/heres-the-instagram-agent-skill-free-claude-skills-to-find-reel-ideas-write",
+      "https://threads.com/@theaiimpact/post/DgcRLRPoN2W/heres-the-instagram-agent-skill-free-claude-skills-to-find-reel-ideas-write"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/meshuoffice/i-turned-my-ai-agent-on-a-10-year-old-celeron-laptop-into-a-red-teamer-to-pentest-my-own-laravel-1ffg",
+      "https://dev.to/meshuoffice/i-turned-my-ai-agent-on-a-10-year-old-celeron-laptop-into-a-red-teamer-to-pentest-my-own-laravel-1ffg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bennialencar/from-prototype-to-production-governance-hardening-claude-code-teams-with-deterministic-audits--38an",
+      "https://dev.to/bennialencar/from-prototype-to-production-governance-hardening-claude-code-teams-with-deterministic-audits--38an"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nick_railcall/railcall-hi-parameter-model-routing-benchmark-hindii-4c9",
+      "https://dev.to/nick_railcall/railcall-hi-parameter-model-routing-benchmark-hindii-4c9"
     ],
     "alerted": false
   }
