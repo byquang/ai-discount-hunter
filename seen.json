@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.saasworthy.com/blog/best-black-friday-software-deals",
-      "https://saasworthy.com/blog/best-black-friday-software-deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/Df7Evy4oew3",
-      "https://instagram.com/reel/Df7Evy4oew3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.openpr.com/news/4701846/visualping-creates-its-10-millionth-website-monitor-13-years",
       "https://openpr.com/news/4701846/visualping-creates-its-10-millionth-website-monitor-13-years"
     ],
@@ -3503,6 +3489,20 @@
     "keys": [
       "community:https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig",
       "https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://dev.to/kawsarlog/free-ai-tools-for-developers-gemini-code-assist-replit-and-more-27p6",
+      "https://dev.to/kawsarlog/free-ai-tools-for-developers-gemini-code-assist-replit-and-more-27p6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/reverbot",
+      "https://producthunt.com/products/reverbot"
     ],
     "alerted": false
   }
