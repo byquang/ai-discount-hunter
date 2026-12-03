@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.openpr.com/news/4701846/visualping-creates-its-10-millionth-website-monitor-13-years",
-      "https://openpr.com/news/4701846/visualping-creates-its-10-millionth-website-monitor-13-years"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.producthunt.com/products/remove-silence",
       "https://producthunt.com/products/remove-silence"
     ],
@@ -3503,6 +3496,13 @@
     "keys": [
       "community:https://www.producthunt.com/products/reverbot",
       "https://producthunt.com/products/reverbot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50746555",
+      "https://slashlink.app/"
     ],
     "alerted": false
   }
