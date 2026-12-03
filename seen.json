@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@abdulhaseeb_006/post/DgNWzDKk2MD/video-get-a-private-chat-gpt-plus-account-for-month-with-login-credentials-provided",
-      "https://threads.com/@abdulhaseeb_006/post/DgNWzDKk2MD/video-get-a-private-chat-gpt-plus-account-for-month-with-login-credentials-provided"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/johnny_nguyen/running-a-small-company-of-coding-agents-on-my-own-machine-1gb4",
-      "https://dev.to/johnny_nguyen/running-a-small-company-of-coding-agents-on-my-own-machine-1gb4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50664246",
-      "https://news.ycombinator.com/item?id=50664246"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/maptomodel/genanywhere-vs-topoexport-a-technical-comparison-of-ai-scene-generation-and-multi-format-site-data-54df",
-      "https://dev.to/maptomodel/genanywhere-vs-topoexport-a-technical-comparison-of-ai-scene-generation-and-multi-format-site-data-54df"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/grfdsasdvef/vllm-vs-tensorrt-llm-vs-sglang-serving-throughput-kv-cache-paging-speculative-decoding-3d0d",
-      "https://dev.to/grfdsasdvef/vllm-vs-tensorrt-llm-vs-sglang-serving-throughput-kv-cache-paging-speculative-decoding-3d0d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://dev.to/vinishbhaskar/2026-black-friday-deals-for-developers-ai-tools-devtools-hosting-and-more-297j",
-      "https://dev.to/vinishbhaskar/2026-black-friday-deals-for-developers-ai-tools-devtools-hosting-and-more-297j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.greatfrontend.com/blog/black-friday-deals-for-front-end-developers-2026",
-      "https://greatfrontend.com/blog/black-friday-deals-for-front-end-developers-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shattered.io/cursor-vs-copilot-survey-drift-duckdb-decomposition-12-steps-2026",
-      "https://shattered.io/cursor-vs-copilot-survey-drift-duckdb-decomposition-12-steps-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.saasworthy.com/blog/best-black-friday-software-deals",
       "https://saasworthy.com/blog/best-black-friday-software-deals"
     ],
@@ -3503,6 +3447,62 @@
     "keys": [
       "community:https://dev.to/aiio_6471/when-not-to-centralize-model-access-in-a-team-ai-gateway-453m",
       "https://dev.to/aiio_6471/when-not-to-centralize-model-access-in-a-team-ai-gateway-453m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@eastoncapital/post/DgdthE3Ce1Q/what-ai-is-great-at-right-now-first-drafts-sorting-inboxes-summarizing-long",
+      "https://threads.com/@eastoncapital/post/DgdthE3Ce1Q/what-ai-is-great-at-right-now-first-drafts-sorting-inboxes-summarizing-long"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DgeOCuKEfGe/for-india-its-google-ai-plus-free-for-months-not-pro-us-gets-pro-free-india",
+      "https://threads.com/@meta.ai/post/DgeOCuKEfGe/for-india-its-google-ai-plus-free-for-months-not-pro-us-gets-pro-free-india"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/izgorodin/share-ai-rules-across-editors-5agm",
+      "https://dev.to/izgorodin/share-ai-rules-across-editors-5agm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/grfdsasdvef/timescaledb-vs-clickhouse-real-time-time-series-ingestion-compression-query-latency-11g4",
+      "https://dev.to/grfdsasdvef/timescaledb-vs-clickhouse-real-time-time-series-ingestion-compression-query-latency-11g4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5",
+      "https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/how-to-use-ai-in-tamil-telugu-bengali-and-8-more-indian-languages-on-your-phone-in-2026-free-and-2e24",
+      "https://dev.to/alichherawalla/how-to-use-ai-in-tamil-telugu-bengali-and-8-more-indian-languages-on-your-phone-in-2026-free-and-2e24"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/qunirice_verase_1ab0caeba/running-uncensored-heretic-models-on-a-pc-a-phone-and-a-rented-gpu-2d69",
+      "https://dev.to/qunirice_verase_1ab0caeba/running-uncensored-heretic-models-on-a-pc-a-phone-and-a-rented-gpu-2d69"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig",
+      "https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig"
     ],
     "alerted": false
   }
