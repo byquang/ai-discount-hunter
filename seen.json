@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://vineyardgazette.com/wp-content/uploads/2026/11/112726.pdf",
-      "https://vineyardgazette.com/wp-content/uploads/2026/11/112726.pdf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/Coupert/videos/the-tricky-part-several-of-these-black-friday-giveaways-reward-the-first-shopper/1629831752158543",
-      "https://facebook.com/Coupert/videos/the-tricky-part-several-of-these-black-friday-giveaways-reward-the-first-shopper/1629831752158543"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@trendspider/post/DgNboOUFucI/feast-on-this-deal-before-its-gone-get-our-best-discount-of-the-year-free",
-      "https://threads.com/@trendspider/post/DgNboOUFucI/feast-on-this-deal-before-its-gone-get-our-best-discount-of-the-year-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sebbasstian/cach-dung-claude-code-mods-panes-lenh-va-tool-guards-57f2",
-      "https://dev.to/sebbasstian/cach-dung-claude-code-mods-panes-lenh-va-tool-guards-57f2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@trendspider/post/DgOZX6jlIcl/you-wont-get-a-better-deal-than-this-off-in-free-bonuses-ends-tomorrow-chart",
-      "https://threads.com/@trendspider/post/DgOZX6jlIcl/you-wont-get-a-better-deal-than-this-off-in-free-bonuses-ends-tomorrow-chart"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@abdulhaseeb_006/post/DgNWzDKk2MD/video-get-a-private-chat-gpt-plus-account-for-month-with-login-credentials-provided",
       "https://threads.com/@abdulhaseeb_006/post/DgNWzDKk2MD/video-get-a-private-chat-gpt-plus-account-for-month-with-login-credentials-provided"
     ],
@@ -3503,6 +3468,41 @@
     "keys": [
       "community:https://dev.to/arenapulse/ai-still-cant-improve-itself-the-live-leaderboards-already-told-us-4h19",
       "https://dev.to/arenapulse/ai-still-cant-improve-itself-the-live-leaderboards-already-told-us-4h19"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@dailywebdesign/post/DgcnSN6G40i/cursor-is-not-a-month-anymore-pro-at-is-a-legacy-plan-and-most-pricing-posts",
+      "https://threads.com/@dailywebdesign/post/DgcnSN6G40i/cursor-is-not-a-month-anymore-pro-at-is-a-legacy-plan-and-most-pricing-posts"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/datago_8008/cost-per-accepted-output-free-vs-paid-vs-self-hosted-4eff",
+      "https://dev.to/datago_8008/cost-per-accepted-output-free-vs-paid-vs-self-hosted-4eff"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aidy029/what-is-an-aeo-company-tool-vendors-agencies-and-consultancies-4nh8",
+      "https://dev.to/aidy029/what-is-an-aeo-company-tool-vendors-agencies-and-consultancies-4nh8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50740545",
+      "https://news.ycombinator.com/item?id=50740545"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aiio_6471/when-not-to-centralize-model-access-in-a-team-ai-gateway-453m",
+      "https://dev.to/aiio_6471/when-not-to-centralize-model-access-in-a-team-ai-gateway-453m"
     ],
     "alerted": false
   }
