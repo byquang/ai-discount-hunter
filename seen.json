@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/technaom/eight-things-happened-in-ai-today-the-one-worth-your-attention-is-gemini-4-neon-4c27",
-      "https://dev.to/technaom/eight-things-happened-in-ai-today-the-one-worth-your-attention-is-gemini-4-neon-4c27"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/epmosgateless/epmos-daily-world-scan-friday-november-27-2026-ajk",
-      "https://dev.to/epmosgateless/epmos-daily-world-scan-friday-november-27-2026-ajk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/delimitter/openai-corrected-gpt-62-billing-limits-hit-40-and-25-faster-one-banked-reset-3iia",
-      "https://dev.to/delimitter/openai-corrected-gpt-62-billing-limits-hit-40-and-25-faster-one-banked-reset-3iia"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50665796",
       "https://github.com/legend-of-alan/ghostmode"
     ],
@@ -3503,6 +3482,27 @@
     "keys": [
       "hn:50747466",
       "https://depthfield.photo/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://heymark.ai/en/guides/blog",
+      "https://heymark.ai/en/guides/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.gpb.org/radio/programs/georgia-today",
+      "https://gpb.org/radio/programs/georgia-today"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://m.yelp.com/biz/clothingforall-new-york",
+      "https://m.yelp.com/biz/clothingforall-new-york"
     ],
     "alerted": false
   }
