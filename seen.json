@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@btibor91/post/DgQhVkxAWVM/looks-like-open-ai-and-lenovo-have-a-new-promo-some-lenovo-windows-p-cs-come",
-      "https://threads.com/@btibor91/post/DgQhVkxAWVM/looks-like-open-ai-and-lenovo-have-a-new-promo-some-lenovo-windows-p-cs-come"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@dailyprompter/post/DgQnueVEbWW/price-tracker-that-texts-you-claude-code-can-write-a-small-program-on-your",
       "https://threads.com/@dailyprompter/post/DgQnueVEbWW/price-tracker-that-texts-you-claude-code-can-write-a-small-program-on-your"
     ],
@@ -3503,6 +3496,13 @@
     "keys": [
       "community:https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg",
       "https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50761623",
+      "https://leanpub.com/quantum-computing-for-software-engineers"
     ],
     "alerted": false
   }
