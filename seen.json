@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/higgsfield_ai/status/2126305657473409529",
-      "https://x.com/higgsfield_ai/status/2126305657473409529"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://x.com/marcusyul/status/2126289326342574142",
       "https://x.com/marcusyul/status/2126289326342574142"
     ],
@@ -3503,6 +3496,13 @@
     "keys": [
       "community:https://dev.to/tamizuddin/tailwind-css-v4-deep-dive-architecture-oxide-engine-and-performance-upgrades-5n6",
       "https://dev.to/tamizuddin/tailwind-css-v4-deep-dive-architecture-oxide-engine-and-performance-upgrades-5n6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50757235",
+      "https://github.com/kanunilabsdev/support"
     ],
     "alerted": false
   }
