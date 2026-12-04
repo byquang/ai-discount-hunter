@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@dailyprompter/post/DgQnueVEbWW/price-tracker-that-texts-you-claude-code-can-write-a-small-program-on-your",
-      "https://threads.com/@dailyprompter/post/DgQnueVEbWW/price-tracker-that-texts-you-claude-code-can-write-a-small-program-on-your"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/felix8686/muse-invite-code-vo9i5q-how-to-get-1-billion-free-tokens-and-what-i-actually-use-muse-for-49fa",
-      "https://dev.to/felix8686/muse-invite-code-vo9i5q-how-to-get-1-billion-free-tokens-and-what-i-actually-use-muse-for-49fa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/frankchu/1000x-off-the-book-that-taught-ai-just-quit-137b",
-      "https://dev.to/frankchu/1000x-off-the-book-that-taught-ai-just-quit-137b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vidraft_lab/oneulyi-hangug-ai-sunwi-2026-11-28-gongin-bencimakeu-1wi-14gae-daunrodeu-1wi-pocket-darwin-180b-gguf-1fcp",
-      "https://dev.to/vidraft_lab/oneulyi-hangug-ai-sunwi-2026-11-28-gongin-bencimakeu-1wi-14gae-daunrodeu-1wi-pocket-darwin-180b-gguf-1fcp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50674351",
-      "https://news.ycombinator.com/item?id=50674351"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@higgsfield.ai/post/DgPospRkWMi/video-higgsfield-black-friday-less-than-hours-left-for-the-secret-plan-comment-secret",
       "https://threads.com/@higgsfield.ai/post/DgPospRkWMi/video-higgsfield-black-friday-less-than-hours-left-for-the-secret-plan-comment-secret"
     ],
@@ -3503,6 +3461,48 @@
     "keys": [
       "hn:50761623",
       "https://leanpub.com/quantum-computing-for-software-engineers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/faizzyhon/how-i-built-pocketbot-a-fine-tuned-chatbot-that-runs-entirely-in-the-browser-3hnl",
+      "https://dev.to/faizzyhon/how-i-built-pocketbot-a-fine-tuned-chatbot-that-runs-entirely-in-the-browser-3hnl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/udaipurai/your-next-customer-may-ask-chatgpt-not-google-getting-found-in-ai-answers-983",
+      "https://dev.to/udaipurai/your-next-customer-may-ask-chatgpt-not-google-getting-found-in-ai-answers-983"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/udaipurai/the-2-am-receptionist-what-a-hinglish-ai-voice-agent-can-and-cannot-do-4blm",
+      "https://dev.to/udaipurai/the-2-am-receptionist-what-a-hinglish-ai-voice-agent-can-and-cannot-do-4blm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yzh317179958/unifying-storefront-ai-chat-and-email-tickets-with-order-logistics-and-inventory-systems-1e6j",
+      "https://dev.to/yzh317179958/unifying-storefront-ai-chat-and-email-tickets-with-order-logistics-and-inventory-systems-1e6j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/udaipurai/what-does-ai-actually-cost-to-run-in-a-small-business-223j",
+      "https://dev.to/udaipurai/what-does-ai-actually-cost-to-run-in-a-small-business-223j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11",
+      "https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11"
     ],
     "alerted": false
   }
