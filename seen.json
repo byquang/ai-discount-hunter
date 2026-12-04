@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@dearklairs.club/post/DgQ6uhwAD_F/video-blue-black-friday-written-in-the-sky-blue-drop-m-l-free-pro-cream-with-blue",
-      "https://threads.com/@dearklairs.club/post/DgQ6uhwAD_F/video-blue-black-friday-written-in-the-sky-blue-drop-m-l-free-pro-cream-with-blue"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@brianredway_/post/DgQ0FUWNhE1/video-in-our-free-ai-tool-countdown-scrapling-pull-data-from-almost-any-website-and",
-      "https://threads.com/@brianredway_/post/DgQ0FUWNhE1/video-in-our-free-ai-tool-countdown-scrapling-pull-data-from-almost-any-website-and"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/protovisionlab/i-built-lumen-a-self-hosted-esp32-smart-lighting-controller-with-web-ui-floor-plans-home-2505",
-      "https://dev.to/protovisionlab/i-built-lumen-a-self-hosted-esp32-smart-lighting-controller-with-web-ui-floor-plans-home-2505"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/villabitai/architecting-an-ai-powered-local-seo-system-for-real-estate-brokerages-ggl",
-      "https://dev.to/villabitai/architecting-an-ai-powered-local-seo-system-for-real-estate-brokerages-ggl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/jagdeepsinghrana/how-i-made-my-wordpress-site-readable-to-ai-assistants-llmstxt-json-ld-59a4",
       "https://dev.to/jagdeepsinghrana/how-i-made-my-wordpress-site-readable-to-ai-assistants-llmstxt-json-ld-59a4"
     ],
@@ -3503,6 +3475,34 @@
     "keys": [
       "open-web:https://www.instagram.com/p/DgfUMOnsGj4",
       "https://instagram.com/p/DgfUMOnsGj4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ElitzaVasileva/status/2128835191728705925",
+      "https://x.com/ElitzaVasileva/status/2128835191728705925"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DggrIyCIHKf/recording-the-course-this-month-the-free-vault-has-prompts-by-category",
+      "https://threads.com/@agentprompts.ai/post/DggrIyCIHKf/recording-the-course-this-month-the-free-vault-has-prompts-by-category"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/htekdev/build-the-moat-not-the-app-5cp1",
+      "https://dev.to/htekdev/build-the-moat-not-the-app-5cp1"
     ],
     "alerted": false
   }
