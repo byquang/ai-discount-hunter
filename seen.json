@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/jagdeepsinghrana/how-i-made-my-wordpress-site-readable-to-ai-assistants-llmstxt-json-ld-59a4",
-      "https://dev.to/jagdeepsinghrana/how-i-made-my-wordpress-site-readable-to-ai-assistants-llmstxt-json-ld-59a4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jistudio/connect-claude-desktop-cursor-to-live-tiktok-shop-shopee-youtube-transcripts-via-1i3o",
-      "https://dev.to/jistudio/connect-claude-desktop-cursor-to-live-tiktok-shop-shopee-youtube-transcripts-via-1i3o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tamizuddin/orchestrating-multiple-ai-coding-agents-one-task-parallel-terminals-unified-git-workflow-29ce",
-      "https://dev.to/tamizuddin/orchestrating-multiple-ai-coding-agents-one-task-parallel-terminals-unified-git-workflow-29ce"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/986277",
-      "https://ozbargain.com.au/node/986277"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://better-design.com/blog/opencode",
       "https://better-design.com/blog/opencode"
     ],
@@ -3503,6 +3475,34 @@
     "keys": [
       "community:https://dev.to/htekdev/build-the-moat-not-the-app-5cp1",
       "https://dev.to/htekdev/build-the-moat-not-the-app-5cp1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o",
+      "https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92",
+      "https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/forgottenl5/half-the-ai-crawlers-hitting-my-tiny-site-were-fakes-4ha5",
+      "https://dev.to/forgottenl5/half-the-ai-crawlers-hitting-my-tiny-site-were-fakes-4ha5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n",
+      "https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n"
     ],
     "alerted": false
   }
