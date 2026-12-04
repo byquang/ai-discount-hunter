@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "hn:50667373",
-      "https://wots.io/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/andriyvk/5-google-news-scrapers-on-the-same-queries-full-text-direct-links-several-countries-in-one-run-5e05",
-      "https://dev.to/andriyvk/5-google-news-scrapers-on-the-same-queries-full-text-direct-links-several-countries-in-one-run-5e05"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jaafarmourtada/fine-tuning-an-llm-what-courses-ask-you-to-know-and-build-3acp",
-      "https://dev.to/jaafarmourtada/fine-tuning-an-llm-what-courses-ask-you-to-know-and-build-3acp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/caotiendat/td-manga-studio-v134-pro-phan-mem-dich-truyen-tranh-manga-manhwa-manhua-webtoon-cho-windows-4oak",
-      "https://dev.to/caotiendat/td-manga-studio-v134-pro-phan-mem-dich-truyen-tranh-manga-manhwa-manhua-webtoon-cho-windows-4oak"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50667780",
-      "https://news.ycombinator.com/item?id=50667780"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aresotik/status/2126289411424108735",
-      "https://x.com/aresotik/status/2126289411424108735"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/mattshumer_/status/2126287844134048166",
-      "https://x.com/mattshumer_/status/2126287844134048166"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/higgsfield/status/2126123075221569655",
-      "https://x.com/higgsfield/status/2126123075221569655"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jay_flyppt/how-to-build-a-promotion-interview-presentation-around-evidence-trade-offs-and-a-90-day-plan-egl",
-      "https://dev.to/jay_flyppt/how-to-build-a-promotion-interview-presentation-around-evidence-trade-offs-and-a-90-day-plan-egl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_2b97253d485eae7fa06d7/removebg-shutting-down-dec-1-2026-migration-checklist-standalone-alternatives-no-canva-pro-2eo7",
-      "https://dev.to/_2b97253d485eae7fa06d7/removebg-shutting-down-dec-1-2026-migration-checklist-standalone-alternatives-no-canva-pro-2eo7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/malek_aitouaret_f026758c/my-llm-compiler-fixed-a-students-bug-nobody-asked-it-to-1oab",
-      "https://dev.to/malek_aitouaret_f026758c/my-llm-compiler-fixed-a-students-bug-nobody-asked-it-to-1oab"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/savlume/the-hidden-math-of-a-deal-modeling-shipping-tax-and-fees-before-you-call-it-a-discount-clf",
       "https://dev.to/savlume/the-hidden-math-of-a-deal-modeling-shipping-tax-and-fees-before-you-call-it-a-discount-clf"
     ],
@@ -3503,6 +3426,83 @@
     "keys": [
       "hn:50754860",
       "https://drawsolve.com/blog/building-with-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nrqa__/status/2128587462117359870/video/1",
+      "https://x.com/nrqa__/status/2128587462117359870/video/1"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@ariacodez/post/Dgd9qSSkp0z/video-comment-claude-and-ill-send-you-the-ultra-link-full-setup-claude-ultra-is-free",
+      "https://threads.com/@ariacodez/post/Dgd9qSSkp0z/video-comment-claude-and-ill-send-you-the-ultra-link-full-setup-claude-ultra-is-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@higgsfield.ai/post/Dgf-clhEdH-/video-you-asked-for-it-we-heard-you-were-now-offering-up-to-cashback-on-seedance",
+      "https://threads.com/@higgsfield.ai/post/Dgf-clhEdH-/video-you-asked-for-it-we-heard-you-were-now-offering-up-to-cashback-on-seedance"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@workflow_aitools/post/DgcngdAH1HR/ai-coding-google-ai-student-offer-yr-free-us-pro-countries-plus-one-google-com",
+      "https://threads.com/@workflow_aitools/post/DgcngdAH1HR/ai-coding-google-ai-student-offer-yr-free-us-pro-countries-plus-one-google-com"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sugukavi/altercontacts-tutorial-how-brokers-use-voice-notes-to-never-lose-a-buyer-mid-deal-2g61",
+      "https://dev.to/sugukavi/altercontacts-tutorial-how-brokers-use-voice-notes-to-never-lose-a-buyer-mid-deal-2g61"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/project-quantum-leap/",
+      "https://blog.cloudflare.com/project-quantum-leap"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/magnus_ferm/dev-news-digest-4-dec-2026-0600-3c04",
+      "https://dev.to/magnus_ferm/dev-news-digest-4-dec-2026-0600-3c04"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sugukavi/how-to-use-rankspot-for-niche-b2b-low-volume-high-intent-queries-are-where-the-value-is-4g0l",
+      "https://dev.to/sugukavi/how-to-use-rankspot-for-niche-b2b-low-volume-high-intent-queries-are-where-the-value-is-4g0l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thirumalaivasangj3/metas-299-muse-charm-a-pocket-ai-agent-that-works-without-your-phone-29ck",
+      "https://dev.to/thirumalaivasangj3/metas-299-muse-charm-a-pocket-ai-agent-that-works-without-your-phone-29ck"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sugukavi/how-to-test-your-yoroll-game-before-you-publish-the-first-playthrough-checklist-21bg",
+      "https://dev.to/sugukavi/how-to-test-your-yoroll-game-before-you-publish-the-first-playthrough-checklist-21bg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/ai-sdk-7-1",
+      "https://vercel.com/blog/ai-sdk-7-1"
     ],
     "alerted": false
   }
