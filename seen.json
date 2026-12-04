@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/marcusyul/status/2126289326342574142",
-      "https://x.com/marcusyul/status/2126289326342574142"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/moonya_ai_84a1d03cbdd2aff/one-long-video-into-30-shorts-the-copyable-loop-and-the-rights-constraint-227b",
-      "https://dev.to/moonya_ai_84a1d03cbdd2aff/one-long-video-into-30-shorts-the-copyable-loop-and-the-rights-constraint-227b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/momin_aziz_1/how-we-cut-coding-agent-tokens-without-breaking-the-prompt-cache-n6i",
-      "https://dev.to/momin_aziz_1/how-we-cut-coding-agent-tokens-without-breaking-the-prompt-cache-n6i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/turbogen_app/how-much-does-ai-video-cost-per-second-in-2026-seedance-25-vs-kling-40-vs-grok-imagine-15-vs-3o7e",
-      "https://dev.to/turbogen_app/how-much-does-ai-video-cost-per-second-in-2026-seedance-25-vs-kling-40-vs-grok-imagine-15-vs-3o7e"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50670874",
-      "https://labs.opentangle.com/after-proof"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/opencode-bridge/opencode-bridge-a-local-openai-compatible-api-and-chat-for-opencode-models-1447",
-      "https://dev.to/opencode-bridge/opencode-bridge-a-local-openai-compatible-api-and-chat-for-opencode-models-1447"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nityasha/your-ai-agent-cant-plan-your-day-because-there-is-no-format-for-it-3glg",
       "https://dev.to/nityasha/your-ai-agent-cant-plan-your-day-because-there-is-no-format-for-it-3glg"
     ],
@@ -3503,6 +3461,48 @@
     "keys": [
       "hn:50757235",
       "https://github.com/kanunilabsdev/support"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@janm_ux/post/DgfkielAv7F/get-new-user-bonus-credits-on-tripo-ai-here-with-black-friday-discount-of-up-to",
+      "https://threads.com/@janm_ux/post/DgfkielAv7F/get-new-user-bonus-credits-on-tripo-ai-here-with-black-friday-discount-of-up-to"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sunnydachs/i-killed-an-always-on-agent-mid-task-the-work-ran-twice-4hpn",
+      "https://dev.to/sunnydachs/i-killed-an-always-on-agent-mid-task-the-work-ran-twice-4hpn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vibefix/lovable-app-security-check-7-steps-on-your-live-app-ibb",
+      "https://dev.to/vibefix/lovable-app-security-check-7-steps-on-your-live-app-ibb"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vibefix/who-can-test-my-ai-built-app-after-publishing-7-steps-1g2c",
+      "https://dev.to/vibefix/who-can-test-my-ai-built-app-after-publishing-7-steps-1g2c"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl",
+      "https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd",
+      "https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd"
     ],
     "alerted": false
   }
