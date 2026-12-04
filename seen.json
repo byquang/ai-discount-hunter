@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/CreaoAI/status/2125952715406590307",
-      "https://x.com/CreaoAI/status/2125952715406590307"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@eric_chang_tinyamzseller/post/DgOeIX8krl5/four-claude-code-plugins-worth-installing-free-llmapi-hundreds-of-free-models",
-      "https://threads.com/@eric_chang_tinyamzseller/post/DgOeIX8krl5/four-claude-code-plugins-worth-installing-free-llmapi-hundreds-of-free-models"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-      "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/how-to-host-an-ai-podcast-platform-on-bluehost-1l05",
-      "https://dev.to/voice_developer/how-to-host-an-ai-podcast-platform-on-bluehost-1l05"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/mrruhid/what-we-learned-building-a-self-hosted-laravel-cms-with-55-languages-and-per-language-urls-46jl",
       "https://dev.to/mrruhid/what-we-learned-building-a-self-hosted-laravel-cms-with-55-languages-and-per-language-urls-46jl"
     ],
@@ -3503,6 +3475,34 @@
     "keys": [
       "community:https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck",
       "https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/mai-image-2-3",
+      "https://producthunt.com/products/mai-image-2-3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50759296",
+      "https://padar.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50759243",
+      "https://github.com/oliver-zehentleitner/maity"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/macex",
+      "https://producthunt.com/products/macex"
     ],
     "alerted": false
   }
