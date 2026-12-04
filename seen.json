@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hacksgr/glarity-chatgpt-summary-translate-anypage-4468-17k4",
-      "https://dev.to/hacksgr/glarity-chatgpt-summary-translate-anypage-4468-17k4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50667373",
       "https://wots.io/"
     ],
@@ -3503,6 +3496,13 @@
     "keys": [
       "open-web:https://www.facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754",
       "https://facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50754860",
+      "https://drawsolve.com/blog/building-with-ai"
     ],
     "alerted": false
   }
