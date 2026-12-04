@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/mrruhid/what-we-learned-building-a-self-hosted-laravel-cms-with-55-languages-and-per-language-urls-46jl",
-      "https://dev.to/mrruhid/what-we-learned-building-a-self-hosted-laravel-cms-with-55-languages-and-per-language-urls-46jl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jpster/i-built-a-free-study-platform-with-spaced-repetition-practice-exams-and-ai-5dl6",
-      "https://dev.to/jpster/i-built-a-free-study-platform-with-spaced-repetition-practice-exams-and-ai-5dl6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jpster/ai-doesnt-turn-anyone-into-a-developer-4558",
-      "https://dev.to/jpster/ai-doesnt-turn-anyone-into-a-developer-4558"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://affinityally.com/appsumo-black-friday-deals",
       "https://affinityally.com/appsumo-black-friday-deals"
     ],
@@ -3503,6 +3475,34 @@
     "keys": [
       "community:https://www.producthunt.com/products/macex",
       "https://producthunt.com/products/macex"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/stretchcloud/status/2128800228774236463",
+      "https://x.com/stretchcloud/status/2128800228774236463"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@the.rexcodes/video/Dgf_HidEm2I/video-comment-claude-and-ill-dm-you-the-setup-claude-ultra-plan-is-free-for-months",
+      "https://threads.com/@the.rexcodes/video/Dgf_HidEm2I/video-comment-claude-and-ill-dm-you-the-setup-claude-ultra-plan-is-free-for-months"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tabi-110/oc-outfit-ideas-a-repeatable-prompt-structure-for-original-character-design-2fi",
+      "https://dev.to/tabi-110/oc-outfit-ideas-a-repeatable-prompt-structure-for-original-character-design-2fi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/clerwells-proactive-ai-is-here-its-own-models-a-personal-agent-that-speaks-first-and-ai-workers-5hdm",
+      "https://dev.to/paullovelace/clerwells-proactive-ai-is-here-its-own-models-a-personal-agent-that-speaks-first-and-ai-workers-5hdm"
     ],
     "alerted": false
   }
