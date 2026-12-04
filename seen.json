@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/nityasha/your-ai-agent-cant-plan-your-day-because-there-is-no-format-for-it-3glg",
-      "https://dev.to/nityasha/your-ai-agent-cant-plan-your-day-because-there-is-no-format-for-it-3glg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.powerfulai.tools/blog/best-ai-for-coding",
-      "https://powerfulai.tools/blog/best-ai-for-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=XJteX6mMJaY",
-      "https://youtube.com/watch?v=XJteX6mMJaY"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://www.kimi.ai/resources/free-ai-agents",
-      "https://kimi.ai/resources/free-ai-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shattered.io/mai-code-2-github-copilot-vs-code-jetbrains-two-models-seven-plans-nov-27",
-      "https://shattered.io/mai-code-2-github-copilot-vs-code-jetbrains-two-models-seven-plans-nov-27"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.sfgate.com/shopping/article/1min-ai-lifetime-subscription-deal-22549918.php",
-      "https://sfgate.com/shopping/article/1min-ai-lifetime-subscription-deal-22549918.php"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/theamirafridi/videos/claude-just-got-claude-apps-huge-upgrade-claudeai-claudeapps-anthropic/2931035967269069",
-      "https://facebook.com/theamirafridi/videos/claude-just-got-claude-apps-huge-upgrade-claudeai-claudeapps-anthropic/2931035967269069"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Route2FI/status/2126337643495489969",
-      "https://x.com/Route2FI/status/2126337643495489969"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/KanikaBK/status/2126329448425472186",
-      "https://x.com/KanikaBK/status/2126329448425472186"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/CreaoAI/status/2125952715406590307",
       "https://x.com/CreaoAI/status/2125952715406590307"
     ],
@@ -3503,6 +3440,69 @@
     "keys": [
       "community:https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd",
       "https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/k2sbhai/status/2128731464179359964",
+      "https://x.com/k2sbhai/status/2128731464179359964"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/curioandcase/5-free-ai-tools-worth-one-hour-each-a-beginners-plan-no-card-needed-14j3",
+      "https://dev.to/curioandcase/5-free-ai-tools-worth-one-hour-each-a-beginners-plan-no-card-needed-14j3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in",
+      "https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/matthewhaws/stablecoin-development-in-2026-types-costs-and-compliance-explained-5eb8",
+      "https://dev.to/matthewhaws/stablecoin-development-in-2026-types-costs-and-compliance-explained-5eb8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techleadsclub/build-a-repeatable-ugc-testing-system-with-ai-ugc-ads-hh3",
+      "https://dev.to/techleadsclub/build-a-repeatable-ugc-testing-system-with-ai-ugc-ads-hh3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50758238",
+      "https://inferencejungle.com/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a",
+      "https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck",
+      "https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck"
     ],
     "alerted": false
   }
