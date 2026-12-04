@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@higgsfield.ai/post/DgPospRkWMi/video-higgsfield-black-friday-less-than-hours-left-for-the-secret-plan-comment-secret",
-      "https://threads.com/@higgsfield.ai/post/DgPospRkWMi/video-higgsfield-black-friday-less-than-hours-left-for-the-secret-plan-comment-secret"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/divyanshihospitalitygoa1/chef-on-call-in-candolim-goa-private-chef-services-for-villas-hk4",
-      "https://dev.to/divyanshihospitalitygoa1/chef-on-call-in-candolim-goa-private-chef-services-for-villas-hk4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/create-multilingual-voice-content-with-elevenlabs-43d5",
-      "https://dev.to/voice_developer/create-multilingual-voice-content-with-elevenlabs-43d5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shivaysinghrajput/nvidia-lost-half-its-value-while-revenue-doubled-what-builders-should-learn-from-ais-wildest-week-1m5a",
-      "https://dev.to/shivaysinghrajput/nvidia-lost-half-its-value-while-revenue-doubled-what-builders-should-learn-from-ais-wildest-week-1m5a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/deploy-a-voice-cloning-demo-app-from-code-to-live-website-2poo",
-      "https://dev.to/voice_developer/deploy-a-voice-cloning-demo-app-from-code-to-live-website-2poo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/openai-just-countersued-apple-and-the-ai-device-race-is-now-a-courtroom-fight-3cog",
-      "https://dev.to/paullovelace/openai-just-countersued-apple-and-the-ai-device-race-is-now-a-courtroom-fight-3cog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alexanderdetkov/ai-agents-suck-on-computers-but-are-amazing-on-phones-1pjd",
-      "https://dev.to/alexanderdetkov/ai-agents-suck-on-computers-but-are-amazing-on-phones-1pjd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgKsdBRhBKS",
-      "https://instagram.com/p/DgKsdBRhBKS"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@dearklairs.club/post/DgQ6uhwAD_F/video-blue-black-friday-written-in-the-sky-blue-drop-m-l-free-pro-cream-with-blue",
       "https://threads.com/@dearklairs.club/post/DgQ6uhwAD_F/video-blue-black-friday-written-in-the-sky-blue-drop-m-l-free-pro-cream-with-blue"
     ],
@@ -3503,6 +3447,62 @@
     "keys": [
       "community:https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11",
       "https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.costperform.com/olivia-the-ai-assistant-for-costperform-insights",
+      "https://costperform.com/olivia-the-ai-assistant-for-costperform-insights"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://wiki.heptabase.com/changelog/changelog",
+      "https://wiki.heptabase.com/changelog/changelog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ukrmedia.news/en/science-tech/naikrashchi-bezkoshtovni-shi-servisy-velykyi-hid",
+      "https://ukrmedia.news/en/science-tech/naikrashchi-bezkoshtovni-shi-servisy-velykyi-hid"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/eatnaya/posts/youve-seen-it-youve-asked-about-it-and-now-it-could-be-yours-this-holiday-season/1805166414943754",
+      "https://facebook.com/eatnaya/posts/youve-seen-it-youve-asked-about-it-and-now-it-could-be-yours-this-holiday-season/1805166414943754"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts",
+      "https://dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/reel/DgcSlKhhJxz",
+      "https://instagram.com/reel/DgcSlKhhJxz"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.trebuchet-magazine.com/accept-the-otherworldly-then-enter",
+      "https://trebuchet-magazine.com/accept-the-otherworldly-then-enter"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/p/DgfUMOnsGj4",
+      "https://instagram.com/p/DgfUMOnsGj4"
     ],
     "alerted": false
   }
