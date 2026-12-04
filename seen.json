@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://better-design.com/blog/opencode",
-      "https://better-design.com/blog/opencode"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgMeDC6BI2h?hl=da",
-      "https://instagram.com/p/DgMeDC6BI2h?hl=da"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://fishaudio.startupworld.com",
-      "https://fishaudio.startupworld.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://benchlm.ai/blog/posts/llm-news-november-28-2026",
       "https://benchlm.ai/blog/posts/llm-news-november-28-2026"
     ],
@@ -3503,6 +3482,27 @@
     "keys": [
       "community:https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n",
       "https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://outwar.com/news?all=1",
+      "https://outwar.com/news?all=1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50767121",
+      "https://losslesslocker.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50767278",
+      "https://superdurable.io/"
     ],
     "alerted": false
   }
