@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "hn:50665796",
-      "https://github.com/legend-of-alan/ghostmode"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tamizuddin/when-ai-agents-disagree-orchestrating-multiple-models-for-smarter-code-reviews-2kac",
-      "https://dev.to/tamizuddin/when-ai-agents-disagree-orchestrating-multiple-models-for-smarter-code-reviews-2kac"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/angel_usa_66a965580f5a70f/adding-schema-markup-to-a-food-ingredient-website-in-react-5a1j",
-      "https://dev.to/angel_usa_66a965580f5a70f/adding-schema-markup-to-a-food-ingredient-website-in-react-5a1j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.fabrico.io/blog/cake-production-line-oee",
-      "https://fabrico.io/blog/cake-production-line-oee"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.speechtherapypd.com",
-      "https://speechtherapypd.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/cyrilXBT/status/2126239670304657768",
-      "https://x.com/cyrilXBT/status/2126239670304657768"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/hacksgr/glarity-chatgpt-summary-translate-anypage-4468-17k4",
       "https://dev.to/hacksgr/glarity-chatgpt-summary-translate-anypage-4468-17k4"
     ],
@@ -3503,6 +3461,48 @@
     "keys": [
       "open-web:https://m.yelp.com/biz/clothingforall-new-york",
       "https://m.yelp.com/biz/clothingforall-new-york"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.datadoe.com/blog",
+      "https://datadoe.com/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.christos.studio/en/blog",
+      "https://christos.studio/en/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/p/DgcD-7zo0WK",
+      "https://instagram.com/p/DgcD-7zo0WK"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://newn.ai/workspace",
+      "https://newn.ai/workspace"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://www.linkedin.com/pulse/november-social-media-updates-ibrahim-mahmoud-0v5lc",
+      "https://linkedin.com/pulse/november-social-media-updates-ibrahim-mahmoud-0v5lc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754",
+      "https://facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754"
     ],
     "alerted": false
   }
