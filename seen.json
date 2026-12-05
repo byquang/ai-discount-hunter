@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://benchlm.ai/blog/posts/llm-news-november-28-2026",
-      "https://benchlm.ai/blog/posts/llm-news-november-28-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shattered.io/oppo-coloros-17-paid-ai-features-289-rupees-credits-nov-28",
-      "https://shattered.io/oppo-coloros-17-paid-ai-features-289-rupees-credits-nov-28"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/chiamaka.onuke/videos/mood-when-your-ai-trainees-are-winning-abeg-if-you-see-me-dancing-just-know-that/1662170495649060",
-      "https://facebook.com/chiamaka.onuke/videos/mood-when-your-ai-trainees-are-winning-abeg-if-you-see-me-dancing-just-know-that/1662170495649060"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/986305",
-      "https://ozbargain.com.au/node/986305",
-      "https://chatgpt.com/?promo_campaign=team-1-month-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/wender",
-      "https://producthunt.com/products/wender"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/sentimentrader/status/2126383051621998674",
-      "https://x.com/sentimentrader/status/2126383051621998674"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@petergyang/post/DgQIiqXmmQZ/also-i-still-have-a-few-claude-max-value-codes-left-for-my-newsletters-annual",
-      "https://threads.com/@petergyang/post/DgQIiqXmmQZ/also-i-still-have-a-few-claude-max-value-codes-left-for-my-newsletters-annual"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/magnus_ferm/dev-news-digest-28-nov-2026-1200-3mj0",
-      "https://dev.to/magnus_ferm/dev-news-digest-28-nov-2026-1200-3mj0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/observeri_technologies_4b/enterprise-risk-for-banks-in-the-uae-2gac",
-      "https://dev.to/observeri_technologies_4b/enterprise-risk-for-banks-in-the-uae-2gac"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/uehara/installing-a-claude-artifact-as-a-mac-or-windows-app-install-open-share-and-uninstall-7cd",
-      "https://dev.to/uehara/installing-a-claude-artifact-as-a-mac-or-windows-app-install-open-share-and-uninstall-7cd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50676368",
-      "https://machinerylearning.eu/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/v0it3ch/your-ai-saas-margin-is-wrong-if-you-only-multiply-tokens-by-price-2ac5",
-      "https://dev.to/v0it3ch/your-ai-saas-margin-is-wrong-if-you-only-multiply-tokens-by-price-2ac5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://1min.ai/x-agent",
       "https://1min.ai/x-agent"
     ],
@@ -3503,6 +3418,90 @@
     "keys": [
       "hn:50767278",
       "https://superdurable.io/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/stretchcloud/status/2128950720112324867",
+      "https://x.com/stretchcloud/status/2128950720112324867"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Amank1412/status/2128921432180830244",
+      "https://x.com/Amank1412/status/2128921432180830244"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/babayagatwt/status/2128915126376092151",
+      "https://x.com/babayagatwt/status/2128915126376092151"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ishanxtwt/status/2128913430606487765",
+      "https://x.com/ishanxtwt/status/2128913430606487765"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/EyeingAI/status/2128906164394225868",
+      "https://x.com/EyeingAI/status/2128906164394225868"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/heyshrutimishra/status/2128445980580221130",
+      "https://x.com/heyshrutimishra/status/2128445980580221130"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3",
+      "https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/teyong_menla_86576dd1b1c2/proven-startup-ideation-tactics-for-edtech-growth-f60",
+      "https://dev.to/teyong_menla_86576dd1b1c2/proven-startup-ideation-tactics-for-edtech-growth-f60"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/andyxxyy/muse-invite-code-p3hrz6-1-billion-free-tokens-for-both-sides-1ad",
+      "https://dev.to/andyxxyy/muse-invite-code-p3hrz6-1-billion-free-tokens-for-both-sides-1ad"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hache231/i-let-8-ai-agents-audit-my-2024-django-project-heres-what-they-found-and-how-i-rebuilt-it-l3e",
+      "https://dev.to/hache231/i-let-8-ai-agents-audit-my-2024-django-project-heres-what-they-found-and-how-i-rebuilt-it-l3e"
     ],
     "alerted": false
   }
