@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
-      "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "official:https://vercel.com/blog/vercel-x",
       "https://vercel.com/blog/vercel-x"
     ],
@@ -3501,6 +3494,13 @@
     "keys": [
       "community:https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395",
       "https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.shopify.com/blog/how-to-use-hashtags",
+      "https://shopify.com/blog/how-to-use-hashtags"
     ],
     "alerted": false
   }
