@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.facebook.com/TechFactsRafee/videos/%E0%B0%88-%E0%B0%B5%E0%B1%86%E0%B0%AC%E0%B1%8D%E0%B0%B8%E0%B1%88%E0%B0%9F%E0%B1%8D-%E0%B0%B8%E0%B1%82%E0%B0%AA%E0%B0%B0%E0%B1%8D-%E0%B0%89%E0%B0%82%E0%B0%A6%E0%B0%BF-students-stop-paying-for-premium-subscriptions-one-website/1145237181314457",
-      "https://facebook.com/TechFactsRafee/videos/%E0%B0%88-%E0%B0%B5%E0%B1%86%E0%B0%AC%E0%B1%8D%E0%B0%B8%E0%B1%88%E0%B0%9F%E0%B1%8D-%E0%B0%B8%E0%B1%82%E0%B0%AA%E0%B0%B0%E0%B1%8D-%E0%B0%89%E0%B0%82%E0%B0%A6%E0%B0%BF-students-stop-paying-for-premium-subscriptions-one-website/1145237181314457"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgR_46WiJIT",
-      "https://instagram.com/p/DgR_46WiJIT"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/medicalfuturist/videos/is-this-how-physicians-will-interact-with-their-ai-agents-in-the-future-i-just-c/1501497145133327",
-      "https://facebook.com/medicalfuturist/videos/is-this-how-physicians-will-interact-with-their-ai-agents-in-the-future-i-just-c/1501497145133327"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/jacob_posel/status/2126437961419866598",
-      "https://x.com/jacob_posel/status/2126437961419866598"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dbsoul/my-morning-check-tried-again-90-seconds-later-on-4-of-the-7-mornings-that-needed-it-the-second-1ocn",
-      "https://dev.to/dbsoul/my-morning-check-tried-again-90-seconds-later-on-4-of-the-7-mornings-that-needed-it-the-second-1ocn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/codestilt/codestilt-120-4bai",
-      "https://dev.to/codestilt/codestilt-120-4bai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
       "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c"
     ],
@@ -3502,6 +3460,48 @@
     "keys": [
       "open-web:https://www.shopify.com/uk/blog/how-to-use-hashtags",
       "https://shopify.com/uk/blog/how-to-use-hashtags"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/letterlint/ai-agent-inboxes-are-the-new-mailinator-your-disposable-email-list-probably-misses-them-32aa",
+      "https://dev.to/letterlint/ai-agent-inboxes-are-the-new-mailinator-your-disposable-email-list-probably-misses-them-32aa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jacobianflux/why-llm-pdf-parsers-miss-vendor-overbilling-live-benchmark-of-deterministic-invoice-table-math-3847",
+      "https://dev.to/jacobianflux/why-llm-pdf-parsers-miss-vendor-overbilling-live-benchmark-of-deterministic-invoice-table-math-3847"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alifar/assistive-agent-optimization-why-seo-may-extend-from-discovery-to-purchase-46l4",
+      "https://dev.to/alifar/assistive-agent-optimization-why-seo-may-extend-from-discovery-to-purchase-46l4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kalininshaw/muse-invite-code-1duf6v-1-billion-tokens-for-both-of-us-1im",
+      "https://dev.to/kalininshaw/muse-invite-code-1duf6v-1-billion-tokens-for-both-of-us-1im"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wayne_lay_957709c8ebac47a/cheapest-cloud-gpu-for-ai-in-december-2026-the-027-059-floor-44om",
+      "https://dev.to/wayne_lay_957709c8ebac47a/cheapest-cloud-gpu-for-ai-in-december-2026-the-027-059-floor-44om"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/masahirokurokawa/your-agentsmd-doesnt-work-enforce-the-rules-with-hooks-instead-49n",
+      "https://dev.to/masahirokurokawa/your-agentsmd-doesnt-work-enforce-the-rules-with-hooks-instead-49n"
     ],
     "alerted": false
   }
