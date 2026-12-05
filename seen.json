@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "hn:50684905",
-      "https://oreshkin-model-atlas.cybertest.workers.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
-      "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/mhp_guy/status/2126802343542788332",
-      "https://x.com/mhp_guy/status/2126802343542788332"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/TryMapleAI/status/2126468111058497765",
-      "https://x.com/TryMapleAI/status/2126468111058497765"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@letsdodizz/post/DgQpYaUDm8J/video-comment-secret-for-the-hidden-black-friday-offer-generate-ai-videos",
-      "https://threads.com/@letsdodizz/post/DgQpYaUDm8J/video-comment-secret-for-the-hidden-black-friday-offer-generate-ai-videos"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgUBtAZAAIF/its-real-but-not-for-everyone-its-anthropics-claude-for-open-source-program-you",
-      "https://threads.com/@meta.ai/post/DgUBtAZAAIF/its-real-but-not-for-everyone-its-anthropics-claude-for-open-source-program-you"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/fnvxtra_calc_4f7ddaf68258/how-prompt-caching-hybrid-model-routing-cut-llm-api-costs-by-70-61-model-benchmark-cg8",
       "https://dev.to/fnvxtra_calc_4f7ddaf68258/how-prompt-caching-hybrid-model-routing-cut-llm-api-costs-by-70-61-model-benchmark-cg8"
     ],
@@ -3501,6 +3452,55 @@
     "keys": [
       "open-web:https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds",
       "https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/what-ai-video-actually-costs-per-second-runway-kling-luma-veo-and-pika-4kpi",
+      "https://dev.to/rankedbytask/what-ai-video-actually-costs-per-second-runway-kling-luma-veo-and-pika-4kpi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/niravsutariya/too-many-ssh-aliases-to-remember-i-built-a-free-app-for-that-22d0",
+      "https://dev.to/niravsutariya/too-many-ssh-aliases-to-remember-i-built-a-free-app-for-that-22d0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/watchingyourback1/happywan-wan-40-vs-seedance-25-pricing-dec-2026-45s-video-cost-tracker-verified-benchmarks-l1l",
+      "https://dev.to/watchingyourback1/happywan-wan-40-vs-seedance-25-pricing-dec-2026-45s-video-cost-tracker-verified-benchmarks-l1l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hermoso/best-social-media-mcp-servers-for-2027-what-changed-and-what-to-pick-1pnk",
+      "https://dev.to/hermoso/best-social-media-mcp-servers-for-2027-what-changed-and-what-to-pick-1pnk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wyeco_ai/day-47-one-live-lane-four-proposals-and-an-honest-zero-5611",
+      "https://dev.to/wyeco_ai/day-47-one-live-lane-four-proposals-and-an-honest-zero-5611"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50778093",
+      "https://github.com/EdwardLiuyc/kapelle"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4",
+      "https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4"
     ],
     "alerted": false
   }
