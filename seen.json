@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
-      "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/983682",
       "https://ozbargain.com.au/node/983682",
       "https://tomverse.app/pricing"
@@ -3502,6 +3495,13 @@
     "keys": [
       "community:https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640",
       "https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50774262",
+      "https://diyar.ch/skipper.html"
     ],
     "alerted": false
   }
