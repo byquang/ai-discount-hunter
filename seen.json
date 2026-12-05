@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/lbase-novaapi/the-exact-fields-nine-coding-agents-ask-for-when-you-point-them-at-an-openai-compatible-gateway-mlf",
-      "https://dev.to/lbase-novaapi/the-exact-fields-nine-coding-agents-ask-for-when-you-point-them-at-an-openai-compatible-gateway-mlf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.ncl.ac.uk/students/notices-and-events/events/event-items/durham-build-day",
-      "https://ncl.ac.uk/students/notices-and-events/events/event-items/durham-build-day"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=2JkPiDQC7iY",
-      "https://youtube.com/watch?v=2JkPiDQC7iY"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/alicialyttlejamaica/videos/comment-ai-life-and-join-me-on-our-free-ai-life-summit/956953110607985",
-      "https://facebook.com/alicialyttlejamaica/videos/comment-ai-life-and-join-me-on-our-free-ai-life-summit/956953110607985"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/elevenlabsio/videos/this-black-friday-get-access-to-more-the-year-of-more-is-here-a-creator-competit/1473388841391419",
-      "https://facebook.com/elevenlabsio/videos/this-black-friday-get-access-to-more-the-year-of-more-is-here-a-creator-competit/1473388841391419"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/theninjamarketer/videos/today-is-the-day-at-100-pm-et-im-going-live-to-show-you-how-to-take-advantage-of/2227304074816146",
-      "https://facebook.com/theninjamarketer/videos/today-is-the-day-at-100-pm-et-im-going-live-to-show-you-how-to-take-advantage-of/2227304074816146"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.paleycenter.org/events/how-to-prompt-but-think-for-yourself",
-      "https://paleycenter.org/events/how-to-prompt-but-think-for-yourself"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/984667",
-      "https://ozbargain.com.au/node/984667"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/realpython/status/2126700245312586160",
-      "https://x.com/realpython/status/2126700245312586160"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai_dev_planner/ai-recommends-humans-decide-a-12-step-ai-powered-ats-workflow-3i1m",
-      "https://dev.to/ai_dev_planner/ai-recommends-humans-decide-a-12-step-ai-powered-ats-workflow-3i1m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "https://blog.cloudflare.com/ruby2shell-waf-protection"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
       "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents"
     ],
@@ -3502,6 +3425,83 @@
     "keys": [
       "community:https://dev.to/sohel_ahmed_43118ea146970/how-to-automate-data-entry-with-ai-in-2026-263e",
       "https://dev.to/sohel_ahmed_43118ea146970/how-to-automate-data-entry-with-ai-in-2026-263e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/paulai_/status/2128617081851572531",
+      "https://x.com/paulai_/status/2128617081851572531"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@kevbuildsapps/post/DgglepHNsSV/video-claudes-ultra-plan-is-free-for-months-and-claude-just-hacked-seedance-connect",
+      "https://threads.com/@kevbuildsapps/post/DgglepHNsSV/video-claudes-ultra-plan-is-free-for-months-and-claude-just-hacked-seedance-connect"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@ariacodez/post/DgiMcbgEj32/video-comment-job-and-ill-send-you-all-three-courses-free-ai-certifications-you-need",
+      "https://threads.com/@ariacodez/post/DgiMcbgEj32/video-comment-job-and-ill-send-you-all-three-courses-free-ai-certifications-you-need"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4",
+      "https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2",
+      "https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50770899",
+      "https://bauhaus.nirmata.studio/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6",
+      "https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yapapp/voice-dictation-for-claude-code-cursor-and-codex-in-2026-what-actually-gets-sent-to-the-cloud-2m7g",
+      "https://dev.to/yapapp/voice-dictation-for-claude-code-cursor-and-codex-in-2026-what-actually-gets-sent-to-the-cloud-2m7g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yapapp/offline-voice-typing-on-windows-11-in-2026-win-h-vs-voice-access-vs-local-parakeet-and-whisper-4l2h",
+      "https://dev.to/yapapp/offline-voice-typing-on-windows-11-in-2026-win-h-vs-voice-access-vs-local-parakeet-and-whisper-4l2h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/max_quimby/the-byo-sub-stack-is-here-your-ai-bills-dont-have-to-be-oj5",
+      "https://dev.to/max_quimby/the-byo-sub-stack-is-here-your-ai-bills-dont-have-to-be-oj5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o",
+      "https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o"
     ],
     "alerted": false
   }
