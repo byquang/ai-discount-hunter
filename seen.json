@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "hn:50683085",
-      "https://moai.studio/SUMOMARKET"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50682866",
-      "https://lmwarden.com/leanprompt/audits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://make.startupworld.com",
-      "https://make.startupworld.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://daily.dev/posts/dev-opportunity-radar-27-400k-google-ai-competition-vercel-x-ai-accelerator-and-fully-funded-ai-fydcw7116",
-      "https://daily.dev/posts/dev-opportunity-radar-27-400k-google-ai-competition-vercel-x-ai-accelerator-and-fully-funded-ai-fydcw7116"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://superpowerdaily.com/events/build-your-ai-content-seo-agent-women-build-with-ai-boston-8911c5d0-0ae6-4441-be52-5fc7d94e41be",
-      "https://superpowerdaily.com/events/build-your-ai-content-seo-agent-women-build-with-ai-boston-8911c5d0-0ae6-4441-be52-5fc7d94e41be"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/Df4JKH6lF-t",
-      "https://instagram.com/p/Df4JKH6lF-t"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Sabrina_Ramonov/status/2126733008329965832",
-      "https://x.com/Sabrina_Ramonov/status/2126733008329965832"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/noahkagan/status/2126304120441110665",
-      "https://x.com/noahkagan/status/2126304120441110665"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@thetripathi58/video/DgRMUnqudZV/video-cap-cut-pro-users-dreamina-just-unlocked-perks-sign-in-and-claim-up-to-free",
-      "https://threads.com/@thetripathi58/video/DgRMUnqudZV/video-cap-cut-pro-users-dreamina-just-unlocked-perks-sign-in-and-claim-up-to-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/itsalexvacca/status/2126714525139567047",
-      "https://x.com/itsalexvacca/status/2126714525139567047"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh",
       "https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh"
     ],
@@ -3501,6 +3431,76 @@
     "keys": [
       "hn:50776204",
       "https://news.ycombinator.com/item?id=50776204"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/aakashgupta/status/2129181994861129785",
+      "https://x.com/aakashgupta/status/2129181994861129785"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/realpython/status/2128898645386825828",
+      "https://x.com/realpython/status/2128898645386825828"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp",
+      "https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d",
+      "https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/ask-for-a-zambo-receipt-3n4b",
+      "https://dev.to/rambozambo/ask-for-a-zambo-receipt-3n4b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/the-zambo-receipt-check-five-minutes-no-account-no-trust-required-4m18",
+      "https://dev.to/rambozambo/the-zambo-receipt-check-five-minutes-no-account-no-trust-required-4m18"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ooyu_a97cfac41c3/nobody-wants-another-19mo-ai-wrapper-in-late-2026-they-want-a-12-workflow-that-just-works-2b7a",
+      "https://dev.to/ooyu_a97cfac41c3/nobody-wants-another-19mo-ai-wrapper-in-late-2026-they-want-a-12-workflow-that-just-works-2b7a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/zambo-swarms-every-agent-in-the-swarm-leaves-a-zambo-receipt-3pl9",
+      "https://dev.to/rambozambo/zambo-swarms-every-agent-in-the-swarm-leaves-a-zambo-receipt-3pl9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/what-is-a-zambo-receipt-28a",
+      "https://dev.to/rambozambo/what-is-a-zambo-receipt-28a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme",
+      "https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme"
     ],
     "alerted": false
   }
