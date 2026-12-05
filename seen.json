@@ -1,56 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/983682",
-      "https://ozbargain.com.au/node/983682",
-      "https://tomverse.app/pricing"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
-      "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/nateherk/status/2126717440440553716",
-      "https://x.com/nateherk/status/2126717440440553716"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/feresberbeche/prompt-injection-in-ai-incident-response-when-your-logs-talk-back-2hnk",
-      "https://dev.to/feresberbeche/prompt-injection-in-ai-incident-response-when-your-logs-talk-back-2hnk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
-      "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "https://blog.cloudflare.com/internet-traffic-2026-us-election"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/priority-projects-now-in-public-beta",
-      "https://vercel.com/changelog/priority-projects-now-in-public-beta"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
       "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
     ],
@@ -3502,6 +3452,55 @@
     "keys": [
       "hn:50774262",
       "https://diyar.ch/skipper.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@itsalycarter/post/DgiKHTbGwcb/girl-i-feel-this-so-deeply-ive-done-the-same-thing-and-the-credits-omg-ive",
+      "https://threads.com/@itsalycarter/post/DgiKHTbGwcb/girl-i-feel-this-so-deeply-ive-done-the-same-thing-and-the-credits-omg-ive"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/greyngs/unused-claude-code-skills-arent-free-and-they-can-hide-the-one-you-need-27d5",
+      "https://dev.to/greyngs/unused-claude-code-skills-arent-free-and-they-can-hide-the-one-you-need-27d5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k",
+      "https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/reidmarlow/enforce-coding-agent-rules-at-the-tool-call-not-just-in-agentsmd-4bel",
+      "https://dev.to/reidmarlow/enforce-coding-agent-rules-at-the-tool-call-not-just-in-agentsmd-4bel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ccarter01011/amazon-ergo-is-free-running-it-isnt-g75",
+      "https://dev.to/ccarter01011/amazon-ergo-is-free-running-it-isnt-g75"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bennialencar/why-llm-as-a-judge-fails-at-scale-deterministic-spec-to-artifact-verification-with-cryptographic-1epa",
+      "https://dev.to/bennialencar/why-llm-as-a-judge-fails-at-scale-deterministic-spec-to-artifact-verification-with-cryptographic-1epa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395",
+      "https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395"
     ],
     "alerted": false
   }
