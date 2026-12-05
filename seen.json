@@ -1,84 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1",
-      "https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/amrithesh_dev/speed-over-accuracy-googles-deepcrossattention-slashes-latency-by-3x-heres-why-it-matters-45e3",
-      "https://dev.to/amrithesh_dev/speed-over-accuracy-googles-deepcrossattention-slashes-latency-by-3x-heres-why-it-matters-45e3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/phantera/i-priced-a-eu36000-sdr-the-real-bill-was-closer-to-eu66000-28j3",
-      "https://dev.to/phantera/i-priced-a-eu36000-sdr-the-real-bill-was-closer-to-eu66000-28j3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/woojinlim530/how-i-built-a-100-on-device-ai-reflection-journal-with-apples-foundation-models-framework-zero-29ef",
-      "https://dev.to/woojinlim530/how-i-built-a-100-on-device-ai-reflection-journal-with-apples-foundation-models-framework-zero-29ef"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c",
-      "https://dev.to/conorbronsdon/onboard-a-personal-ai-agent-like-a-junior-hire-259c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ribbonpost.com/free/ai-tools",
-      "https://ribbonpost.com/free/ai-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://rushtechhub.com/use-cases/ai-coding-tools",
-      "https://rushtechhub.com/use-cases/ai-coding-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://gadgetsnow.indiatimes.com/tech-news/snap-easy-lens-cli-brings-ai-coding-tools-to-snapchat-creation/articleshow/135980142.cms",
-      "https://gadgetsnow.indiatimes.com/tech-news/snap-easy-lens-cli-brings-ai-coding-tools-to-snapchat-creation/articleshow/135980142.cms"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.musicradar.com/live/news/black-friday-plugin-deals-2026-4",
-      "https://musicradar.com/live/news/black-friday-plugin-deals-2026-4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://wreg.com/news/business/ap-business/ap-necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending",
-      "https://wreg.com/news/business/ap-business/ap-necessities-join-gifts-in-black-friday-shopping-carts-as-ai-and-higher-costs-steer-spending"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/983719",
-      "https://ozbargain.com.au/node/983719",
-      "https://rolepath.com.au/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "official:https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
       "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite"
     ],
@@ -3501,6 +3423,85 @@
     "keys": [
       "community:https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc",
       "https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/aakashgupta/status/2129127133218017468",
+      "https://x.com/aakashgupta/status/2129127133218017468"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgjgiELll_e/breaking-claude-can-now-run-your-instagram-like-a-month-social-media-manager",
+      "https://threads.com/@agentprompts.ai/post/DgjgiELll_e/breaking-claude-can-now-run-your-instagram-like-a-month-social-media-manager"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5",
+      "https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/arjankc/resort-reels-factory-gemini-analyzes-the-b-roll-you-keep-the-edit-2d5d",
+      "https://dev.to/arjankc/resort-reels-factory-gemini-analyzes-the-b-roll-you-keep-the-edit-2d5d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thewarner/i-stopped-counting-credits-an-unlimited-ai-video-workflow-3bjo",
+      "https://dev.to/thewarner/i-stopped-counting-credits-an-unlimited-ai-video-workflow-3bjo",
+      "https://golamthewarner.com/unlimited-ai-video-review"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tokenlean/flux-31-image-costs-0015-per-edit-what-a-500-product-catalog-refresh-really-costs-9a4",
+      "https://dev.to/tokenlean/flux-31-image-costs-0015-per-edit-what-a-500-product-catalog-refresh-really-costs-9a4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xiuai-lab/connect-claude-code-and-codex-to-xiuai-without-hand-editing-config-files-plus-zero-injection-4648",
+      "https://dev.to/xiuai-lab/connect-claude-code-and-codex-to-xiuai-without-hand-editing-config-files-plus-zero-injection-4648",
+      "https://xiu.ai/integrations"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50773645",
+      "https://app.nearleaf.page/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/draganristicrsjpg/openai-stopped-counting-users-you-should-too-22ke",
+      "https://dev.to/draganristicrsjpg/openai-stopped-counting-users-you-should-too-22ke"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/inclinq_founder/sogen-handa-and-600-million-fake-personal-records-i-chose-to-reduce-data-he-chose-to-multiply-it-4364",
+      "https://dev.to/inclinq_founder/sogen-handa-and-600-million-fake-personal-records-i-chose-to-reduce-data-he-chose-to-multiply-it-4364"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640",
+      "https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640"
     ],
     "alerted": false
   }
