@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/blog/vercel-x",
-      "https://vercel.com/blog/vercel-x"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-      "https://blog.cloudflare.com/quad9-withdrawal-from-france"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/standard-build-billing-new-teams",
-      "https://vercel.com/changelog/standard-build-billing-new-teams"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion",
-      "https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
-      "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50683217",
-      "https://proffer.codes/for-developers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50683085",
       "https://moai.studio/SUMOMARKET"
     ],
@@ -3501,6 +3452,55 @@
     "keys": [
       "open-web:https://www.shopify.com/blog/how-to-use-hashtags",
       "https://shopify.com/blog/how-to-use-hashtags"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54",
+      "https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/your-first-72-hours-on-zambo-claim-the-key-run-real-work-keep-the-receipts-3d05",
+      "https://dev.to/rambozambo/your-first-72-hours-on-zambo-claim-the-key-run-real-work-keep-the-receipts-3d05"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolsteps/how-to-use-soduwork-ai-for-beginners-free-guide-jpa",
+      "https://dev.to/aitoolsteps/how-to-use-soduwork-ai-for-beginners-free-guide-jpa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0",
+      "https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/taskmonkai/labeling-rare-classes-how-to-point-your-annotation-budget-at-the-long-tail-356b",
+      "https://dev.to/taskmonkai/labeling-rare-classes-how-to-point-your-annotation-budget-at-the-long-tail-356b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/muhammad_owais_8e6dc80e33/how-text-based-video-editing-works-under-the-hood-word-timestamps-silence-trimming-and-synced-4715",
+      "https://dev.to/muhammad_owais_8e6dc80e33/how-text-based-video-editing-works-under-the-hood-word-timestamps-silence-trimming-and-synced-4715"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50776204",
+      "https://news.ycombinator.com/item?id=50776204"
     ],
     "alerted": false
   }
