@@ -1,56 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.cloudflare.com/nginx2root/",
-      "https://blog.cloudflare.com/nginx2root"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/",
-      "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick",
-      "https://quick.aws.com/sn?offer_type=sp-quick-promo"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/",
-      "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg",
-      "https://dev.to/turbothomasnguyen/the-grim-reaper-reviews-my-pull-requests-hg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/you-verified-an-ai-receipt-now-make-one-1fie",
-      "https://dev.to/rambozambo/you-verified-an-ai-receipt-now-make-one-1fie"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-      "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shipcraftlabs/we-audited-266mo-in-common-developer-saas-bills-here-is-the-clean-open-source-docker-stack-5ic",
-      "https://dev.to/shipcraftlabs/we-audited-266mo-in-common-developer-saas-bills-here-is-the-clean-open-source-docker-stack-5ic"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1",
       "https://dev.to/voice_developer/top-voice-cloning-platforms-compared-31j1"
     ],
@@ -3502,6 +3452,55 @@
     "keys": [
       "hn:50771404",
       "https://gitvolt.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/suraj_sharma14/status/2129070762921492580",
+      "https://x.com/suraj_sharma14/status/2129070762921492580"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@digitalquadrate/video/DgiU2iWE92e/video-comment-job-below-to-get-all-the-links-free-al-certifications-for-your-resume",
+      "https://threads.com/@digitalquadrate/video/DgiU2iWE92e/video-comment-job-below-to-get-all-the-links-free-al-certifications-for-your-resume"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/metechtech/documentation-platform-pricing-comparison-the-19x-gap-nobody-explains-2nna",
+      "https://dev.to/metechtech/documentation-platform-pricing-comparison-the-19x-gap-nobody-explains-2nna"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zapxlabs/ai-storyboard-motion-or-full-video-which-should-you-use-45b1",
+      "https://dev.to/zapxlabs/ai-storyboard-motion-or-full-video-which-should-you-use-45b1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/misterlsj/i-connected-a-construction-estimating-saas-to-claude-through-mcp-128-tools-one-api-key-and-a-4904",
+      "https://dev.to/misterlsj/i-connected-a-construction-estimating-saas-to-claude-through-mcp-128-tools-one-api-key-and-a-4904"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/book0feli/why-we-added-keeta-to-paycheck-and-what-an-x402-payment-looks-like-there-4fk3",
+      "https://dev.to/book0feli/why-we-added-keeta-to-paycheck-and-what-an-x402-payment-looks-like-there-4fk3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc",
+      "https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc"
     ],
     "alerted": false
   }
