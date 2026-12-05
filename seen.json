@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "https://blog.cloudflare.com/phpaftershell-waf-protection"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.cloudflare.com/nginx2root/",
       "https://blog.cloudflare.com/nginx2root"
     ],
@@ -3502,6 +3488,20 @@
     "keys": [
       "community:https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o",
       "https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/naksa",
+      "https://producthunt.com/products/naksa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50771404",
+      "https://gitvolt.com/"
     ],
     "alerted": false
   }
