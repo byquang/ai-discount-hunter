@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh",
-      "https://dev.to/exoduslarper/exodus-wallet-larp-pls-star-3pgh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/thasha/part-40-quality-cost-or-latency-which-wins-46jh",
-      "https://dev.to/thasha/part-40-quality-cost-or-latency-which-wins-46jh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/oliveiratc/31-verifiable-apis-for-ai-agents-with-zero-signup-http-x402-v2-33-tool-mcp-server-credit-card-909",
-      "https://dev.to/oliveiratc/31-verifiable-apis-for-ai-agents-with-zero-signup-http-x402-v2-33-tool-mcp-server-credit-card-909"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/weiyi_wang_5fbdb721f38016/i-shipped-12-indie-ai-e-commerce-micro-products-chrome-extension-8-apify-actors-2-rapidapi-59o7",
-      "https://dev.to/weiyi_wang_5fbdb721f38016/i-shipped-12-indie-ai-e-commerce-micro-products-chrome-extension-8-apify-actors-2-rapidapi-59o7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3",
-      "https://dev.to/proofai/ai-generated-interview-answers-how-recruiters-can-spot-them-fairly-12j3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "reddit:1y7s0do",
-      "https://reddit.com/r/vibecoding/comments/1y7s0do/drop_your_vibecoded_app_here_38_free_lifetime"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/uehara/checking-new-mail-is-not-task-management-when-an-ai-handles-your-email-give-each-email-an-id-and-lgn",
-      "https://dev.to/uehara/checking-new-mail-is-not-task-management-when-an-ai-handles-your-email-give-each-email-an-id-and-lgn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shivaysinghrajput/your-ai-chats-are-about-to-be-auctioned-and-your-privacy-policy-wont-save-them-506k",
-      "https://dev.to/shivaysinghrajput/your-ai-chats-are-about-to-be-auctioned-and-your-privacy-policy-wont-save-them-506k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofforge_live/is-your-graphql-api-wide-open-a-10-minute-check-for-ai-built-apps-4j3c",
-      "https://dev.to/proofforge_live/is-your-graphql-api-wide-open-a-10-minute-check-for-ai-built-apps-4j3c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50684905",
       "https://oreshkin-model-atlas.cybertest.workers.dev/"
     ],
@@ -3501,6 +3438,69 @@
     "keys": [
       "community:https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme",
       "https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://github.com/KnockOutEZ/wigolo",
+      "https://github.com/KnockOutEZ/wigolo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.bankingnewsai.com/banks/goldman-sachs/ai-strategy",
+      "https://bankingnewsai.com/banks/goldman-sachs/ai-strategy"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://openagents.org/blog",
+      "https://openagents.org/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.equinetacademy.com/blog/midjourney-vs-chatgpt-images-vs-firefly",
+      "https://equinetacademy.com/blog/midjourney-vs-chatgpt-images-vs-firefly"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://kombai.com/changelog",
+      "https://kombai.com/changelog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser",
+      "https://codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.articulatesupport.com/article/Articulate-Storyline-360-Version-History",
+      "https://articulatesupport.com/article/Articulate-Storyline-360-Version-History"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.snsinsider.com/reports/ai-in-software-development-market-11845",
+      "https://snsinsider.com/reports/ai-in-software-development-market-11845"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds",
+      "https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds"
     ],
     "alerted": false
   }
