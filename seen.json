@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/fnvxtra_calc_4f7ddaf68258/how-prompt-caching-hybrid-model-routing-cut-llm-api-costs-by-70-61-model-benchmark-cg8",
-      "https://dev.to/fnvxtra_calc_4f7ddaf68258/how-prompt-caching-hybrid-model-routing-cut-llm-api-costs-by-70-61-model-benchmark-cg8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50685265",
-      "https://calyban.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/olaughter/300-task-multimodal-benchmark-uncovers-hidden-concepts-41on",
-      "https://dev.to/olaughter/300-task-multimodal-benchmark-uncovers-hidden-concepts-41on"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae",
-      "https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/TryMapleAI/status/2126716908216926312",
-      "https://x.com/TryMapleAI/status/2126716908216926312"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alirezaai/freedom-of-social-media-or-a-tool-for-harassment-and-abuse-o0m",
-      "https://dev.to/alirezaai/freedom-of-social-media-or-a-tool-for-harassment-and-abuse-o0m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co",
-      "https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/moonya_ai_84a1d03cbdd2aff/he-says-his-app-makes-200k-a-year-from-short-videos-the-five-step-model-you-can-copy-20ap",
-      "https://dev.to/moonya_ai_84a1d03cbdd2aff/he-says-his-app-makes-200k-a-year-from-short-videos-the-five-step-model-you-can-copy-20ap"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chartslibraryui/data-visualization-in-the-age-of-ai-when-anyone-can-make-a-chart-trust-is-the-hard-part-59kn",
-      "https://dev.to/chartslibraryui/data-visualization-in-the-age-of-ai-when-anyone-can-make-a-chart-trust-is-the-hard-part-59kn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c",
       "https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c"
     ],
@@ -3501,6 +3438,69 @@
     "keys": [
       "community:https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4",
       "https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/novaspivack/status/2129264332483776961",
+      "https://x.com/novaspivack/status/2129264332483776961"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i",
+      "https://threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/g_factor/the-new-economics-of-agentic-workflows-self-hosted-qwen4-35b-a3b-vs-frontier-models-under-4ag8",
+      "https://dev.to/g_factor/the-new-economics-of-agentic-workflows-self-hosted-qwen4-35b-a3b-vs-frontier-models-under-4ag8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yagyaraj_sharma_6cd410179/cosmic-connections-unlocking-the-secrets-of-the-universe-with-daily-horoscopes-49ln",
+      "https://dev.to/yagyaraj_sharma_6cd410179/cosmic-connections-unlocking-the-secrets-of-the-universe-with-daily-horoscopes-49ln"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aws-builders/can-reinvent-2026s-data-for-agents-features-use-fsx-for-ontap-data-without-copying-it-ae9",
+      "https://dev.to/aws-builders/can-reinvent-2026s-data-for-agents-features-use-fsx-for-ontap-data-without-copying-it-ae9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/amado2k5/how-to-let-claude-run-a-fleet-for-you-rented-gpus-a-mac-a-windows-laptop-and-one-private-git-repo-502k",
+      "https://dev.to/amado2k5/how-to-let-claude-run-a-fleet-for-you-rented-gpus-a-mac-a-windows-laptop-and-one-private-git-repo-502k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8",
+      "https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
+      "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f",
+      "https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f"
     ],
     "alerted": false
   }
