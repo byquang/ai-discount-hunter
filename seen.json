@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
-      "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/how-voice-ai-is-making-the-internet-more-accessible-138p",
-      "https://dev.to/voice_developer/how-voice-ai-is-making-the-internet-more-accessible-138p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nemoryoliver/9-best-open-source-self-hosted-ai-agents-in-2026-compared-on-sandboxing-approvals-and-local-1nh1",
       "https://dev.to/nemoryoliver/9-best-open-source-self-hosted-ai-agents-in-2026-compared-on-sandboxing-approvals-and-local-1nh1"
     ],
@@ -3501,6 +3487,20 @@
     "keys": [
       "hn:50785717",
       "https://github.com/manili/ButterSim"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@realtornikeo/post/Dgk1crtDcFL/the-compute-credits-in-the-google-ai-ultra-plan-are-generous-the-plan-gives-you",
+      "https://threads.com/@realtornikeo/post/Dgk1crtDcFL/the-compute-credits-in-the-google-ai-ultra-plan-are-generous-the-plan-gives-you"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f",
+      "https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f"
     ],
     "alerted": false
   }
