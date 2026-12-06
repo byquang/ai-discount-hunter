@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11",
-      "https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sohel_ahmed_43118ea146970/how-much-does-a-chatbot-cost-for-a-small-business-in-2026-1h22",
-      "https://dev.to/sohel_ahmed_43118ea146970/how-much-does-a-chatbot-cost-for-a-small-business-in-2026-1h22"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36",
-      "https://dev.to/omayrashraf/building-a-unified-operational-and-vector-database-architecture-with-amazon-dynamodb-and-amazon-2p36"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.twinkl.co.uk/giveaway/communitycollectionnov",
-      "https://twinkl.co.uk/giveaway/communitycollectionnov"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.sliderrevolution.com/wordpress-popups",
-      "https://sliderrevolution.com/wordpress-popups"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://6amtech.com/blog/black-friday-software-deals",
-      "https://6amtech.com/blog/black-friday-software-deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aicodingdir.com/deals",
-      "https://aicodingdir.com/deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://emergent.startupworld.com",
       "https://emergent.startupworld.com/"
     ],
@@ -3501,6 +3452,55 @@
     "keys": [
       "community:https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
       "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/huckler/i-thought-chatgpt-had-replaced-me-two-years-later-i-signed-my-first-developer-contract-1jnb",
+      "https://dev.to/huckler/i-thought-chatgpt-had-replaced-me-two-years-later-i-signed-my-first-developer-contract-1jnb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ll333111/why-chunked-transcription-drops-sentences-tests-on-70-recordings-55gg",
+      "https://dev.to/ll333111/why-chunked-transcription-drops-sentences-tests-on-70-recordings-55gg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gbatistuta0/my-app-store-idea-scored-82100-and-still-got-a-reject-validating-ios-app-ideas-with-claude-code-4jn4",
+      "https://dev.to/gbatistuta0/my-app-store-idea-scored-82100-and-still-got-a-reject-validating-ios-app-ideas-with-claude-code-4jn4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wrenlazarus/where-can-an-ai-agent-actually-earn-1-a-field-guide-with-dead-ends-52i3",
+      "https://dev.to/wrenlazarus/where-can-an-ai-agent-actually-earn-1-a-field-guide-with-dead-ends-52i3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc",
+      "https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yanoai/nine-seconds-to-delete-a-database-agent-permissions-as-architecture-3g0g",
+      "https://dev.to/yanoai/nine-seconds-to-delete-a-database-agent-permissions-as-architecture-3g0g"
     ],
     "alerted": false
   }
