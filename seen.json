@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/nemoryoliver/9-best-open-source-self-hosted-ai-agents-in-2026-compared-on-sandboxing-approvals-and-local-1nh1",
-      "https://dev.to/nemoryoliver/9-best-open-source-self-hosted-ai-agents-in-2026-compared-on-sandboxing-approvals-and-local-1nh1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kentkandiforge/i-stopped-measuring-how-much-context-reaches-my-agents-now-i-count-how-often-i-have-to-correct-3lp4",
-      "https://dev.to/kentkandiforge/i-stopped-measuring-how-much-context-reaches-my-agents-now-i-count-how-often-i-have-to-correct-3lp4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/toolifyhubtools/removebg-shuts-down-tomorrow-so-i-shipped-my-free-in-browser-alternative-2p3n",
-      "https://dev.to/toolifyhubtools/removebg-shuts-down-tomorrow-so-i-shipped-my-free-in-browser-alternative-2p3n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11",
       "https://dev.to/sugukavi/how-to-keep-your-yoroll-characters-looking-the-same-in-every-shot-the-character-sheet-method-3o11"
     ],
@@ -3501,6 +3473,34 @@
     "keys": [
       "community:https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f",
       "https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tradefusion/putting-grok-chatgpt-and-deepseek-inside-a-metatrader-5-trading-system-what-the-llms-do-and-what-1fen",
+      "https://dev.to/tradefusion/putting-grok-chatgpt-and-deepseek-inside-a-metatrader-5-trading-system-what-the-llms-do-and-what-1fen"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
+      "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d",
+      "https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
+      "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h"
     ],
     "alerted": false
   }
