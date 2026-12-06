@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64",
-      "https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/puffincoder/i-benchmarked-my-coding-agent-against-claude-sonnet-on-every-step-003-vs-047-21jk",
-      "https://dev.to/puffincoder/i-benchmarked-my-coding-agent-against-claude-sonnet-on-every-step-003-vs-047-21jk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl",
       "https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl"
     ],
@@ -3501,6 +3487,20 @@
     "keys": [
       "community:https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8",
       "https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50784431",
+      "https://news.ycombinator.com/item?id=50784431"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50784377",
+      "https://thomask.github.io/WaveformQL"
     ],
     "alerted": false
   }
