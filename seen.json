@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb",
-      "https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
       "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls"
     ],
@@ -3501,6 +3494,13 @@
     "keys": [
       "community:https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj",
       "https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50781582",
+      "https://news.ycombinator.com/item?id=50781582"
     ],
     "alerted": false
   }
