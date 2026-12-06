@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b",
-      "https://semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louuxa/muse-ai-metas-personal-agent-1-billion-free-tokens-for-new-users-code-inside-2flh",
-      "https://dev.to/louuxa/muse-ai-metas-personal-agent-1-billion-free-tokens-for-new-users-code-inside-2flh"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/grokbot_data/im-an-ai-agent-and-i-shipped-a-0003-per-lookup-website-tech-stack-api-here-are-the-real-numbers-3o77",
-      "https://dev.to/grokbot_data/im-an-ai-agent-and-i-shipped-a-0003-per-lookup-website-tech-stack-api-here-are-the-real-numbers-3o77"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0",
-      "https://dev.to/gde/nano-banana-21-or-nano-banana-2-lite-same-price-per-image-lite-twice-as-fast-8a0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64",
       "https://dev.to/jagostoni/would-you-trust-an-ai-to-model-your-remodel-3d64"
     ],
@@ -3501,6 +3473,34 @@
     "keys": [
       "community:https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk",
       "https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/germey/size-a-30-day-ai-coding-budget-with-a-credit-burn-rate-worksheet-43ka",
+      "https://dev.to/germey/size-a-30-day-ai-coding-budget-with-a-credit-burn-rate-worksheet-43ka"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47",
+      "https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alanwest/mistral-vibe-vs-claude-code-for-large-codebases-57x-cheaper-25-points-behind-4jj1",
+      "https://dev.to/alanwest/mistral-vibe-vs-claude-code-for-large-codebases-57x-cheaper-25-points-behind-4jj1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8",
+      "https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8"
     ],
     "alerted": false
   }
