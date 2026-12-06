@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@rubenhassid/post/DgSNKfngWP5/if-you-cant-pay-for-anything-chat-gp-ts-model-is-pretty-good-august-claude",
-      "https://threads.com/@rubenhassid/post/DgSNKfngWP5/if-you-cant-pay-for-anything-chat-gp-ts-model-is-pretty-good-august-claude"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pek/why-should-an-inference-end-as-text-on-a-screen-3576",
-      "https://dev.to/pek/why-should-an-inference-end-as-text-on-a-screen-3576"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
       "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute"
     ],
@@ -3501,6 +3487,20 @@
     "keys": [
       "hn:50784893",
       "https://kuber.studio/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aioffers.net/en/free-ai-credits",
+      "https://aioffers.net/en/free-ai-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50785717",
+      "https://github.com/manili/ButterSim"
     ],
     "alerted": false
   }
