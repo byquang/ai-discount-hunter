@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83",
-      "https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/techleadsclub/build-a-signal-based-outbound-experiment-with-ai-cold-outreach-4ig3",
-      "https://dev.to/techleadsclub/build-a-signal-based-outbound-experiment-with-ai-cold-outreach-4ig3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofforge_live/buying-an-ai-built-app-what-a-security-check-can-and-cannot-tell-you-530p",
-      "https://dev.to/proofforge_live/buying-an-ai-built-app-what-a-security-check-can-and-cannot-tell-you-530p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cynora/hybrid-search-in-postgres-vs-bm25-vectors-with-rrf-measured-on-300-scifact-queries-4cl",
-      "https://dev.to/cynora/hybrid-search-in-postgres-vs-bm25-vectors-with-rrf-measured-on-300-scifact-queries-4cl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.musicradar.com/live/news/black-friday-plugin-deals-2026-5",
-      "https://musicradar.com/live/news/black-friday-plugin-deals-2026-5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/wisn12/videos/can-ai-find-the-best-black-friday-deal-we-put-chatgpt-and-googles-ai-to-the-test/1192611040111543",
-      "https://facebook.com/wisn12/videos/can-ai-find-the-best-black-friday-deal-we-put-chatgpt-and-googles-ai-to-the-test/1192611040111543"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://tech.yahoo.com/articles/why-dropped-samsung-notes-google-200710828.html",
-      "https://tech.yahoo.com/articles/why-dropped-samsung-notes-google-200710828.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50690687",
-      "https://wideband.dev/app?promo=HACKERNEWS"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50690320",
-      "https://vetal.dev/xray"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/contentplane/we-built-an-ai-presentation-maker-that-turns-a-sentence-into-a-designed-deck-3flh",
-      "https://dev.to/contentplane/we-built-an-ai-presentation-maker-that-turns-a-sentence-into-a-designed-deck-3flh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4",
       "https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4"
     ],
@@ -3501,6 +3431,76 @@
     "keys": [
       "community:https://dev.to/attilaalbert/make-your-ai-coding-assistant-teach-you-claude-codes-explanatory-and-learning-output-styles-1gba",
       "https://dev.to/attilaalbert/make-your-ai-coding-assistant-teach-you-claude-codes-explanatory-and-learning-output-styles-1gba"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ziwenxu_/status/2129467269012967521",
+      "https://x.com/ziwenxu_/status/2129467269012967521"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@photogpt_official/post/DglFb5cFf9D/comment-app-to-get-the-discount-and-link-of-the-app-your-selfies-live-on-your",
+      "https://threads.com/@photogpt_official/post/DglFb5cFf9D/comment-app-to-get-the-discount-and-link-of-the-app-your-selfies-live-on-your"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/blubiu/seedance-25-vs-kling-40-vs-grok-imagine-video-15-api-2026-30s-multi-asset-editing-keyframe-1hki",
+      "https://dev.to/blubiu/seedance-25-vs-kling-40-vs-grok-imagine-video-15-api-2026-30s-multi-asset-editing-keyframe-1hki"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od",
+      "https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agentyak/we-asked-7-llms-to-promise-a-5050-split-then-told-them-nobody-would-check-4mn1",
+      "https://dev.to/agentyak/we-asked-7-llms-to-promise-a-5050-split-then-told-them-nobody-would-check-4mn1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/976905690/youtube-stops-paying-subscription-royalties-to-music-that-is-entirely-ai-made-27k0",
+      "https://dev.to/976905690/youtube-stops-paying-subscription-royalties-to-music-that-is-entirely-ai-made-27k0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/adipriya/structured-growth-marketing-workflow-for-ai-teams-a-practical-guide-to-sustainable-growth-31b3",
+      "https://dev.to/adipriya/structured-growth-marketing-workflow-for-ai-teams-a-practical-guide-to-sustainable-growth-31b3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/976905690/openais-independent-safety-auditor-says-it-was-handed-a-keyhole-not-a-lab-4efl",
+      "https://dev.to/976905690/openais-independent-safety-auditor-says-it-was-handed-a-keyhole-not-a-lab-4efl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko",
+      "https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko"
     ],
     "alerted": false
   }
