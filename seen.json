@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://snov.io/blog/best-black-friday-saas-deals",
-      "https://snov.io/blog/best-black-friday-saas-deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://xcloud.host/blog",
-      "https://xcloud.host/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ismailblogger.com/blog/esports-in-pakistan",
-      "https://ismailblogger.com/blog/esports-in-pakistan"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.bestofpalmbeachcounty.com/palm-beach-county-events?_evDiscoveryPath=%2Fevent%2F1626952s-tgl-boston-common-golf-vs-new-york-golf-club",
-      "https://bestofpalmbeachcounty.com/palm-beach-county-events?_evDiscoveryPath=%2Fevent%2F1626952s-tgl-boston-common-golf-vs-new-york-golf-club"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb",
       "https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb"
     ],
@@ -3501,6 +3473,34 @@
     "keys": [
       "open-web:https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space",
       "https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/limattew/muse-invite-code-otscj3-redeem-within-48-hours-get-1-billion-tokens-d1h",
+      "https://dev.to/limattew/muse-invite-code-otscj3-redeem-within-48-hours-get-1-billion-tokens-d1h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ai_openfree_b23025ef075cf/knowledge-is-data-not-weights-coldweight-gives-a-3b-active-model-28x-the-correct-answers-on-one-3324",
+      "https://dev.to/ai_openfree_b23025ef075cf/knowledge-is-data-not-weights-coldweight-gives-a-3b-active-model-28x-the-correct-answers-on-one-3324"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb",
+      "https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj",
+      "https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj"
     ],
     "alerted": false
   }
