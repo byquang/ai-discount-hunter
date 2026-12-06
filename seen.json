@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/danial6/estimating-llm-api-costs-before-you-ship-olp",
-      "https://dev.to/danial6/estimating-llm-api-costs-before-you-ship-olp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofforge_live/anyone-with-an-invite-link-can-join-your-team-who-else-has-the-link-24k3",
-      "https://dev.to/proofforge_live/anyone-with-an-invite-link-can-join-your-team-who-else-has-the-link-24k3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/java4shell-waf-protection/",
-      "https://blog.cloudflare.com/java4shell-waf-protection"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/eve-is-now-generally-available",
-      "https://vercel.com/blog/eve-is-now-generally-available"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management",
       "https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management"
     ],
@@ -3501,6 +3473,34 @@
     "keys": [
       "community:https://dev.to/signalsilicon/the-loop-multiplier-what-chat-rag-and-agent-workloads-actually-cost-on-late-2026-llm-apis-31ei",
       "https://dev.to/signalsilicon/the-loop-multiplier-what-chat-rag-and-agent-workloads-actually-cost-on-late-2026-llm-apis-31ei"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@dankulkov/post/Dgh8QfDGzt7/subscribe-to-claude-code-ultra-vibe-code-slop-get-in-free-api-credits-ask",
+      "https://threads.com/@dankulkov/post/Dgh8QfDGzt7/subscribe-to-claude-code-ultra-vibe-code-slop-get-in-free-api-credits-ask"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/logicalweb/what-bigquery-ai-functions-can-actually-do-on-ga4-data-aiclassify-and-aiif-worked-examples-51c5",
+      "https://dev.to/logicalweb/what-bigquery-ai-functions-can-actually-do-on-ga4-data-aiclassify-and-aiif-worked-examples-51c5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264",
+      "https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+      "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks"
     ],
     "alerted": false
   }
