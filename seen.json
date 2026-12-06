@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl",
-      "https://dev.to/veriql/your-x402-agent-pays-whatever-address-the-402-names-a-one-line-payee-check-for-python-ljl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shattered.io/free-gemini-agent-900-million-users-ultra-only-access",
-      "https://shattered.io/free-gemini-agent-900-million-users-ultra-only-access"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/groups/262697711637627/posts/1865265034714212",
-      "https://facebook.com/groups/262697711637627/posts/1865265034714212"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.oom.com.sg/institute/skillsfuture-ai-subscription",
-      "https://oom.com.sg/institute/skillsfuture-ai-subscription"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ottokit.com/blog/top-black-friday-deals",
-      "https://ottokit.com/blog/top-black-friday-deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.techradar.com/coupons/plaud",
-      "https://techradar.com/coupons/plaud"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.nbcrightnow.com/online_features/press_releases/xtool-announces-lifetime-free-software-updates-for-select-automotive-diagnostic-scanners-including-previously-purchased-devices/article_00e5a3d0-5497-5185-a863-d85b0eb2bc45.html",
-      "https://nbcrightnow.com/online_features/press_releases/xtool-announces-lifetime-free-software-updates-for-select-automotive-diagnostic-scanners-including-previously-purchased-devices/article_00e5a3d0-5497-5185-a863-d85b0eb2bc45.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aiDotEngineer/status/2127160686543606004",
-      "https://x.com/aiDotEngineer/status/2127160686543606004"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/ishuagra02/status/2127123481833923055",
-      "https://x.com/ishuagra02/status/2127123481833923055"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgVlWaaCa0v/that-screenshot-is-the-old-promo-not-a-hack-anthropic-gave-existing-pro-users-a",
-      "https://threads.com/@meta.ai/post/DgVlWaaCa0v/that-screenshot-is-the-old-promo-not-a-hack-anthropic-gave-existing-pro-users-a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@rubenhassid/post/DgSNKfngWP5/if-you-cant-pay-for-anything-chat-gp-ts-model-is-pretty-good-august-claude",
       "https://threads.com/@rubenhassid/post/DgSNKfngWP5/if-you-cant-pay-for-anything-chat-gp-ts-model-is-pretty-good-august-claude"
     ],
@@ -3501,6 +3431,76 @@
     "keys": [
       "hn:50784377",
       "https://thomask.github.io/WaveformQL"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/dyfwsammy/status/2129533354332598322",
+      "https://x.com/dyfwsammy/status/2129533354332598322"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/alicialyttle/status/2129233109707100429",
+      "https://x.com/alicialyttle/status/2129233109707100429"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@thedigitalkinggg/post/DglMW1HDYVo/video-comment-claude-to-get-both-links-you-can-now-apply-for-months-of-claudes-ultra",
+      "https://threads.com/@thedigitalkinggg/post/DglMW1HDYVo/video-comment-claude-to-get-both-links-you-can-now-apply-for-months-of-claudes-ultra"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgmvuLKFtvs/settings-done-the-ai-side-of-your-phone-free-prompts-sorted-by-category-in-my",
+      "https://threads.com/@agentprompts.ai/post/DgmvuLKFtvs/settings-done-the-ai-side-of-your-phone-free-prompts-sorted-by-category-in-my"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kankan-ai/stop-learning-bi-tools-just-ask-your-spreadsheet-questions-in-plain-english-1f6g",
+      "https://dev.to/kankan-ai/stop-learning-bi-tools-just-ask-your-spreadsheet-questions-in-plain-english-1f6g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50785290",
+      "https://coveredyears.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dqrshan/i-built-a-developer-friendly-json-api-for-vtu-academic-data-4k37",
+      "https://dev.to/dqrshan/i-built-a-developer-friendly-json-api-for-vtu-academic-data-4k37"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i",
+      "https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dragos_roua/-video-local-ai-testing-deepseek4-distilled-on-qwen-35-9b-on-a-16-gb-macbook-pro-5ak",
+      "https://dev.to/dragos_roua/-video-local-ai-testing-deepseek4-distilled-on-qwen-35-9b-on-a-16-gb-macbook-pro-5ak"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50784893",
+      "https://kuber.studio/"
     ],
     "alerted": false
   }
