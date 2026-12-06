@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aidevtoolkit/7-best-free-ai-pdf-summarizers-local-rag-research-tools-for-developers-in-2026-2cb",
-      "https://dev.to/aidevtoolkit/7-best-free-ai-pdf-summarizers-local-rag-research-tools-for-developers-in-2026-2cb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/scaffdev/how-to-add-web-search-to-your-ai-agent-no-api-key-needed-11a3",
-      "https://dev.to/scaffdev/how-to-add-web-search-to-your-ai-agent-no-api-key-needed-11a3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/scaffdev/building-a-free-search-api-for-ai-agents-in-2026-420f",
-      "https://dev.to/scaffdev/building-a-free-search-api-for-ai-agents-in-2026-420f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sonia_bobrik_1939cdddd79d/the-quiet-shift-why-your-architecture-now-matters-more-than-your-model-40hi",
-      "https://dev.to/sonia_bobrik_1939cdddd79d/the-quiet-shift-why-your-architecture-now-matters-more-than-your-model-40hi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83",
       "https://dev.to/viswaretas_kotra/which-open-source-model-is-best-to-fine-tune-in-2026-5g83"
     ],
@@ -3501,6 +3466,41 @@
     "keys": [
       "hn:50781582",
       "https://news.ycombinator.com/item?id=50781582"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/amrendra_n_mishra/ai-code-reviewer-never-ship-bugs-again-14lf",
+      "https://dev.to/amrendra_n_mishra/ai-code-reviewer-never-ship-bugs-again-14lf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_hquang_58146eb5f6c36/running-an-ai-support-concierge-and-static-saas-studio-on-cloudflare-free-0month-29md",
+      "https://dev.to/_hquang_58146eb5f6c36/running-an-ai-support-concierge-and-static-saas-studio-on-cloudflare-free-0month-29md"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/naditu/operational-ontology-specification-action-types-multi-role-link-types-polymorphic-interfaces-50oe",
+      "https://dev.to/naditu/operational-ontology-specification-action-types-multi-role-link-types-polymorphic-interfaces-50oe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aakash67/how-to-let-ai-agents-act-inside-your-users-apps-2h76",
+      "https://dev.to/aakash67/how-to-let-ai-agents-act-inside-your-users-apps-2h76"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/attilaalbert/make-your-ai-coding-assistant-teach-you-claude-codes-explanatory-and-learning-output-styles-1gba",
+      "https://dev.to/attilaalbert/make-your-ai-coding-assistant-teach-you-claude-codes-explanatory-and-learning-output-styles-1gba"
     ],
     "alerted": false
   }
