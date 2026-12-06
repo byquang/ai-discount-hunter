@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c",
-      "https://dev.to/hritvikcitrusbug/7-best-rag-development-service-providers-in-2026-2m4c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgUGhRRFqhW/breaking-claude-can-now-write-days-of-instagram-hooks-like-a-month-content-team",
-      "https://threads.com/@agentprompts.ai/post/DgUGhRRFqhW/breaking-claude-can-now-write-days-of-instagram-hooks-like-a-month-content-team"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theneoworld.io/post/DgTxorsiLUb/open-ai-is-giving-chat-gpt-plus-for-freeeeee-limited-time-only-you-can-claim",
-      "https://threads.com/@theneoworld.io/post/DgTxorsiLUb/open-ai-is-giving-chat-gpt-plus-for-freeeeee-limited-time-only-you-can-claim"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd",
-      "https://dev.to/beshoyac/what-a-free-muse-account-produced-in-one-two-shot-video-test-32cd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/refvio/ai-new-year-photos-with-the-same-face-6-scenes-4gc9",
       "https://dev.to/refvio/ai-new-year-photos-with-the-same-face-6-scenes-4gc9"
     ],
@@ -3501,6 +3473,34 @@
     "keys": [
       "community:https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f",
       "https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.shopify.com/blog/grants-for-black-women",
+      "https://shopify.com/blog/grants-for-black-women"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/groups/493337004878854/posts/2162770037935534",
+      "https://facebook.com/groups/493337004878854/posts/2162770037935534"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.buxtedparishcouncil.gov.uk/news",
+      "https://buxtedparishcouncil.gov.uk/news"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:http://abutamam.blogspot.com",
+      "https://abutamam.blogspot.com/"
     ],
     "alerted": false
   }
