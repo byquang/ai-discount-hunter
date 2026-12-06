@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management",
-      "https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ooyu_a97cfac41c3/shi-zhan-chai-jie-ru-he-yong-ai-gong-ju-da-zao-mei-ge-yue-wen-ding-zhuan-hui-100-mei-jin-ding-yue-fei-de-nei-rong-bian-xian-xi-tong-1k8i",
-      "https://dev.to/ooyu_a97cfac41c3/shi-zhan-chai-jie-ru-he-yong-ai-gong-ju-da-zao-mei-ge-yue-wen-ding-zhuan-hui-100-mei-jin-ding-yue-fei-de-nei-rong-bian-xian-xi-tong-1k8i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai_dev_planner/builderai-raised-450m-to-build-apps-with-ai-then-it-collapsed-a-developers-post-mortem-1mpb",
-      "https://dev.to/ai_dev_planner/builderai-raised-450m-to-build-apps-with-ai-then-it-collapsed-a-developers-post-mortem-1mpb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.aipromonow.com/en/promos/devin-max-free-month-poke",
-      "https://aipromonow.com/en/promos/devin-max-free-month-poke"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://snov.io/blog/best-black-friday-saas-deals",
       "https://snov.io/blog/best-black-friday-saas-deals"
     ],
@@ -3501,6 +3466,41 @@
     "keys": [
       "official:https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
       "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://programs.com/programs/affordable-online-masters-in-ai",
+      "https://programs.com/programs/affordable-online-masters-in-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://diyai.io/ai-tools/ai-model-comparison",
+      "https://diyai.io/ai-tools/ai-model-comparison"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf",
+      "https://linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.willingnesstopay.com/podcast/pricing-page-unpacked---anthropic-how-claude-plans-feed-the-api",
+      "https://willingnesstopay.com/podcast/pricing-page-unpacked---anthropic-how-claude-plans-feed-the-api"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space",
+      "https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space"
     ],
     "alerted": false
   }
