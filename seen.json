@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4",
-      "https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb",
-      "https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aiworkflowlab/how-to-set-up-an-ai-art-shop-in-a-day-shopify-systemeio-14m8",
-      "https://dev.to/aiworkflowlab/how-to-set-up-an-ai-art-shop-in-a-day-shopify-systemeio-14m8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ehsan_rabbani_ac42a9d8606/i-tracked-which-ai-subscriptions-actually-paid-for-themselves-in-30-days-5798",
-      "https://dev.to/ehsan_rabbani_ac42a9d8606/i-tracked-which-ai-subscriptions-actually-paid-for-themselves-in-30-days-5798"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l",
-      "https://dev.to/ehsan_rabbani_ac42a9d8606/prompt-engineering-didnt-die-it-got-specific-3k4l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b",
       "https://semissourian.com/e-edition/thursday-november-19-2026-e-edition-a4cf192b"
     ],
@@ -3501,6 +3466,41 @@
     "keys": [
       "community:https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko",
       "https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/stretchcloud/status/2129499083391767030",
+      "https://x.com/stretchcloud/status/2129499083391767030"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/giants_library/supremacy-by-parmy-olson-key-takeaways-audio-summary-3m7b",
+      "https://dev.to/giants_library/supremacy-by-parmy-olson-key-takeaways-audio-summary-3m7b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-hacker-news-startup-show-hn-signal-extractor-using-n8n-mcp-m9g",
+      "https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-hacker-news-startup-show-hn-signal-extractor-using-n8n-mcp-m9g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm",
+      "https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk",
+      "https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk"
     ],
     "alerted": false
   }
