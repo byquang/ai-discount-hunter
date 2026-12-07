@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "reddit:1y9ck0c",
-      "https://reddit.com/r/ClaudeAI/comments/1y9ck0c/claude_pro_the_cheapest_option"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50704470",
-      "https://news.ycombinator.com/item?id=50704470"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
     ],
@@ -3502,6 +3488,20 @@
     "keys": [
       "hn:50795289",
       "https://news.ycombinator.com/item?id=50795289"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50796125",
+      "https://truvisits.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50795469",
+      "https://freebankmoney.com/"
     ],
     "alerted": false
   }
