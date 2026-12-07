@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/dishant0406/qwens-live-voice-model-thinks-while-it-talks-42gl",
-      "https://dev.to/dishant0406/qwens-live-voice-model-thinks-while-it-talks-42gl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/halsen_turing_ee4d611ec6b/pdf-to-markdown-and-json-in-2026-8-extraction-tools-tested-on-the-same-report-page-2h7b",
-      "https://dev.to/halsen_turing_ee4d611ec6b/pdf-to-markdown-and-json-in-2026-8-extraction-tools-tested-on-the-same-report-page-2h7b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shubhampalriwala/ai-agent-monitoring-for-healthcare-hipaa-phi-and-which-tools-sign-a-baa-2026-52nl",
-      "https://dev.to/shubhampalriwala/ai-agent-monitoring-for-healthcare-hipaa-phi-and-which-tools-sign-a-baa-2026-52nl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/karanyadav97/the-102-endpoint-well-known-discovery-mesh-slsa-provenance-trojan-source-defense-and-ai-gb4",
-      "https://dev.to/karanyadav97/the-102-endpoint-well-known-discovery-mesh-slsa-provenance-trojan-source-defense-and-ai-gb4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fivedots/how-i-use-an-ai-assistant-to-audit-a-crm-pipeline-in-20-minutes-39f9",
-      "https://dev.to/fivedots/how-i-use-an-ai-assistant-to-audit-a-crm-pipeline-in-20-minutes-39f9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/abhishekninja_writer/setting-up-context7-mcp-and-cli-skills-to-ground-ai-coding-agents-in-live-docs-18ed",
-      "https://dev.to/abhishekninja_writer/setting-up-context7-mcp-and-cli-skills-to-ground-ai-coding-agents-in-live-docs-18ed"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@leadgenman/video/DgWLzF0jqiO/video-you-can-apply-to-get-claude-ultra-a-month-free-for-months-through-anthropics",
-      "https://threads.com/@leadgenman/video/DgWLzF0jqiO/video-you-can-apply-to-get-claude-ultra-a-month-free-for-months-through-anthropics"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@aluncreative/post/DgV9vwnleo2/the-black-friday-sale-ends-tonight-the-question-i-got-most-in-my-free-live-how",
-      "https://threads.com/@aluncreative/post/DgV9vwnleo2/the-black-friday-sale-ends-tonight-the-question-i-got-most-in-my-free-live-how"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@mktpavlenko/post/DgU8IeczaGL/video-everyones-posting-the-google-ai-student-deal-this-week-fine-one-more-for-the",
       "https://threads.com/@mktpavlenko/post/DgU8IeczaGL/video-everyones-posting-the-google-ai-student-deal-this-week-fine-one-more-for-the"
     ],
@@ -3501,6 +3445,62 @@
     "keys": [
       "community:https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd",
       "https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/muskonomy/status/2129600598391783894",
+      "https://x.com/muskonomy/status/2129600598391783894"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@leadgenman/video/DgnJE-9isBE/video-before-you-pay-for-anything-online-let-claude-look-for-a-discount-code-first",
+      "https://threads.com/@leadgenman/video/DgnJE-9isBE/video-before-you-pay-for-anything-online-let-claude-look-for-a-discount-code-first"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DgoIBAIEkvS/because-a-free-local-model-isnt-the-same-engine-to-match-claude-code-opus-level",
+      "https://threads.com/@meta.ai/post/DgoIBAIEkvS/because-a-free-local-model-isnt-the-same-engine-to-match-claude-code-opus-level"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/Dgoh-JsDUUR/thats-the-student-promo-us-students-get-google-ai-pro-tb-free-for-months",
+      "https://threads.com/@meta.ai/post/Dgoh-JsDUUR/thats-the-student-promo-us-students-get-google-ai-pro-tb-free-for-months"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/Dglt4XCGlUe/thats-the-cleanup-your-phones-ai-side-prompts-in-the-free-vault-sorted-in-the",
+      "https://threads.com/@agentprompts.ai/post/Dglt4XCGlUe/thats-the-cleanup-your-phones-ai-side-prompts-in-the-free-vault-sorted-in-the"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thetoolset/ai-for-teachers-turning-assessment-data-into-next-weeks-lesson-plan-6b3",
+      "https://dev.to/thetoolset/ai-for-teachers-turning-assessment-data-into-next-weeks-lesson-plan-6b3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/parallaxis_innovatio/stateless-mcp-servers-in-production-part-2-tenant-auth-tool-scopes-and-safe-rollouts-4h1p",
+      "https://dev.to/parallaxis_innovatio/stateless-mcp-servers-in-production-part-2-tenant-auth-tool-scopes-and-safe-rollouts-4h1p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50791935",
+      "https://github.com/impizulu/rayclay"
     ],
     "alerted": false
   }
