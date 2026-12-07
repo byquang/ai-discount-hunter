@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "hn:50699079",
-      "https://goldprice.cafe/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/gxjo_dev/status/2127343524261879879",
-      "https://x.com/gxjo_dev/status/2127343524261879879"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/h3image/use-minimax-h3-image-without-a-giant-gpu-2o4m",
-      "https://dev.to/h3image/use-minimax-h3-image-without-a-giant-gpu-2o4m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dspv/claude-code-usage-limits-the-5-hour-window-the-weekly-cap-and-when-they-reset-2ih4",
-      "https://dev.to/dspv/claude-code-usage-limits-the-5-hour-window-the-weekly-cap-and-when-they-reset-2ih4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/isabiwin/isabi-a-predict-and-win-site-all-free-2oe5",
-      "https://dev.to/isabiwin/isabi-a-predict-and-win-site-all-free-2oe5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50700425",
-      "https://usefolio.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1",
-      "https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aiskillsteam/rank-100-resumes-into-a-top-10-excel-table-with-claude-code-4nn",
-      "https://dev.to/aiskillsteam/rank-100-resumes-into-a-top-10-excel-table-with-claude-code-4nn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3",
       "https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3"
     ],
@@ -3501,6 +3445,62 @@
     "keys": [
       "community:https://dev.to/stratumpraxis/before-you-buy-another-ai-tool-audit-your-organs-5b5d",
       "https://dev.to/stratumpraxis/before-you-buy-another-ai-tool-audit-your-organs-5b5d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/StudentOffersHQ/status/2129713748541952420",
+      "https://x.com/StudentOffersHQ/status/2129713748541952420"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rohan_nath_8392bf98a23feb/notion-vs-obsidian-2026-which-note-app-wins-for-real-productivity-51n",
+      "https://dev.to/rohan_nath_8392bf98a23feb/notion-vs-obsidian-2026-which-note-app-wins-for-real-productivity-51n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+      "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+      "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mohamedmeman/small-business-website-with-no-enquiries-3-things-that-fix-it-2m1k",
+      "https://dev.to/mohamedmeman/small-business-website-with-no-enquiries-3-things-that-fix-it-2m1k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85",
+      "https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko",
+      "https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30",
+      "https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30"
     ],
     "alerted": false
   }
