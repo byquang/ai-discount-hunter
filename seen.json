@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://docs.litellm.ai/blog/monetize-ai-agents",
-      "https://docs.litellm.ai/blog/monetize-ai-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://dealroom.co/news/176987-ace-waves-raises-10m-to-push-its-support-agents-into-the-us-and-uk",
-      "https://dealroom.co/news/176987-ace-waves-raises-10m-to-push-its-support-agents-into-the-us-and-uk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/free_ai_guides/status/2126994646547255608",
-      "https://x.com/free_ai_guides/status/2126994646547255608"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@matt.hesketh/post/DgVUNQzEcgt/looking-for-some-beta-testers-on-i-os-who-subscribe-to-an-ai-provider-and-want",
-      "https://threads.com/@matt.hesketh/post/DgVUNQzEcgt/looking-for-some-beta-testers-on-i-os-who-subscribe-to-an-ai-provider-and-want"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@trendspider/post/DgWLQiMFJyH/our-best-deal-of-the-year-up-to-off-free-months-of-sidekick-plus-ai-and-signal",
-      "https://threads.com/@trendspider/post/DgWLQiMFJyH/our-best-deal-of-the-year-up-to-off-free-months-of-sidekick-plus-ai-and-signal"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bhole_krishna/i-scraped-404-cloud-gpu-prices-across-5-providers-the-same-rtx-4090-varies-34x-5eil",
-      "https://dev.to/bhole_krishna/i-scraped-404-cloud-gpu-prices-across-5-providers-the-same-rtx-4090-varies-34x-5eil"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/dishant0406/qwens-live-voice-model-thinks-while-it-talks-42gl",
       "https://dev.to/dishant0406/qwens-live-voice-model-thinks-while-it-talks-42gl"
     ],
@@ -3503,5 +3461,47 @@
       "https://ayigora.com/"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/Beth_Kindig/status/2129702372251460068",
+      "https://x.com/Beth_Kindig/status/2129702372251460068"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/oliviscusAI/status/2129655527160639601",
+      "https://x.com/oliviscusAI/status/2129655527160639601"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/yashmp2004/status/2129410735864480200",
+      "https://x.com/yashmp2004/status/2129410735864480200"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/songlyricsreview/how-i-use-ai-to-analyze-song-lyrics-and-write-better-music-reviews-1167",
+      "https://dev.to/songlyricsreview/how-i-use-ai-to-analyze-song-lyrics-and-write-better-music-reviews-1167"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom",
+      "https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd",
+      "https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd"
+    ],
+    "alerted": false
   }
 ]
