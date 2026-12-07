@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/swarms_corp/status/2127506332702146647",
-      "https://x.com/swarms_corp/status/2127506332702146647"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@atlas_creed/post/DgWe3bHFhcm/for-the-free-version-yes-you-get-credits-words-per-credit-or-words-per-day-you",
-      "https://threads.com/@atlas_creed/post/DgWe3bHFhcm/for-the-free-version-yes-you-get-credits-words-per-credit-or-words-per-day-you"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/li_yi_dcec96bf2647dec1b7e/9-blog-posts-184-views-0-googlebot-fetches-auditing-a-content-pipeline-i-forgot-i-had-5bkk",
-      "https://dev.to/li_yi_dcec96bf2647dec1b7e/9-blog-posts-184-views-0-googlebot-fetches-auditing-a-content-pipeline-i-forgot-i-had-5bkk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/daenadigital/i-backtested-2-famous-trading-rules-against-spy-both-lost-3n5j",
-      "https://dev.to/daenadigital/i-backtested-2-famous-trading-rules-against-spy-both-lost-3n5j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/abel_chang/keep-coding-when-your-ai-tool-hits-its-limit-pointing-claude-code-and-codex-at-other-api-endpoints-1n6j",
-      "https://dev.to/abel_chang/keep-coding-when-your-ai-tool-hits-its-limit-pointing-claude-code-and-codex-at-other-api-endpoints-1n6j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/karanyadav97/offline-nda-contract-redlining-iso-32000-2-pdf-forensics-on-macos-m1-m4-in-airplane-mode-181g",
-      "https://dev.to/karanyadav97/offline-nda-contract-redlining-iso-32000-2-pdf-forensics-on-macos-m1-m4-in-airplane-mode-181g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl",
       "https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl"
     ],
@@ -3502,6 +3460,48 @@
     "keys": [
       "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/matteo_ilands/what-a-finished-task-costs-4925-credits-two-tasks-four-attempts-2n81",
+      "https://dev.to/matteo_ilands/what-a-finished-task-costs-4925-credits-two-tasks-four-attempts-2n81"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/iictp/whats-inside-the-2027-ai-research-market-outlook-49-pages-receipts-included-50d1",
+      "https://dev.to/iictp/whats-inside-the-2027-ai-research-market-outlook-49-pages-receipts-included-50d1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/builtwithrubel/turn-an-idea-into-a-store-ready-paperback-and-ebook-with-booklierai-2dgj",
+      "https://dev.to/builtwithrubel/turn-an-idea-into-a-store-ready-paperback-and-ebook-with-booklierai-2dgj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5",
+      "https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50798309",
+      "https://fikata.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j",
+      "https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j"
     ],
     "alerted": false
   }
