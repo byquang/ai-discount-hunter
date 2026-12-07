@@ -1,70 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://redcircle.com/shows/marketmondays",
-      "https://redcircle.com/shows/marketmondays"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/984459",
-      "https://ozbargain.com.au/node/984459",
-      "https://vitalmetrics.org/register?promo=ozbargain"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/nicos_ai/status/2127471936812847168",
-      "https://x.com/nicos_ai/status/2127471936812847168"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@sdv_stm/post/DgXvU98iBGV/video-claude-ultra-is-free-for-months-get-access-to-claude-code-cowork-powerful-ai",
-      "https://threads.com/@sdv_stm/post/DgXvU98iBGV/video-claude-ultra-is-free-for-months-get-access-to-claude-code-cowork-powerful-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgY3XkbkVqS/discounted-paid-pro-still-paid-pro-so-you-keep-the-full-lineup-the-black-friday",
-      "https://threads.com/@meta.ai/post/DgY3XkbkVqS/discounted-paid-pro-still-paid-pro-so-you-keep-the-full-lineup-the-black-friday"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/qunirice_verase_1ab0caeba/running-gemini-on-a-low-memory-android-phone-adb-setup-and-checks-3jm6",
-      "https://dev.to/qunirice_verase_1ab0caeba/running-gemini-on-a-low-memory-android-phone-adb-setup-and-checks-3jm6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/forexinworld/aix-gold-mt5-ea-exploring-an-ai-assisted-gold-trading-robot-for-metatrader-5-1j90",
-      "https://dev.to/forexinworld/aix-gold-mt5-ea-exploring-an-ai-assisted-gold-trading-robot-for-metatrader-5-1j90"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/anshul_saxena_915abf828d3/prediction-market-api-integration-a-guide-to-connecting-external-prediction-markets-1n6g",
-      "https://dev.to/anshul_saxena_915abf828d3/prediction-market-api-integration-a-guide-to-connecting-external-prediction-markets-1n6g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mir_arshadalitalpur_1b3/europe-doesnt-just-write-the-rules-it-builds-the-products-for-them-zizkadb-the-european-34d5",
-      "https://dev.to/mir_arshadalitalpur_1b3/europe-doesnt-just-write-the-rules-it-builds-the-products-for-them-zizkadb-the-european-34d5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/svgmaker-io/making-an-svg-by-chatting-from-a-prompt-to-a-file-you-can-use-2l5n",
       "https://dev.to/svgmaker-io/making-an-svg-by-chatting-from-a-prompt-to-a-file-you-can-use-2l5n"
     ],
@@ -3503,6 +3439,69 @@
     "keys": [
       "hn:50799677",
       "https://flowersml.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/mikenevermiss/status/2129910232105021634",
+      "https://x.com/mikenevermiss/status/2129910232105021634"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/sinasanm/status/2129747573749752185",
+      "https://x.com/sinasanm/status/2129747573749752185"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/the_dba/i-put-claude-opus-55-and-gpt-62-astra-on-call-for-my-oracle-database-3a1j",
+      "https://dev.to/the_dba/i-put-claude-opus-55-and-gpt-62-astra-on-call-for-my-oracle-database-3a1j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/meitenkun/your-ai-videos-need-a-voice-mine-costs-0-free-elevenlabs-v020-adds-narration-subtitles-18oh",
+      "https://dev.to/meitenkun/your-ai-videos-need-a-voice-mine-costs-0-free-elevenlabs-v020-adds-narration-subtitles-18oh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa",
+      "https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yeongjunyoo/i-analyzed-1384-apify-store-actors-to-see-how-2026-indie-creators-reach-5000-monthly-users-real-3iln",
+      "https://dev.to/yeongjunyoo/i-analyzed-1384-apify-store-actors-to-see-how-2026-indie-creators-reach-5000-monthly-users-real-3iln"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo",
+      "https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-agent-memory-dec-2026-185p",
+      "https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-agent-memory-dec-2026-185p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/renato_silva_71eef0fc385f/i-tracked-every-minute-of-ai-coding-for-a-month-real-costs-1ccc",
+      "https://dev.to/renato_silva_71eef0fc385f/i-tracked-every-minute-of-ai-coding-for-a-month-real-costs-1ccc"
     ],
     "alerted": false
   }
