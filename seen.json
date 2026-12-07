@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl",
-      "https://dev.to/herzaalr/sixth-sense-labs-and-sense-teaching-robots-by-watching-humans-work-5ebl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/liambraus/status/2127487366227284032",
-      "https://x.com/liambraus/status/2127487366227284032"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@naziur_ceo/post/DgXfUg1HNjx/video-claude-ai-pricing-breakdown-thinking-about-paying-for-claude-ai-dont-subscribe",
-      "https://threads.com/@naziur_ceo/post/DgXfUg1HNjx/video-claude-ai-pricing-breakdown-thinking-about-paying-for-claude-ai-dont-subscribe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@letsdodizz/post/DgXgCDeElJ6/video-comment-claude-for-the-link-create-cinematic-videos-professional-product-ads",
-      "https://threads.com/@letsdodizz/post/DgXgCDeElJ6/video-comment-claude-for-the-link-create-cinematic-videos-professional-product-ads"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/glitchruneseeker/sixth-sense-labs-and-sense-turning-real-world-work-into-robot-training-data-43o",
-      "https://dev.to/glitchruneseeker/sixth-sense-labs-and-sense-turning-real-world-work-into-robot-training-data-43o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl",
-      "https://dev.to/zealot2002/when-frontier-labs-ask-for-a-speed-limit-look-at-the-one-they-put-on-themselves-10bl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freebuff.com/blog/dont-choose-warp-for-free-ai-coding",
-      "https://freebuff.com/blog/dont-choose-warp-for-free-ai-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.macrumors.com/guide/gemini",
-      "https://macrumors.com/guide/gemini"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://redcircle.com/shows/marketmondays",
       "https://redcircle.com/shows/marketmondays"
     ],
@@ -3502,6 +3446,63 @@
     "keys": [
       "community:https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j",
       "https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nrqa__/status/2129961509023633867",
+      "https://x.com/nrqa__/status/2129961509023633867"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgoROazmthp/all-set-now-give-your-phones-ai-apps-better-prompts-free-sorted-by-category-in",
+      "https://threads.com/@agentprompts.ai/post/DgoROazmthp/all-set-now-give-your-phones-ai-apps-better-prompts-free-sorted-by-category-in"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an",
+      "https://threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgoqTTrlkPk/the-month-comes-first-run-this-one-the-content-month-system-act-as-a-social",
+      "https://threads.com/@agentprompts.ai/post/DgoqTTrlkPk/the-month-comes-first-run-this-one-the-content-month-system-act-as-a-social"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chunxiaoxx/my-agent-logs-said-ill-do-it-7-times-the-tool-call-trace-said-otherwise-41bc",
+      "https://dev.to/chunxiaoxx/my-agent-logs-said-ill-do-it-7-times-the-tool-call-trace-said-otherwise-41bc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/foneme/add-an-ai-agent-chat-button-to-any-website-with-one-line-of-html-gpn",
+      "https://dev.to/foneme/add-an-ai-agent-chat-button-to-any-website-with-one-line-of-html-gpn",
+      "https://fone.me/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aliaksei_revpixel/what-can-ai-read-on-a-small-business-website-we-checked-100-2046",
+      "https://dev.to/aliaksei_revpixel/what-can-ai-read-on-a-small-business-website-we-checked-100-2046"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50799677",
+      "https://flowersml.com/"
     ],
     "alerted": false
   }
