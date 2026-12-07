@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf",
-      "https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rizeiki_f687ede5aac5d9d24/sixth-sense-labs-sense-teaching-robots-from-real-human-work-1kpd",
-      "https://dev.to/rizeiki_f687ede5aac5d9d24/sixth-sense-labs-sense-teaching-robots-from-real-human-work-1kpd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl",
-      "https://dev.to/artiomleo/15-billion-tokens-in-30-days-what-my-ai-coding-agents-actually-consume-33pl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/swarms_corp/status/2127506332702146647",
       "https://x.com/swarms_corp/status/2127506332702146647"
     ],
@@ -3502,6 +3481,27 @@
     "keys": [
       "community:https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei",
       "https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50797908",
+      "https://memorooms.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50797394",
+      "https://onlinecompiler.io/docs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
     ],
     "alerted": false
   }
