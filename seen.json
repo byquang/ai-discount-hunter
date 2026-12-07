@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://emergent.startupworld.com",
-      "https://emergent.startupworld.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/DgWsqAhAE0x",
-      "https://instagram.com/reel/DgWsqAhAE0x"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://licenseware.io/enterprise-ai-tokenomics-november-2026",
-      "https://licenseware.io/enterprise-ai-tokenomics-november-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://docs.litellm.ai/blog/monetize-ai-agents",
       "https://docs.litellm.ai/blog/monetize-ai-agents"
     ],
@@ -3503,5 +3482,26 @@
       "https://dev.to/yanoai/nine-seconds-to-delete-a-database-agent-permissions-as-architecture-3g0g"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=XDEH0IDiqCk",
+      "https://youtube.com/watch?v=XDEH0IDiqCk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://developer.mergeek.com/en/e/4QVoNnzVX8n7vKDw",
+      "https://developer.mergeek.com/en/e/4QVoNnzVX8n7vKDw"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50789756",
+      "https://ayigora.com/"
+    ],
+    "alerted": true
   }
 ]
