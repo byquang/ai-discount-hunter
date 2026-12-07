@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3",
-      "https://dev.to/shaul1991/i-built-a-zero-dependency-seo-ai-search-visibility-cli-mcp-server-and-live-web-checklist-24l3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml",
-      "https://dev.to/karanyadav97/structured-ai-answer-engine-grounding-fact-sheets-40-char-commit-sha-cicd-supply-chain-security-1pml"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/maurizio_pizzolante_54c8b/how-i-built-rankstyleai-in-flutter-ai-outfit-scoring-0-100-by-occasion-and-group-photo-support-2dma",
-      "https://dev.to/maurizio_pizzolante_54c8b/how-i-built-rankstyleai-in-flutter-ai-outfit-scoring-0-100-by-occasion-and-group-photo-support-2dma"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.cloudflare.com/search-for-agents/",
       "https://blog.cloudflare.com/search-for-agents"
     ],
@@ -3501,6 +3480,28 @@
     "keys": [
       "community:https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30",
       "https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987792",
+      "https://ozbargain.com.au/node/987792"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987714",
+      "https://ozbargain.com.au/node/987714",
+      "https://apps.apple.com/redeem?code=OZBARGAIN1YR&ctx=offercodes&id=6808637997"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/firstrun",
+      "https://producthunt.com/products/firstrun"
     ],
     "alerted": false
   }
