@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.musicradar.com/live/news/cyber-monday-plugin-deals-2026",
-      "https://musicradar.com/live/news/cyber-monday-plugin-deals-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50702756",
-      "https://blueping.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ijaz_hussain_949f86c7d07a/free-ai-tools-for-online-sellers-etsy-ebay-amazon-and-more-on-no-budget-3o23",
-      "https://dev.to/ijaz_hussain_949f86c7d07a/free-ai-tools-for-online-sellers-etsy-ebay-amazon-and-more-on-no-budget-3o23"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-exa-websets-v2-ai-for-beginners-free-guide-2026-13a5",
-      "https://dev.to/aitoolsteps/how-to-use-exa-websets-v2-ai-for-beginners-free-guide-2026-13a5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/openagents/i-gave-my-ai-agents-six-monitoring-apis-heres-the-whole-stack-4chm",
-      "https://dev.to/openagents/i-gave-my-ai-agents-six-monitoring-apis-heres-the-whole-stack-4chm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f",
-      "https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "reddit:1y9ck0c",
       "https://reddit.com/r/ClaudeAI/comments/1y9ck0c/claude_pro_the_cheapest_option"
     ],
@@ -3502,6 +3439,69 @@
     "keys": [
       "community:https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd",
       "https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/teamkiller7112/get-a-phone-notification-when-claude-code-finishes-or-needs-you-2h7e",
+      "https://dev.to/teamkiller7112/get-a-phone-notification-when-claude-code-finishes-or-needs-you-2h7e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/search-for-agents/",
+      "https://blog.cloudflare.com/search-for-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6",
+      "https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_bd591a1907f9af94491a9/qwen4-35b-a3b-vram-16-24-and-32-gb-5b7p",
+      "https://dev.to/_bd591a1907f9af94491a9/qwen4-35b-a3b-vram-16-24-and-32-gb-5b7p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kayashaolu/the-database-keeps-the-address-205b",
+      "https://dev.to/kayashaolu/the-database-keeps-the-address-205b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tandev/ai-agents-vs-deterministic-workflows-when-to-use-each-in-production-2510",
+      "https://dev.to/tandev/ai-agents-vs-deterministic-workflows-when-to-use-each-in-production-2510"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50795219",
+      "https://github.com/LK-maker-007/Underdog-src"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+      "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50795289",
+      "https://news.ycombinator.com/item?id=50795289"
     ],
     "alerted": false
   }
