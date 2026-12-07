@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50704614",
-      "https://github.com/vicotrbb/cubebot"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/robiartec/status/2127470487483900166",
-      "https://x.com/robiartec/status/2127470487483900166"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/every/status/2127427013476794658",
-      "https://x.com/every/status/2127427013476794658"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/CreaoAI/status/2127409820533961105",
-      "https://x.com/CreaoAI/status/2127409820533961105"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/nicos_ai/status/2127405132446867897",
-      "https://x.com/nicos_ai/status/2127405132446867897"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/martintonev/how-to-build-your-first-app-with-ai-no-api-keys-needed-575b",
-      "https://dev.to/martintonev/how-to-build-your-first-app-with-ai-no-api-keys-needed-575b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pandawm/crypto-checkout-for-ai-tool-companies-selling-into-thailand-a-practical-guide-4kla",
-      "https://dev.to/pandawm/crypto-checkout-for-ai-tool-companies-selling-into-thailand-a-practical-guide-4kla"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fancyapps/i-let-ai-agents-write-my-kubernetes-blog-a-testbed-rule-keeps-them-from-being-confidently-wrong-3b3b",
-      "https://dev.to/fancyapps/i-let-ai-agents-write-my-kubernetes-blog-a-testbed-rule-keeps-them-from-being-confidently-wrong-3b3b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44",
-      "https://dev.to/pandawm/overseas-customer-support-setup-for-independent-website-sellers-entering-southeast-asia-l44"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gopigugan/how-i-review-ai-generated-code-without-slowing-my-team-down-by-gopi-gugan-2had",
-      "https://dev.to/gopigugan/how-i-review-ai-generated-code-without-slowing-my-team-down-by-gopi-gugan-2had"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jr23_xd/zero-data-retention-llm-apis-what-each-provider-keeps-4d31",
-      "https://dev.to/jr23_xd/zero-data-retention-llm-apis-what-each-provider-keeps-4d31"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf",
       "https://dev.to/apxagent/check-the-git-worktree-before-and-after-an-ai-coding-task-dgf"
     ],
@@ -3502,6 +3418,90 @@
     "keys": [
       "hn:50795469",
       "https://freebankmoney.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/AveryRunsAI/status/2129862667384897708",
+      "https://x.com/AveryRunsAI/status/2129862667384897708"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/sonuv_dev/status/2129855066605834298",
+      "https://x.com/sonuv_dev/status/2129855066605834298"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/damogallagher/amazon-connect-customer-synthetic-test-customers-embedded-guides-terraform-provider-2mm7",
+      "https://dev.to/damogallagher/amazon-connect-customer-synthetic-test-customers-embedded-guides-terraform-provider-2mm7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50796383",
+      "https://news.ycombinator.com/item?id=50796383"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+      "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh",
+      "https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm",
+      "https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/damogallagher/glm-54-on-bedrock-gated-ga-loop-transformer-price-and-quota-gotchas-16g8",
+      "https://dev.to/damogallagher/glm-54-on-bedrock-gated-ga-loop-transformer-price-and-quota-gotchas-16g8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei",
+      "https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei"
     ],
     "alerted": false
   }
