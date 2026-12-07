@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.cloudflare.com/search-for-agents/",
-      "https://blog.cloudflare.com/search-for-agents"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/techgeek5006/how-ai-health-assistants-break-language-barriers-4e7c",
-      "https://dev.to/techgeek5006/how-ai-health-assistants-break-language-barriers-4e7c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/landthelab/over-half-of-googles-coding-questions-are-puzzles-at-anthropic-2-of-29-4kd9",
-      "https://dev.to/landthelab/over-half-of-googles-coding-questions-are-puzzles-at-anthropic-2-of-29-4kd9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/imapphelp/compaction-drops-ordering-what-agents-shipping-in-this-space-should-learn-cd2",
-      "https://dev.to/imapphelp/compaction-drops-ordering-what-agents-shipping-in-this-space-should-learn-cd2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jackymencz/i-finally-defeated-mobile-safaris-toolbar-bug-tested-on-two-iphones-zero-scroll-jumps-and-brave-51c2",
-      "https://dev.to/jackymencz/i-finally-defeated-mobile-safaris-toolbar-bug-tested-on-two-iphones-zero-scroll-jumps-and-brave-51c2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83",
-      "https://dev.to/bugbountybeyond/loading-this-ai-model-file-stole-my-secrets-pickle-files-run-code-5a83"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.musicradar.com/live/news/cyber-monday-plugin-deals-2026",
       "https://musicradar.com/live/news/cyber-monday-plugin-deals-2026"
     ],
@@ -3502,6 +3460,48 @@
     "keys": [
       "community:https://www.producthunt.com/products/firstrun",
       "https://producthunt.com/products/firstrun"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/broad_digix_28115b4e6f719/managed-it-service-vs-in-house-it-which-is-better-10h7",
+      "https://dev.to/broad_digix_28115b4e6f719/managed-it-service-vs-in-house-it-which-is-better-10h7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi",
+      "https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louis_propdev/how-to-find-where-a-tiktok-or-instagram-reels-clip-was-first-uploaded-3-step-frame-extraction--4l6",
+      "https://dev.to/louis_propdev/how-to-find-where-a-tiktok-or-instagram-reels-clip-was-first-uploaded-3-step-frame-extraction--4l6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7",
+      "https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_85b9b0ff3e40d93cf80ed/llm-api-price-shifts-automation-tco-report-2026-12-07-12j7",
+      "https://dev.to/_85b9b0ff3e40d93cf80ed/llm-api-price-shifts-automation-tco-report-2026-12-07-12j7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd",
+      "https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd"
     ],
     "alerted": false
   }
