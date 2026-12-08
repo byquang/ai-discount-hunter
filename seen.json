@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "hn:50729554",
-      "https://turnshift.app/tools/team-calendar"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50729495",
-      "https://ephemera.streefland.co.uk/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50728873",
-      "https://drawdy.io/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50729877",
-      "https://bureauofseconds.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50729761",
-      "https://github.com/sqwishai/ippon"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/interviewchamp/i-opened-10-ai-interview-copilot-pricing-pages-in-late-2026-here-is-what-they-cost-24pe",
-      "https://dev.to/interviewchamp/i-opened-10-ai-interview-copilot-pricing-pages-in-late-2026-here-is-what-they-cost-24pe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-      "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50732652",
-      "https://lets1up.com/big-brain"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/deployedlabs/the-11000-model-bill-nobody-could-explain-3iae",
-      "https://dev.to/deployedlabs/the-11000-model-bill-nobody-could-explain-3iae"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50731291",
       "https://regentis.ai/"
     ],
@@ -3505,6 +3442,69 @@
     "keys": [
       "community:https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl",
       "https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+      "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+      "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://zentor.ai/blog/openclaw-alternative-free-2026-guide",
+      "https://zentor.ai/blog/openclaw-alternative-free-2026-guide"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.linkedin.com/pulse/four-always-on-ai-agents-shipped-six-weeks-here-which-aspinall--f9gve",
+      "https://linkedin.com/pulse/four-always-on-ai-agents-shipped-six-weeks-here-which-aspinall--f9gve"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://screenpipe.com/blog",
+      "https://screenpipe.com/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://nedzo.ai/blog",
+      "https://nedzo.ai/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://gradient-labs.ai/guides/evaluating-ai-agents-financial-services",
+      "https://gradient-labs.ai/guides/evaluating-ai-agents-financial-services"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
+      "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/bubble-maker",
+      "https://producthunt.com/products/bubble-maker"
     ],
     "alerted": false
   }
