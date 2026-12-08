@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/NamanBansal0611/status/2128176773854884324",
-      "https://x.com/NamanBansal0611/status/2128176773854884324"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/itsalexvacca/status/2128172584667914405",
-      "https://x.com/itsalexvacca/status/2128172584667914405"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/Dgc5j1EIEyU/breaking-claude-can-now-teach-you-money-basics-like-a-hour-financial-planner",
-      "https://threads.com/@agentprompts.ai/post/Dgc5j1EIEyU/breaking-claude-can-now-teach-you-money-basics-like-a-hour-financial-planner"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theaiimpact/post/DgcRLRPoN2W/heres-the-instagram-agent-skill-free-claude-skills-to-find-reel-ideas-write",
-      "https://threads.com/@theaiimpact/post/DgcRLRPoN2W/heres-the-instagram-agent-skill-free-claude-skills-to-find-reel-ideas-write"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/meshuoffice/i-turned-my-ai-agent-on-a-10-year-old-celeron-laptop-into-a-red-teamer-to-pentest-my-own-laravel-1ffg",
-      "https://dev.to/meshuoffice/i-turned-my-ai-agent-on-a-10-year-old-celeron-laptop-into-a-red-teamer-to-pentest-my-own-laravel-1ffg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bennialencar/from-prototype-to-production-governance-hardening-claude-code-teams-with-deterministic-audits--38an",
-      "https://dev.to/bennialencar/from-prototype-to-production-governance-hardening-claude-code-teams-with-deterministic-audits--38an"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nick_railcall/railcall-hi-parameter-model-routing-benchmark-hindii-4c9",
-      "https://dev.to/nick_railcall/railcall-hi-parameter-model-routing-benchmark-hindii-4c9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/GeminiApp/status/2127848311608746443",
       "https://x.com/GeminiApp/status/2127848311608746443"
     ],
@@ -3503,6 +3454,55 @@
     "keys": [
       "hn:50813547",
       "https://flyrun.aethersummon.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rishuatgithub/introducing-koonj-know-your-data-archive-cold-files-and-bring-them-back-when-you-need-them-1o28",
+      "https://dev.to/rishuatgithub/introducing-koonj-know-your-data-archive-cold-files-and-bring-them-back-when-you-need-them-1o28"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mikefluff/perplexity-brings-its-computer-agent-to-local-nvidia-hardware-378n",
+      "https://dev.to/mikefluff/perplexity-brings-its-computer-agent-to-local-nvidia-hardware-378n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/richardlemon/writing-decisions-for-a-future-ai-assistant-4gb9",
+      "https://dev.to/richardlemon/writing-decisions-for-a-future-ai-assistant-4gb9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37",
+      "https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37"
     ],
     "alerted": false
   }
