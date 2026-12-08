@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://agentscamp.com/guides/comparisons/best-claude-code-alternatives-2026",
-      "https://agentscamp.com/guides/comparisons/best-claude-code-alternatives-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://trellis.net/article/corporate-sustainability-tools-to-use",
-      "https://trellis.net/article/corporate-sustainability-tools-to-use"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://felloai.com/claude-code-alternatives",
-      "https://felloai.com/claude-code-alternatives"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://support.claude.com/en/articles/12138966-release-notes",
-      "https://support.claude.com/en/articles/12138966-release-notes"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://wpmayor.com/how-ai-threatens-wordpress-plugin-businesses-and-the-8-moats-that-still-hold",
-      "https://wpmayor.com/how-ai-threatens-wordpress-plugin-businesses-and-the-8-moats-that-still-hold"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.techtarget.com/news/when-ai-vendors-change-course-cios-face-the-fallout/875624",
-      "https://techtarget.com/news/when-ai-vendors-change-course-cios-face-the-fallout/875624"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.medscape.com/viewarticle/cardiologists-drivers-seat-ai-echo-success-2026a10018zf",
-      "https://medscape.com/viewarticle/cardiologists-drivers-seat-ai-echo-success-2026a10018zf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50729554",
       "https://turnshift.app/tools/team-calendar"
     ],
@@ -3505,6 +3456,55 @@
     "keys": [
       "hn:50807715",
       "https://news.ycombinator.com/item?id=50807715"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@brightchuksm/post/DgqixPgjqvj/video-claudes-month-ultra-plan-is-free-for-months-and-claude-can-now-make-seedance",
+      "https://threads.com/@brightchuksm/post/DgqixPgjqvj/video-claudes-month-ultra-plan-is-free-for-months-and-claude-can-now-make-seedance"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/justinpennington/your-notes-column-is-a-schema-migration-nobody-wrote-4eb5",
+      "https://dev.to/justinpennington/your-notes-column-is-a-schema-migration-nobody-wrote-4eb5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kondasviktor/i-let-claude-and-cursor-build-on-floot-heres-what-held-up-4m9d",
+      "https://dev.to/kondasviktor/i-let-claude-and-cursor-build-on-floot-heres-what-held-up-4m9d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50810173",
+      "https://aarecords.tech/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl",
+      "https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl"
     ],
     "alerted": false
   }
