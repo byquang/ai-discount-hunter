@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "hn:50715407",
-      "https://almondpass.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50713729",
-      "https://github.com/CyberTimon/RapidRAW"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://webmatrices.com/discussions",
-      "https://webmatrices.com/discussions"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners",
       "https://newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners"
     ],
@@ -3504,6 +3483,27 @@
     "keys": [
       "open-web:https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026",
       "https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Tegadesigns/status/2130016105708257755",
+      "https://x.com/Tegadesigns/status/2130016105708257755"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i",
+      "https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a",
+      "https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a"
     ],
     "alerted": false
   }
