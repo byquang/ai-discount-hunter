@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "hn:50713441",
-      "https://news.ycombinator.com/item?id=50713441"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50713246",
-      "https://roadiecalling.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10",
-      "https://dev.to/musefibbz/sixth-sense-labs-sense-the-training-data-robots-cant-film-themselves-n10"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50716004",
-      "https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50715512",
-      "https://github.com/kanbn/subscriber.dev"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50715241",
-      "https://noelist.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50715160",
-      "https://mcmindmap.com/Home"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50716122",
-      "https://warnthecanary.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://smartremotegigs.com/best-free-ai-code-assistant",
-      "https://smartremotegigs.com/best-free-ai-code-assistant"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026",
-      "https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:http://www.news1.net/fashion.php",
-      "https://news1.net/fashion.php"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/context-dev",
-      "https://producthunt.com/products/context-dev"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50717511",
       "https://github.com/VelornLabs/velorn"
     ],
@@ -3502,6 +3418,90 @@
     "keys": [
       "community:https://dev.to/tntetsu/reviewing-ai-assisted-development-with-ai-vanishing-logs-lagging-git-and-conflicting-memories--53fh",
       "https://dev.to/tntetsu/reviewing-ai-assisted-development-with-ai-vanishing-logs-lagging-git-and-conflicting-memories--53fh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/deanwperkins/status/2130043267274141811",
+      "https://x.com/deanwperkins/status/2130043267274141811"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@letsdodizz/post/DgneRx6k-OT/video-claude-can-now-find-discount-codes-and-even-test-them-at-checkout-for-you-this",
+      "https://threads.com/@letsdodizz/post/DgneRx6k-OT/video-claude-can-now-find-discount-codes-and-even-test-them-at-checkout-for-you-this"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/metechtech/llm-cost-per-successful-output-the-math-every-pricing-guide-skips-2kb5",
+      "https://dev.to/metechtech/llm-cost-per-successful-output-the-math-every-pricing-guide-skips-2kb5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ommega666lgtm/multi-chain-anti-rug-token-security-checks-inside-autonomous-agents-via-http-402-dec-2026-3ep5",
+      "https://dev.to/ommega666lgtm/multi-chain-anti-rug-token-security-checks-inside-autonomous-agents-via-http-402-dec-2026-3ep5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/maninaai/build-an-android-ai-agent-in-python-with-adb-screenshot-in-tap-out-100-lines-2165",
+      "https://dev.to/maninaai/build-an-android-ai-agent-in-python-with-adb-screenshot-in-tap-out-100-lines-2165"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/blusguo/we-added-llmstxt-to-our-static-tool-site-here-is-what-actually-happened-3lm3",
+      "https://dev.to/blusguo/we-added-llmstxt-to-our-static-tool-site-here-is-what-actually-happened-3lm3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_b7db7bf33bfbe7ca8f60e9/happywan-alibaba-wan-4-api-45-second-ai-video-generation-video-editing-pricing-0029s-5b9h",
+      "https://dev.to/_b7db7bf33bfbe7ca8f60e9/happywan-alibaba-wan-4-api-45-second-ai-video-generation-video-editing-pricing-0029s-5b9h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ooyu_a97cfac41c3/the-ai-rebuild-wave-why-solo-devs-are-canceling-10-saas-tools-and-replacing-them-with-100-line-42nm",
+      "https://dev.to/ooyu_a97cfac41c3/the-ai-rebuild-wave-why-solo-devs-are-canceling-10-saas-tools-and-replacing-them-with-100-line-42nm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mengyu2022sudo/asking-muse-to-add-a-popular-menu-page-to-your-shops-site-dg9",
+      "https://dev.to/mengyu2022sudo/asking-muse-to-add-a-popular-menu-page-to-your-shops-site-dg9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/clevaa/ai-tutors-that-draw-while-they-explain-2026-compared-47bb",
+      "https://dev.to/clevaa/ai-tutors-that-draw-while-they-explain-2026-compared-47bb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50802843",
+      "https://mouthfle.hahamoment.dev/"
     ],
     "alerted": false
   }
