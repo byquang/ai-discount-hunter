@@ -1,70 +1,6 @@
 [
   {
     "keys": [
-      "hn:50731291",
-      "https://regentis.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50731263",
-      "https://hogbaysoftware.com/writeroom"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50730842",
-      "https://apps.apple.com/us/app/saucecheck-menu-scanner/id6831104209"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50729129",
-      "https://keyfern.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/digital_marketinginterns/connecting-rfid-ble-and-ai-workflows-in-in-plant-logistics-1ge0",
-      "https://dev.to/digital_marketinginterns/connecting-rfid-ble-and-ai-workflows-in-in-plant-logistics-1ge0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/botcookery/our-claude-code-pre-live-skill-would-have-passed-a-dead-loss-limit-5bpj",
-      "https://dev.to/botcookery/our-claude-code-pre-live-skill-would-have-passed-a-dead-loss-limit-5bpj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sandscale/laptop-vs-a-machine-per-coding-agent-which-one-to-use-50b1",
-      "https://dev.to/sandscale/laptop-vs-a-machine-per-coding-agent-which-one-to-use-50b1",
-      "https://cloud.sandscale.dev/auth/signup"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jaume_bogu/best-aeo-agency-for-tech-companies-in-2026-5-partners-to-evaluate-4can",
-      "https://dev.to/jaume_bogu/best-aeo-agency-for-tech-companies-in-2026-5-partners-to-evaluate-4can"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/david_3202d1390a586bb922c/when-parallel-ai-agents-actually-help-in-shopify-development-and-when-they-dont-2pm",
-      "https://dev.to/david_3202d1390a586bb922c/when-parallel-ai-agents-actually-help-in-shopify-development-and-when-they-dont-2pm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sandscale/hand-a-cursor-agent-a-full-machine-with-your-repo-4n2c",
       "https://dev.to/sandscale/hand-a-cursor-agent-a-full-machine-with-your-repo-4n2c",
       "https://cloud.sandscale.dev/auth/signup"
@@ -3505,6 +3441,69 @@
     "keys": [
       "community:https://www.producthunt.com/products/bubble-maker",
       "https://producthunt.com/products/bubble-maker"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/coreyganim/status/2130300334098493644",
+      "https://x.com/coreyganim/status/2130300334098493644"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/garlotic/status/2129989267782865154",
+      "https://x.com/garlotic/status/2129989267782865154"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8",
+      "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/ai-tool-deals-for-december-2026-only-the-ones-the-vendor-actually-confirms-4g2o",
+      "https://dev.to/rankedbytask/ai-tool-deals-for-december-2026-only-the-ones-the-vendor-actually-confirms-4g2o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j",
+      "https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolsteps/how-to-use-gemini-4-live-for-beginners-free-guide-2026-2fd9",
+      "https://dev.to/aitoolsteps/how-to-use-gemini-4-live-for-beginners-free-guide-2026-2fd9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50811721",
+      "https://hitpdx.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50812281",
+      "https://news.ycombinator.com/item?id=50812281"
     ],
     "alerted": false
   }
