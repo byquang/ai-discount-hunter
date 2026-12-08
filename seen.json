@@ -1,14 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sandscale/hand-a-cursor-agent-a-full-machine-with-your-repo-4n2c",
-      "https://dev.to/sandscale/hand-a-cursor-agent-a-full-machine-with-your-repo-4n2c",
-      "https://cloud.sandscale.dev/auth/signup"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k",
       "https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k"
     ],
@@ -3504,6 +3496,13 @@
     "keys": [
       "hn:50812281",
       "https://news.ycombinator.com/item?id=50812281"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50812421",
+      "https://misento.app/agents"
     ],
     "alerted": false
   }
