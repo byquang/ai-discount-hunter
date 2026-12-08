@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "hn:50718448",
-      "https://sidequestpays.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50718019",
-      "https://relayrunner.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.gumtree.com.au/s-garage-sale/hornsby/c18486l3003726",
-      "https://gumtree.com.au/s-garage-sale/hornsby/c18486l3003726"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50721327",
-      "https://news.ycombinator.com/item?id=50721327"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50720905",
-      "https://gitdb.net/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50721911",
-      "https://chromewebstore.google.com/detail/linkedai-â-smart-linkedin/pjbdjikbmncplbhiljcdipkhoidklngp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50721854",
       "https://github.com/stageproof/stageproof"
     ],
@@ -3502,6 +3460,50 @@
     "keys": [
       "hn:50802246",
       "https://getfrostbyte.dev/?via=hn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-3379",
+      "https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-3379"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aiinnovationstudio/your-rss-to-podcast-automation-will-break-at-5000-characters-heres-the-make-elevenlabs-50a5",
+      "https://dev.to/aiinnovationstudio/your-rss-to-podcast-automation-will-break-at-5000-characters-heres-the-make-elevenlabs-50a5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci",
+      "https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci",
+      "https://getknowhow.dev/tools/claude-md-generator"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3",
+      "https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
+      "https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
+      "https://antiaifilter.app/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ivan_skinner_d2c88c2bcc8c/my-llm-app-kept-breaking-when-a-provider-went-down-so-i-built-a-fallback-router-5217",
+      "https://dev.to/ivan_skinner_d2c88c2bcc8c/my-llm-app-kept-breaking-when-a-provider-went-down-so-i-built-a-fallback-router-5217"
     ],
     "alerted": false
   }
