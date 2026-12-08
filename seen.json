@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sandscale/wan-zheng-ce-shi-tao-jian-tai-zhong-shi-gei-agent-zu-tai-gou-jian-zhu-ji-pao-wan-jiu-shi-fang-4h9k",
-      "https://dev.to/sandscale/wan-zheng-ce-shi-tao-jian-tai-zhong-shi-gei-agent-zu-tai-gou-jian-zhu-ji-pao-wan-jiu-shi-fang-4h9k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e",
-      "https://dev.to/openuncensored_team_68d81/ergo-uncensored-an-abliterated-amazon-ergo-on-release-day-with-open-weights-on-hugging-face-1e1e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/zentalksai/status/2127799306908549286",
-      "https://x.com/zentalksai/status/2127799306908549286"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/AmitSha77280075/status/2127681607515750427",
-      "https://x.com/AmitSha77280075/status/2127681607515750427"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0",
-      "https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aiskillsteam/i-built-a-telegram-ai-employee-on-n8n-that-stays-quiet-in-chat-314b",
-      "https://dev.to/aiskillsteam/i-built-a-telegram-ai-employee-on-n8n-that-stays-quiet-in-chat-314b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7",
       "https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7"
     ],
@@ -3504,6 +3455,55 @@
     "keys": [
       "community:https://www.producthunt.com/products/weave",
       "https://producthunt.com/products/weave"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/DataChaz/status/2130231920353263740",
+      "https://x.com/DataChaz/status/2130231920353263740"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/pryzmat_tech/status/2130227056751300651",
+      "https://x.com/pryzmat_tech/status/2130227056751300651"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@rubenhassid/post/DgrT2sLkXE6/not-to-be-a-nerd-or-anything-but-the-people-who-build-claude-code-grok-are",
+      "https://threads.com/@rubenhassid/post/DgrT2sLkXE6/not-to-be-a-nerd-or-anything-but-the-people-who-build-claude-code-grok-are"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/viberankdev/we-added-an-mcp-server-to-our-launch-directory-here-is-what-the-agent-cannot-do-jjh",
+      "https://dev.to/viberankdev/we-added-an-mcp-server-to-our-launch-directory-here-is-what-the-agent-cannot-do-jjh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/soma_samakeforgo_46ce543/plan-operationnel-distribution-tout-azimut-mxeomfch-3g1e",
+      "https://dev.to/soma_samakeforgo_46ce543/plan-operationnel-distribution-tout-azimut-mxeomfch-3g1e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi",
+      "https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi"
     ],
     "alerted": false
   }
