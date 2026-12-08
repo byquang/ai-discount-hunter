@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/GeminiApp/status/2127848311608746443",
-      "https://x.com/GeminiApp/status/2127848311608746443"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@leadpages/post/Dgc6uAlG_6i/cyber-week-leadpages-pro-for-mo-thats-off-your-first-year-build-pages-with-ai",
-      "https://threads.com/@leadpages/post/Dgc6uAlG_6i/cyber-week-leadpages-pro-for-mo-thats-off-your-first-year-build-pages-with-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@ninjaaitools/post/Dgc3Q-_FqJ7/drop-rip-and-ill-send-you-all-the-links-my-top-ai-tools-list-rip-paid-apps",
       "https://threads.com/@ninjaaitools/post/Dgc3Q-_FqJ7/drop-rip-and-ill-send-you-all-the-links-my-top-ai-tools-list-rip-paid-apps"
     ],
@@ -3503,6 +3489,20 @@
     "keys": [
       "community:https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37",
       "https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988044",
+      "https://ozbargain.com.au/node/988044"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50815669",
+      "https://news.ycombinator.com/item?id=50815669"
     ],
     "alerted": false
   }
