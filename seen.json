@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners",
-      "https://newtoncountyschools.org/departments/communications/news/2026_district_h_s_science_fair_winners"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ismailblogger.com/tools/electricity-bill-calculator",
-      "https://ismailblogger.com/tools/electricity-bill-calculator"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Mortezabihzadeh/status/2127814160620601683",
-      "https://x.com/Mortezabihzadeh/status/2127814160620601683"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/suraj_sharma14/status/2127791392277864815",
-      "https://x.com/suraj_sharma14/status/2127791392277864815"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/BLVCKLIGHTai/status/2127514365901537644",
-      "https://x.com/BLVCKLIGHTai/status/2127514365901537644"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/GeminiApp/status/2127847177913618742",
-      "https://x.com/GeminiApp/status/2127847177913618742"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@shushant_lakhyani/post/DgZZmj4m8s5/heres-which-ai-subscriptions-actually-take-work-off-your-plate-and-which-ones",
-      "https://threads.com/@shushant_lakhyani/post/DgZZmj4m8s5/heres-which-ai-subscriptions-actually-take-work-off-your-plate-and-which-ones"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/lalitha31/building-explainable-ai-for-credit-decisioning-4-things-lending-systems-must-get-right-198i",
       "https://dev.to/lalitha31/building-explainable-ai-for-credit-decisioning-4-things-lending-systems-must-get-right-198i"
     ],
@@ -3504,6 +3455,55 @@
     "keys": [
       "community:https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a",
       "https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@leadpages/post/DgqLe7sGPXy/we-extended-cyber-week-same-offer-up-to-off-your-first-year-on-every-annual",
+      "https://threads.com/@leadpages/post/DgqLe7sGPXy/we-extended-cyber-week-same-offer-up-to-off-your-first-year-on-every-annual"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/the-developer-guide-to-voice-cloning-technology-32d3",
+      "https://dev.to/voice_developer/the-developer-guide-to-voice-cloning-technology-32d3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nora_podium/how-to-manage-claude-code-codex-cursor-and-opencode-from-one-place-2026-43m0",
+      "https://dev.to/nora_podium/how-to-manage-claude-code-codex-cursor-and-opencode-from-one-place-2026-43m0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50805240",
+      "https://warmerthan.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50805029",
+      "https://ritual.from81.app/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/soutalab/muses-browser-umgebungen-trennen-umgebung-2-fur-die-arbeit-reservieren-auf-die-es-ankommt-phm",
+      "https://dev.to/soutalab/muses-browser-umgebungen-trennen-umgebung-2-fur-die-arbeit-reservieren-auf-die-es-ankommt-phm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j",
+      "https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j"
     ],
     "alerted": false
   }
