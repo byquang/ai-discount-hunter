@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k",
-      "https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shaik_ashfaaqhamja_600d1/i-made-my-laptop-watch-a-2-hour-podcast-so-i-dont-have-to-3jfi",
-      "https://dev.to/shaik_ashfaaqhamja_600d1/i-made-my-laptop-watch-a-2-hour-podcast-so-i-dont-have-to-3jfi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/genspark_ai/status/2128174475476930880",
-      "https://x.com/genspark_ai/status/2128174475476930880"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/Dgc6TWooIrB/the-debt-payoff-explainer-act-as-a-debt-counselor-and-teacher-explain-my",
-      "https://threads.com/@agentprompts.ai/post/Dgc6TWooIrB/the-debt-payoff-explainer-act-as-a-debt-counselor-and-teacher-explain-my"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/felipe0liveira/kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes-4f1a",
-      "https://dev.to/felipe0liveira/kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes-4f1a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nick_railcall/railcall-de-parameter-model-routing-benchmark-deutsch-4b6m",
-      "https://dev.to/nick_railcall/railcall-de-parameter-model-routing-benchmark-deutsch-4b6m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50735827",
-      "https://newprojectplus.com/apps/pickalot"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16",
-      "https://dev.to/amantekim/-i-write-less-code-now-but-i-think-more-i16"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aakashgupta/status/2128184824091586666",
-      "https://x.com/aakashgupta/status/2128184824091586666"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://x.com/NamanBansal0611/status/2128176773854884324",
       "https://x.com/NamanBansal0611/status/2128176773854884324"
     ],
@@ -3503,6 +3426,83 @@
     "keys": [
       "hn:50812421",
       "https://misento.app/agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/google-antigravity-vs-qoder",
+      "https://startupcredit.ai/vs/google-antigravity-vs-qoder"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetierfinder.com/use/coding-agents",
+      "https://freetierfinder.com/use/coding-agents"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/wispr-ai-inc-vs-jio",
+      "https://startupcredits.org/vs/wispr-ai-inc-vs-jio"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/agentrouter-vs-grok-bot-free-trial",
+      "https://startupcredit.ai/vs/agentrouter-vs-grok-bot-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/seaart-ai-vs-bolt-new",
+      "https://startupcredits.org/vs/seaart-ai-vs-bolt-new"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/merlin-ai-vs-agentrouter",
+      "https://startupcredits.org/vs/merlin-ai-vs-agentrouter"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/manus-ai-vs-agentrouter",
+      "https://startupcredits.org/vs/manus-ai-vs-agentrouter"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/agentrouter-vs-muse-ai",
+      "https://startupcredits.org/vs/agentrouter-vs-muse-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial",
+      "https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/agentrouter-vs-jetbrains",
+      "https://startupcredit.ai/vs/agentrouter-vs-jetbrains"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50813547",
+      "https://flyrun.aethersummon.com/"
     ],
     "alerted": false
   }
