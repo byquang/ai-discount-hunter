@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7",
-      "https://dev.to/svgmaker-io/character-sheets-as-svg-front-side-and-back-views-you-can-edit-bh7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/apivolta/how-to-calculate-llm-api-cost-per-request-2026-token-math-40n3",
-      "https://dev.to/apivolta/how-to-calculate-llm-api-cost-per-request-2026-token-math-40n3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50726040",
-      "https://visualci.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od",
-      "https://dev.to/buluo/aqbot-tutorial-for-beginners-installing-and-configuring-the-desktop-client-19od"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/tailwing",
-      "https://producthunt.com/products/tailwing"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.nxcode.io/resources/news/opencode-alternative-2026",
-      "https://nxcode.io/resources/news/opencode-alternative-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://plugsky.com/free-llm-api",
-      "https://plugsky.com/free-llm-api"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://agentscamp.com/guides/comparisons/best-claude-code-alternatives-2026",
       "https://agentscamp.com/guides/comparisons/best-claude-code-alternatives-2026"
     ],
@@ -3504,6 +3455,56 @@
     "keys": [
       "community:https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi",
       "https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987980",
+      "https://ozbargain.com.au/node/987980",
+      "https://tencentcloud.com/act/pro/workbuddy?fromSource=intl.25953895.25953895.25953895"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50808318",
+      "https://apps.apple.com/us/app/mathdojo/id6820043175"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50807836",
+      "https://reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50807748",
+      "https://isitlegitreviews.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50807654",
+      "https://workwing.io/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/huhbyteai",
+      "https://producthunt.com/products/huhbyteai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50807715",
+      "https://news.ycombinator.com/item?id=50807715"
     ],
     "alerted": false
   }
