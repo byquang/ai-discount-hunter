@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a",
-      "https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck",
-      "https://dev.to/xcruta_4825ffc80161d27ee9/sixth-sense-labs-real-world-task-data-for-robots-2jck"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/mai-image-2-3",
-      "https://producthunt.com/products/mai-image-2-3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50759296",
-      "https://padar.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50759243",
       "https://github.com/oliver-zehentleitner/maity"
     ],
@@ -3505,5 +3477,34 @@
       "https://vercel.com/blog/the-state-of-production-ai-in-2026"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://pubblish.com/changelog",
+      "https://pubblish.com/changelog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://kolvant.com/tutorials",
+      "https://kolvant.com/tutorials"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://opentweet.io/blog",
+      "https://opentweet.io/blog"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988193",
+      "https://ozbargain.com.au/node/988193",
+      "https://manus.im/app"
+    ],
+    "alerted": true
   }
 ]
