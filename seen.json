@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/asrarihaque/what-is-saas-in-30-seconds-4ob8",
-      "https://dev.to/asrarihaque/what-is-saas-in-30-seconds-4ob8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/natiakurdadze/the-best-pr-firm-that-improves-aeo-and-seo-in-2026-diptellcom-3mgl",
-      "https://dev.to/natiakurdadze/the-best-pr-firm-that-improves-aeo-and-seo-in-2026-diptellcom-3mgl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tamizuddin/tailwind-css-v4-deep-dive-architecture-oxide-engine-and-performance-upgrades-5n6",
-      "https://dev.to/tamizuddin/tailwind-css-v4-deep-dive-architecture-oxide-engine-and-performance-upgrades-5n6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50757235",
       "https://github.com/kanunilabsdev/support"
     ],
@@ -3503,6 +3482,27 @@
     "keys": [
       "community:https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl",
       "https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "https://producthunt.com/products/career-visibility-report-by-trove"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/fencer-intel",
+      "https://producthunt.com/products/fencer-intel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50823351",
+      "https://neuvem.io/advisories/nv-2026-0001"
     ],
     "alerted": false
   }
