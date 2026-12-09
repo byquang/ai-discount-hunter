@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.producthunt.com/products/reverbot",
-      "https://producthunt.com/products/reverbot"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50746555",
-      "https://slashlink.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://creditforstartups.com/students/github-copilot-student",
-      "https://creditforstartups.com/students/github-copilot-student"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://felloai.com/claude-student-discount",
-      "https://felloai.com/claude-student-discount"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.hostinger.com/au/tutorials/agentic-ai-frameworks",
-      "https://hostinger.com/au/tutorials/agentic-ai-frameworks"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.g2.com/products/emergentlabs-emergent/reviews",
-      "https://g2.com/products/emergentlabs-emergent/reviews"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://savibm.com/blog",
-      "https://savibm.com/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.translastars.com/university",
-      "https://translastars.com/university"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50748009",
       "https://verisky.app/sail"
     ],
@@ -3503,6 +3447,62 @@
     "keys": [
       "community:https://dev.to/xiao_lin_d3a217fb49d23f1b/why-your-ai-video-app-needs-a-model-registry-not-hardcoded-model-names-3abk",
       "https://dev.to/xiao_lin_d3a217fb49d23f1b/why-your-ai-video-app-needs-a-model-registry-not-hardcoded-model-names-3abk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@zenjayabarber/post/DgqNaUyH3ix/use-my-link-and-get-days-free-off-your-first-month-via-zenjaya",
+      "https://threads.com/@zenjayabarber/post/DgqNaUyH3ix/use-my-link-and-get-days-free-off-your-first-month-via-zenjaya"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/timourxyz/status/2130449347229921725",
+      "https://x.com/timourxyz/status/2130449347229921725"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/psi_01/the-ai-native-services-company-when-services-become-software-2i80",
+      "https://dev.to/psi_01/the-ai-native-services-company-when-services-become-software-2i80"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-background-jobs-queues-retries-and-dead-letters-your-ai-agent-wont-guess-ddk",
+      "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-background-jobs-queues-retries-and-dead-letters-your-ai-agent-wont-guess-ddk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/maxslashwang/nano-banana-3-why-im-generating-at-2k-instead-of-4k-58k5",
+      "https://dev.to/maxslashwang/nano-banana-3-why-im-generating-at-2k-instead-of-4k-58k5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/try_relia/llm-api-bill-spiked-find-the-feature-or-user-behind-it-47d8",
+      "https://dev.to/try_relia/llm-api-bill-spiked-find-the-feature-or-user-behind-it-47d8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/quentinpillet/ai-automation-vs-rule-based-automation-a-five-question-grid-to-pick-the-right-one-3pcj",
+      "https://dev.to/quentinpillet/ai-automation-vs-rule-based-automation-a-five-question-grid-to-pick-the-right-one-3pcj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3",
+      "https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3"
     ],
     "alerted": false
   }
