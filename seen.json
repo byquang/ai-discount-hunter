@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sugukavi/how-to-test-your-yoroll-game-before-you-publish-the-first-playthrough-checklist-21bg",
-      "https://dev.to/sugukavi/how-to-test-your-yoroll-game-before-you-publish-the-first-playthrough-checklist-21bg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/ai-sdk-7-1",
-      "https://vercel.com/blog/ai-sdk-7-1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/saidstetic/status/2128629127397654546",
-      "https://x.com/saidstetic/status/2128629127397654546"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DggpqBdICGc/breaking-claude-can-now-turn-what-you-know-into-a-full-online-course-outline-to",
-      "https://threads.com/@agentprompts.ai/post/DggpqBdICGc/breaking-claude-can-now-turn-what-you-know-into-a-full-online-course-outline-to"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@izamontalvo/post/DgeBe_LDayZ/breaking-claude-can-now-run-your-linked-in-like-a-content-strategist-with-one",
-      "https://threads.com/@izamontalvo/post/DgeBe_LDayZ/breaking-claude-can-now-run-your-linked-in-like-a-content-strategist-with-one"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sirayb96080876b90914/kling-40-vs-seedance-25-vs-veo-31-where-happy-wan-will-fit-among-text-to-video-apis-3nol",
-      "https://dev.to/sirayb96080876b90914/kling-40-vs-seedance-25-vs-veo-31-where-happy-wan-will-fit-among-text-to-video-apis-3nol"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/the_daily_flare/microsofts-60000-worker-buyout-draws-corporate-attention-as-us-deadline-nears-54k8",
-      "https://dev.to/the_daily_flare/microsofts-60000-worker-buyout-draws-corporate-attention-as-us-deadline-nears-54k8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dograh/vapi-retired-workflows-and-the-call-flow-drawing-went-with-it-24be",
-      "https://dev.to/dograh/vapi-retired-workflows-and-the-call-flow-drawing-went-with-it-24be"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/the_daily_flare/nvidia-signs-129-billion-agreement-to-acquire-hugging-face-12ng",
-      "https://dev.to/the_daily_flare/nvidia-signs-129-billion-agreement-to-acquire-hugging-face-12ng"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/asrarihaque/what-is-saas-in-30-seconds-4ob8",
       "https://dev.to/asrarihaque/what-is-saas-in-30-seconds-4ob8"
     ],
@@ -3503,6 +3440,69 @@
     "keys": [
       "community:https://dev.to/member_ecae9f8e/designing-an-idempotent-pay-as-you-go-generative-ai-rest-api-quote-reserve-poll-auto-refund-408i",
       "https://dev.to/member_ecae9f8e/designing-an-idempotent-pay-as-you-go-generative-ai-rest-api-quote-reserve-poll-auto-refund-408i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@krumjahn/post/DgsEc17FXQc",
+      "https://threads.com/@krumjahn/post/DgsEc17FXQc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/testingcatalog/status/2130590215735525772",
+      "https://x.com/testingcatalog/status/2130590215735525772"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/meitenkun/i-built-a-router-that-turns-every-free-speech-to-text-tier-into-one-api-480-hoursmonth-for-0-cnl",
+      "https://dev.to/meitenkun/i-built-a-router-that-turns-every-free-speech-to-text-tier-into-one-api-480-hoursmonth-for-0-cnl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/project-quantum-leap/",
+      "https://blog.cloudflare.com/project-quantum-leap"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/infosware_pvt_o1/the-growing-role-of-artificial-intelligence-in-software-development-33b1",
+      "https://dev.to/infosware_pvt_o1/the-growing-role-of-artificial-intelligence-in-software-development-33b1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shin7725/i-tested-plucks-pay-per-call-apis-and-mcp-server-first-hand-heres-what-actually-happened-4001",
+      "https://dev.to/shin7725/i-tested-plucks-pay-per-call-apis-and-mcp-server-first-hand-heres-what-actually-happened-4001"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/abdullah_afzal/mcp-vs-api-for-ai-agents-what-an-mcp-server-costs-your-agent-3dle",
+      "https://dev.to/abdullah_afzal/mcp-vs-api-for-ai-agents-what-an-mcp-server-costs-your-agent-3dle"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl",
+      "https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl"
     ],
     "alerted": false
   }
