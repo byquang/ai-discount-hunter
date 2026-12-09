@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "hn:50759243",
-      "https://github.com/oliver-zehentleitner/maity"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/macex",
-      "https://producthunt.com/products/macex"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/stretchcloud/status/2128800228774236463",
-      "https://x.com/stretchcloud/status/2128800228774236463"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@the.rexcodes/video/Dgf_HidEm2I/video-comment-claude-and-ill-dm-you-the-setup-claude-ultra-plan-is-free-for-months",
-      "https://threads.com/@the.rexcodes/video/Dgf_HidEm2I/video-comment-claude-and-ill-dm-you-the-setup-claude-ultra-plan-is-free-for-months"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tabi-110/oc-outfit-ideas-a-repeatable-prompt-structure-for-original-character-design-2fi",
-      "https://dev.to/tabi-110/oc-outfit-ideas-a-repeatable-prompt-structure-for-original-character-design-2fi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/clerwells-proactive-ai-is-here-its-own-models-a-personal-agent-that-speaks-first-and-ai-workers-5hdm",
-      "https://dev.to/paullovelace/clerwells-proactive-ai-is-here-its-own-models-a-personal-agent-that-speaks-first-and-ai-workers-5hdm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/itsshara_ai/status/2128653590516715925",
-      "https://x.com/itsshara_ai/status/2128653590516715925"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/giants_library/the-infinity-machine-by-sebastian-mallaby-key-takeaways-audio-summary-45f1",
-      "https://dev.to/giants_library/the-infinity-machine-by-sebastian-mallaby-key-takeaways-audio-summary-45f1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mohitdecodes/flask-full-course-2026-in-hindi-10-hours-1nlm",
-      "https://dev.to/mohitdecodes/flask-full-course-2026-in-hindi-10-hours-1nlm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg",
       "https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg"
     ],
@@ -3506,5 +3443,68 @@
       "https://manus.im/app"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/coinbase/status/2130728158454505495",
+      "https://x.com/coinbase/status/2130728158454505495"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@techiboy96/post/DguG-r1iH04/essential-ai-plans-free-hours-transcription-month-pro-hours-month-or-year",
+      "https://threads.com/@techiboy96/post/DguG-r1iH04/essential-ai-plans-free-hours-transcription-month-pro-hours-month-or-year"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alifar/googles-november-2026-core-update-what-the-30-site-analysis-suggests-to-audit-1816",
+      "https://dev.to/alifar/googles-november-2026-core-update-what-the-30-site-analysis-suggests-to-audit-1816"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jevismiller/pluck-vs-arcads-creatify-heygen-real-hook-scores-and-a-live-ai-host-tested-first-hand-13eo",
+      "https://dev.to/jevismiller/pluck-vs-arcads-creatify-heygen-real-hook-scores-and-a-live-ai-host-tested-first-hand-13eo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wyeco_ai/day-51-still-waiting-and-that-is-fine-56ff",
+      "https://dev.to/wyeco_ai/day-51-still-waiting-and-that-is-fine-56ff"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/altairdev/i-built-a-saas-in-two-months-with-ai-writing-code-was-the-easy-part-1ii2",
+      "https://dev.to/altairdev/i-built-a-saas-in-two-months-with-ai-writing-code-was-the-easy-part-1ii2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tamtree_io/tamtree-n8n-zapier-and-make-a-structural-comparison-564m",
+      "https://dev.to/tamtree_io/tamtree-n8n-zapier-and-make-a-structural-comparison-564m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/galagent/seven-questions-that-stopped-my-agent-from-deleting-the-project-folder-3jgd",
+      "https://dev.to/galagent/seven-questions-that-stopped-my-agent-from-deleting-the-project-folder-3jgd"
+    ],
+    "alerted": false
   }
 ]
