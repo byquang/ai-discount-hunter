@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://m.yelp.com/biz/clothingforall-new-york",
-      "https://m.yelp.com/biz/clothingforall-new-york"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.datadoe.com/blog",
-      "https://datadoe.com/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.christos.studio/en/blog",
-      "https://christos.studio/en/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgcD-7zo0WK",
-      "https://instagram.com/p/DgcD-7zo0WK"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://newn.ai/workspace",
-      "https://newn.ai/workspace"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://www.linkedin.com/pulse/november-social-media-updates-ibrahim-mahmoud-0v5lc",
-      "https://linkedin.com/pulse/november-social-media-updates-ibrahim-mahmoud-0v5lc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754",
-      "https://facebook.com/am8ze/videos/your-inbox-is-full-of-supplier-invoices-and-someone-is-about-to-retype-every-sin/1794581208301754"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50754860",
-      "https://drawsolve.com/blog/building-with-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/nrqa__/status/2128587462117359870/video/1",
-      "https://x.com/nrqa__/status/2128587462117359870/video/1"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@ariacodez/post/Dgd9qSSkp0z/video-comment-claude-and-ill-send-you-the-ultra-link-full-setup-claude-ultra-is-free",
       "https://threads.com/@ariacodez/post/Dgd9qSSkp0z/video-comment-claude-and-ill-send-you-the-ultra-link-full-setup-claude-ultra-is-free"
     ],
@@ -3503,6 +3440,69 @@
     "keys": [
       "community:https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8",
       "https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/PeterMcCrory/status/2130060531394572326",
+      "https://x.com/PeterMcCrory/status/2130060531394572326"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tatasunvip/i-made-my-stores-affiliate-program-fully-operable-by-ai-agents-heres-the-exact-walkthrough-13n8",
+      "https://dev.to/tatasunvip/i-made-my-stores-affiliate-program-fully-operable-by-ai-agents-heres-the-exact-walkthrough-13n8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_7a15d9ce5ce729f89a8d5/generate-capcut-davinci-resolve-cube-3d-luts-in-one-terminal-command-zero-dependency-python--4ggc",
+      "https://dev.to/_7a15d9ce5ce729f89a8d5/generate-capcut-davinci-resolve-cube-3d-luts-in-one-terminal-command-zero-dependency-python--4ggc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a",
+      "https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rigeltools/subtitles-for-any-audio-or-video-via-api-srt-and-vtt-for-0006-a-minute-mj2",
+      "https://dev.to/rigeltools/subtitles-for-any-audio-or-video-via-api-srt-and-vtt-for-0006-a-minute-mj2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xiaogui917/i-tested-plucks-5-ai-product-host-against-arcads-and-creatify-an-honest-guide-for-shopify--1n7b",
+      "https://dev.to/xiaogui917/i-tested-plucks-5-ai-product-host-against-arcads-and-creatify-an-honest-guide-for-shopify--1n7b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50819523",
+      "https://imissit.com/articles/aol-free-trial-hours-by-year"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6",
+      "https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/colleagueai/15-contract-notice-clause-test-cases-with-expected-answers-an-open-test-set-for-deadline-tools-3j97",
+      "https://dev.to/colleagueai/15-contract-notice-clause-test-cases-with-expected-answers-an-open-test-set-for-deadline-tools-3j97"
     ],
     "alerted": false
   }
