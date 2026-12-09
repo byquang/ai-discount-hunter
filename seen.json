@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in",
-      "https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/matthewhaws/stablecoin-development-in-2026-types-costs-and-compliance-explained-5eb8",
-      "https://dev.to/matthewhaws/stablecoin-development-in-2026-types-costs-and-compliance-explained-5eb8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/techleadsclub/build-a-repeatable-ugc-testing-system-with-ai-ugc-ads-hh3",
-      "https://dev.to/techleadsclub/build-a-repeatable-ugc-testing-system-with-ai-ugc-ads-hh3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50758238",
-      "https://inferencejungle.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a",
       "https://dev.to/abhinavsachdeva/mcp-client-features-elicitation-roots-and-sampling-in-practice-3a2a"
     ],
@@ -3503,6 +3468,41 @@
     "keys": [
       "hn:50823745",
       "https://nik-idc.github.io/tabui/demo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolsteps/how-to-use-sayo-ai-for-beginners-free-guide-2026-4pc5",
+      "https://dev.to/aitoolsteps/how-to-use-sayo-ai-for-beginners-free-guide-2026-4pc5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fahadriazkiani/im-a-lab-scientist-not-a-developer-heres-how-i-built-a-bilingual-english-urdu-health-site-515d",
+      "https://dev.to/fahadriazkiani/im-a-lab-scientist-not-a-developer-heres-how-i-built-a-bilingual-english-urdu-health-site-515d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/viveksharma91/best-ai-health-agent-in-2027-21m5",
+      "https://dev.to/viveksharma91/best-ai-health-agent-in-2027-21m5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50825424",
+      "https://cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "https://vercel.com/blog/the-state-of-production-ai-in-2026"
     ],
     "alerted": false
   }
