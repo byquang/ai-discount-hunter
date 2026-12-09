@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@eastoncapital/post/DgdthE3Ce1Q/what-ai-is-great-at-right-now-first-drafts-sorting-inboxes-summarizing-long",
-      "https://threads.com/@eastoncapital/post/DgdthE3Ce1Q/what-ai-is-great-at-right-now-first-drafts-sorting-inboxes-summarizing-long"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgeOCuKEfGe/for-india-its-google-ai-plus-free-for-months-not-pro-us-gets-pro-free-india",
-      "https://threads.com/@meta.ai/post/DgeOCuKEfGe/for-india-its-google-ai-plus-free-for-months-not-pro-us-gets-pro-free-india"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/izgorodin/share-ai-rules-across-editors-5agm",
-      "https://dev.to/izgorodin/share-ai-rules-across-editors-5agm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/grfdsasdvef/timescaledb-vs-clickhouse-real-time-time-series-ingestion-compression-query-latency-11g4",
-      "https://dev.to/grfdsasdvef/timescaledb-vs-clickhouse-real-time-time-series-ingestion-compression-query-latency-11g4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5",
-      "https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alichherawalla/how-to-use-ai-in-tamil-telugu-bengali-and-8-more-indian-languages-on-your-phone-in-2026-free-and-2e24",
-      "https://dev.to/alichherawalla/how-to-use-ai-in-tamil-telugu-bengali-and-8-more-indian-languages-on-your-phone-in-2026-free-and-2e24"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/qunirice_verase_1ab0caeba/running-uncensored-heretic-models-on-a-pc-a-phone-and-a-rented-gpu-2d69",
-      "https://dev.to/qunirice_verase_1ab0caeba/running-uncensored-heretic-models-on-a-pc-a-phone-and-a-rented-gpu-2d69"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig",
-      "https://dev.to/alichherawalla/how-to-let-an-ai-agent-do-your-browser-chores-in-2026-it-asks-before-it-pays-sends-or-deletes-4gig"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://dev.to/kawsarlog/free-ai-tools-for-developers-gemini-code-assist-replit-and-more-27p6",
-      "https://dev.to/kawsarlog/free-ai-tools-for-developers-gemini-code-assist-replit-and-more-27p6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.producthunt.com/products/reverbot",
       "https://producthunt.com/products/reverbot"
     ],
@@ -3503,6 +3440,69 @@
     "keys": [
       "community:https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem",
       "https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/elliscrosby/status/2130094647615848781",
+      "https://x.com/elliscrosby/status/2130094647615848781"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theaiimpact/post/DgrSZlNkkX6/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
+      "https://threads.com/@theaiimpact/post/DgrSZlNkkX6/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nexvolu/google-vids-free-tier-3-clips-15s-omni-12-flash-5cd3",
+      "https://dev.to/nexvolu/google-vids-free-tier-3-clips-15s-omni-12-flash-5cd3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/innflows/geo-audit-tools-for-technical-seo-2026-8-platforms-compared-1k3c",
+      "https://dev.to/innflows/geo-audit-tools-for-technical-seo-2026-8-platforms-compared-1k3c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thanawat_wonchai/nano-banana-3-khuueaair-2jfa",
+      "https://dev.to/thanawat_wonchai/nano-banana-3-khuueaair-2jfa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mostafaabuelyazeid/what-should-an-ai-agent-inherit-when-it-takes-over-a-project-b6o",
+      "https://dev.to/mostafaabuelyazeid/what-should-an-ai-agent-inherit-when-it-takes-over-a-project-b6o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_7a15d9ce5ce729f89a8d5/how-3d-cube-lut-files-actually-work-plus-a-3-second-browser-cinema-portrait-remixer-55j",
+      "https://dev.to/_7a15d9ce5ce729f89a8d5/how-3d-cube-lut-files-actually-work-plus-a-3-second-browser-cinema-portrait-remixer-55j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xiao_lin_d3a217fb49d23f1b/why-your-ai-video-app-needs-a-model-registry-not-hardcoded-model-names-3abk",
+      "https://dev.to/xiao_lin_d3a217fb49d23f1b/why-your-ai-video-app-needs-a-model-registry-not-hardcoded-model-names-3abk"
     ],
     "alerted": false
   }
