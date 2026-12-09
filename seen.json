@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "hn:50757235",
-      "https://github.com/kanunilabsdev/support"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@janm_ux/post/DgfkielAv7F/get-new-user-bonus-credits-on-tripo-ai-here-with-black-friday-discount-of-up-to",
-      "https://threads.com/@janm_ux/post/DgfkielAv7F/get-new-user-bonus-credits-on-tripo-ai-here-with-black-friday-discount-of-up-to"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sunnydachs/i-killed-an-always-on-agent-mid-task-the-work-ran-twice-4hpn",
-      "https://dev.to/sunnydachs/i-killed-an-always-on-agent-mid-task-the-work-ran-twice-4hpn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vibefix/lovable-app-security-check-7-steps-on-your-live-app-ibb",
-      "https://dev.to/vibefix/lovable-app-security-check-7-steps-on-your-live-app-ibb"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vibefix/who-can-test-my-ai-built-app-after-publishing-7-steps-1g2c",
-      "https://dev.to/vibefix/who-can-test-my-ai-built-app-after-publishing-7-steps-1g2c"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl",
-      "https://dev.to/mywebrank/gptbot-user-agent-explained-how-to-spot-it-allow-it-or-block-it-4hcl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd",
-      "https://dev.to/khalidkasker/design-an-api-credential-rotation-plan-before-you-scale-2ifd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/k2sbhai/status/2128731464179359964",
-      "https://x.com/k2sbhai/status/2128731464179359964"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/curioandcase/5-free-ai-tools-worth-one-hour-each-a-beginners-plan-no-card-needed-14j3",
-      "https://dev.to/curioandcase/5-free-ai-tools-worth-one-hour-each-a-beginners-plan-no-card-needed-14j3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in",
       "https://dev.to/baadshahrecoveryagency/unpaid-invoice-collection-agency-smart-solutions-for-recovering-overdue-payments-22in"
     ],
@@ -3503,6 +3440,69 @@
     "keys": [
       "hn:50823351",
       "https://neuvem.io/advisories/nv-2026-0001"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@workflow_aitools/post/DgppexAnw_K/chat-gpt-plus-free-for-month-i-just-claimed-it-myself-due-today-promo-code-on",
+      "https://threads.com/@workflow_aitools/post/DgppexAnw_K/chat-gpt-plus-free-for-month-i-just-claimed-it-myself-due-today-promo-code-on"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/freeailab/how-to-plan-meals-and-grocery-lists-with-free-ai-tools-2026-guide-1d33",
+      "https://dev.to/freeailab/how-to-plan-meals-and-grocery-lists-with-free-ai-tools-2026-guide-1d33"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "https://blog.cloudflare.com/consent-aware-rum-zaraz"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/freedom-on-the-net/",
+      "https://blog.cloudflare.com/freedom-on-the-net"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3",
+      "https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50823711",
+      "https://news.ycombinator.com/item?id=50823711"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/ai-sdk-7-1",
+      "https://vercel.com/blog/ai-sdk-7-1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kevinhall/job-search-with-claude-code-find-the-hiring-manager-then-email-them-nb8",
+      "https://dev.to/kevinhall/job-search-with-claude-code-find-the-hiring-manager-then-email-them-nb8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50823745",
+      "https://nik-idc.github.io/tabui/demo"
     ],
     "alerted": false
   }
