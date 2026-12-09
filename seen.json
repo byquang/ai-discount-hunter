@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "hn:50748009",
-      "https://verisky.app/sail"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50747466",
-      "https://depthfield.photo/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://heymark.ai/en/guides/blog",
-      "https://heymark.ai/en/guides/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.gpb.org/radio/programs/georgia-today",
-      "https://gpb.org/radio/programs/georgia-today"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://m.yelp.com/biz/clothingforall-new-york",
       "https://m.yelp.com/biz/clothingforall-new-york"
     ],
@@ -3503,6 +3475,34 @@
     "keys": [
       "community:https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3",
       "https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/butterngo/the-harness-what-turns-a-model-into-an-agent-and-what-30-agents-on-one-system-need-j78",
+      "https://dev.to/butterngo/the-harness-what-turns-a-model-into-an-agent-and-what-30-agents-on-one-system-need-j78"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4",
+      "https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saxon17/how-to-enrich-b2b-leads-in-clay-n8n-ai-agents-with-live-hiring-signals-tech-stack-soc-2-597h",
+      "https://dev.to/saxon17/how-to-enrich-b2b-leads-in-clay-n8n-ai-agents-with-live-hiring-signals-tech-stack-soc-2-597h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8",
+      "https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8"
     ],
     "alerted": false
   }
