@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc",
-      "https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aakashgupta/status/2129127133218017468",
-      "https://x.com/aakashgupta/status/2129127133218017468"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgjgiELll_e/breaking-claude-can-now-run-your-instagram-like-a-month-social-media-manager",
-      "https://threads.com/@agentprompts.ai/post/DgjgiELll_e/breaking-claude-can-now-run-your-instagram-like-a-month-social-media-manager"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5",
       "https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5"
     ],
@@ -3507,6 +3486,27 @@
     "keys": [
       "hn:50840649",
       "https://baudwell.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/camelai",
+      "https://producthunt.com/products/camelai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988172",
+      "https://ozbargain.com.au/node/988172"
     ],
     "alerted": false
   }
