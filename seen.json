@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3",
-      "https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/teyong_menla_86576dd1b1c2/proven-startup-ideation-tactics-for-edtech-growth-f60",
-      "https://dev.to/teyong_menla_86576dd1b1c2/proven-startup-ideation-tactics-for-edtech-growth-f60"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/andyxxyy/muse-invite-code-p3hrz6-1-billion-free-tokens-for-both-sides-1ad",
-      "https://dev.to/andyxxyy/muse-invite-code-p3hrz6-1-billion-free-tokens-for-both-sides-1ad"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hache231/i-let-8-ai-agents-audit-my-2024-django-project-heres-what-they-found-and-how-i-rebuilt-it-l3e",
-      "https://dev.to/hache231/i-let-8-ai-agents-audit-my-2024-django-project-heres-what-they-found-and-how-i-rebuilt-it-l3e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.gumtree.com.au/s-garage-sale/castle-hill-sydney/c18486l3004090",
-      "https://gumtree.com.au/s-garage-sale/castle-hill-sydney/c18486l3004090"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.shopify.com/blog/influencer-outreach-email-template",
-      "https://shopify.com/blog/influencer-outreach-email-template"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.shopify.com/uk/blog/how-to-use-hashtags",
-      "https://shopify.com/uk/blog/how-to-use-hashtags"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/letterlint/ai-agent-inboxes-are-the-new-mailinator-your-disposable-email-list-probably-misses-them-32aa",
-      "https://dev.to/letterlint/ai-agent-inboxes-are-the-new-mailinator-your-disposable-email-list-probably-misses-them-32aa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jacobianflux/why-llm-pdf-parsers-miss-vendor-overbilling-live-benchmark-of-deterministic-invoice-table-math-3847",
-      "https://dev.to/jacobianflux/why-llm-pdf-parsers-miss-vendor-overbilling-live-benchmark-of-deterministic-invoice-table-math-3847"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alifar/assistive-agent-optimization-why-seo-may-extend-from-discovery-to-purchase-46l4",
-      "https://dev.to/alifar/assistive-agent-optimization-why-seo-may-extend-from-discovery-to-purchase-46l4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/kalininshaw/muse-invite-code-1duf6v-1-billion-tokens-for-both-of-us-1im",
       "https://dev.to/kalininshaw/muse-invite-code-1duf6v-1-billion-tokens-for-both-of-us-1im"
     ],
@@ -3507,6 +3423,90 @@
     "keys": [
       "community:https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6",
       "https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/QQTeng/status/2130454426712437019",
+      "https://x.com/QQTeng/status/2130454426712437019"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Anewczs/status/2130432986906845464",
+      "https://x.com/Anewczs/status/2130432986906845464"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/0xdierich/status/2130357857942163673",
+      "https://x.com/0xdierich/status/2130357857942163673"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/upon258/status/2130326849599451336",
+      "https://x.com/upon258/status/2130326849599451336"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/KOF97AI/status/2130265082571698328",
+      "https://x.com/KOF97AI/status/2130265082571698328"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs",
+      "https://threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nicekate8888/status/2130234200171426266",
+      "https://x.com/nicekate8888/status/2130234200171426266"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/umair_ali_8355d64ca606b82/10-free-ai-tools-that-work-without-a-sign-up-and-what-they-cost-you-instead-2ef9",
+      "https://dev.to/umair_ali_8355d64ca606b82/10-free-ai-tools-that-work-without-a-sign-up-and-what-they-cost-you-instead-2ef9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd",
+      "https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bgtpltdcyber/meta-muse-ember-11-what-it-is-how-to-try-it-and-what-to-check-first-3ccc",
+      "https://dev.to/bgtpltdcyber/meta-muse-ember-11-what-it-is-how-to-try-it-and-what-to-check-first-3ccc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/musecodehub1/muse-invite-code-lypm1q-1-billion-tokens-for-both-of-us-redeem-within-48-hours-25jd",
+      "https://dev.to/musecodehub1/muse-invite-code-lypm1q-1-billion-tokens-for-both-of-us-redeem-within-48-hours-25jd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/max_quimby/the-agent-architecture-war-is-here-3dod",
+      "https://dev.to/max_quimby/the-agent-architecture-war-is-here-3dod"
     ],
     "alerted": false
   }
