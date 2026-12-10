@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k",
-      "https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/reidmarlow/enforce-coding-agent-rules-at-the-tool-call-not-just-in-agentsmd-4bel",
-      "https://dev.to/reidmarlow/enforce-coding-agent-rules-at-the-tool-call-not-just-in-agentsmd-4bel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ccarter01011/amazon-ergo-is-free-running-it-isnt-g75",
-      "https://dev.to/ccarter01011/amazon-ergo-is-free-running-it-isnt-g75"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bennialencar/why-llm-as-a-judge-fails-at-scale-deterministic-spec-to-artifact-verification-with-cryptographic-1epa",
-      "https://dev.to/bennialencar/why-llm-as-a-judge-fails-at-scale-deterministic-spec-to-artifact-verification-with-cryptographic-1epa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395",
-      "https://dev.to/aisidehustles/what-416-sourced-ai-side-hustle-cases-report-about-income-1395"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.shopify.com/blog/how-to-use-hashtags",
-      "https://shopify.com/blog/how-to-use-hashtags"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54",
-      "https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/your-first-72-hours-on-zambo-claim-the-key-run-real-work-keep-the-receipts-3d05",
-      "https://dev.to/rambozambo/your-first-72-hours-on-zambo-claim-the-key-run-real-work-keep-the-receipts-3d05"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-soduwork-ai-for-beginners-free-guide-jpa",
-      "https://dev.to/aitoolsteps/how-to-use-soduwork-ai-for-beginners-free-guide-jpa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0",
       "https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0"
     ],
@@ -3505,6 +3442,69 @@
     "keys": [
       "community:https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9",
       "https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Just_sharon7/status/2130970988611281383",
+      "https://x.com/Just_sharon7/status/2130970988611281383"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/carverfomo/status/2130672309648146611",
+      "https://x.com/carverfomo/status/2130672309648146611"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can",
+      "https://threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nenhibi/darijatranslator-building-an-ai-powered-moroccan-darija-translation-system-5bi7",
+      "https://dev.to/nenhibi/darijatranslator-building-an-ai-powered-moroccan-darija-translation-system-5bi7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gautammanak1/coreweave-deep-dive-16mn",
+      "https://dev.to/gautammanak1/coreweave-deep-dive-16mn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/ai-subscriptions-wrapped-2026-add-up-what-you-really-pay-for-chatgpt-claude-midjourney-and-more-40di",
+      "https://dev.to/rankedbytask/ai-subscriptions-wrapped-2026-add-up-what-you-really-pay-for-chatgpt-claude-midjourney-and-more-40di"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg",
+      "https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/claudecraftai/salesforce-ai-agent-architecture-alto-breakdown-enterprise-patterns-1eh7",
+      "https://dev.to/claudecraftai/salesforce-ai-agent-architecture-alto-breakdown-enterprise-patterns-1eh7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49",
+      "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49"
     ],
     "alerted": false
   }
