@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2",
-      "https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50770899",
-      "https://bauhaus.nirmata.studio/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6",
       "https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6"
     ],
@@ -3507,6 +3493,20 @@
     "keys": [
       "community:https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08",
       "https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aadixc0de/ai-sdk-elements-is-deprecated-heres-what-that-means-for-your-ai-product-28k6",
+      "https://dev.to/aadixc0de/ai-sdk-elements-is-deprecated-heres-what-that-means-for-your-ai-product-28k6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969",
+      "https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969"
     ],
     "alerted": false
   }
