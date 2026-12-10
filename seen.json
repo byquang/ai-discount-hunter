@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/aws-builders/build-a-training-coach-device-with-m5stack-stopwatch-and-bedrock-agentcore-1k86",
-      "https://dev.to/aws-builders/build-a-training-coach-device-with-m5stack-stopwatch-and-bedrock-agentcore-1k86"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vitaliibalint/building-a-self-hosted-ai-chatbot-on-an-8-vps-with-n8n-ollama-and-tox-26pk",
-      "https://dev.to/vitaliibalint/building-a-self-hosted-ai-chatbot-on-an-8-vps-with-n8n-ollama-and-tox-26pk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sohel_ahmed_43118ea146970/how-to-automate-data-entry-with-ai-in-2026-263e",
-      "https://dev.to/sohel_ahmed_43118ea146970/how-to-automate-data-entry-with-ai-in-2026-263e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/paulai_/status/2128617081851572531",
-      "https://x.com/paulai_/status/2128617081851572531"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@kevbuildsapps/post/DgglepHNsSV/video-claudes-ultra-plan-is-free-for-months-and-claude-just-hacked-seedance-connect",
-      "https://threads.com/@kevbuildsapps/post/DgglepHNsSV/video-claudes-ultra-plan-is-free-for-months-and-claude-just-hacked-seedance-connect"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@ariacodez/post/DgiMcbgEj32/video-comment-job-and-ill-send-you-all-three-courses-free-ai-certifications-you-need",
-      "https://threads.com/@ariacodez/post/DgiMcbgEj32/video-comment-job-and-ill-send-you-all-three-courses-free-ai-certifications-you-need"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4",
-      "https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2",
       "https://dev.to/mango7777/5-things-to-check-before-you-build-on-inkling-2-small-45i2"
     ],
@@ -3507,6 +3458,55 @@
     "keys": [
       "community:https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb",
       "https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@0xsojalsec/post/Dguj1WCD4UC/one-gateway-for-hundreds-of-ai-providers-free-tiers-included-omni-route-puts",
+      "https://threads.com/@0xsojalsec/post/Dguj1WCD4UC/one-gateway-for-hundreds-of-ai-providers-free-tiers-included-omni-route-puts"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgusXGZlp6r/the-carousel-writer-act-as-an-instagram-carousel-copywriter-turn-my-best-idea",
+      "https://threads.com/@agentprompts.ai/post/DgusXGZlp6r/the-carousel-writer-act-as-an-instagram-carousel-copywriter-turn-my-best-idea"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alessandro_santos_c4bc452/summarize-a-100-page-pdf-in-5-minutes-with-chatgpt-exact-prompt-inside-58na",
+      "https://dev.to/alessandro_santos_c4bc452/summarize-a-100-page-pdf-in-5-minutes-with-chatgpt-exact-prompt-inside-58na"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dg_202/introducing-dg-notebook-45og",
+      "https://dev.to/dg_202/introducing-dg-notebook-45og"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08",
+      "https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08"
     ],
     "alerted": false
   }
