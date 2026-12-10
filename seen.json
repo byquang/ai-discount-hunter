@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o",
-      "https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/naksa",
-      "https://producthunt.com/products/naksa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50771404",
-      "https://gitvolt.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/suraj_sharma14/status/2129070762921492580",
-      "https://x.com/suraj_sharma14/status/2129070762921492580"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@digitalquadrate/video/DgiU2iWE92e/video-comment-job-below-to-get-all-the-links-free-al-certifications-for-your-resume",
-      "https://threads.com/@digitalquadrate/video/DgiU2iWE92e/video-comment-job-below-to-get-all-the-links-free-al-certifications-for-your-resume"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/metechtech/documentation-platform-pricing-comparison-the-19x-gap-nobody-explains-2nna",
-      "https://dev.to/metechtech/documentation-platform-pricing-comparison-the-19x-gap-nobody-explains-2nna"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zapxlabs/ai-storyboard-motion-or-full-video-which-should-you-use-45b1",
-      "https://dev.to/zapxlabs/ai-storyboard-motion-or-full-video-which-should-you-use-45b1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/misterlsj/i-connected-a-construction-estimating-saas-to-claude-through-mcp-128-tools-one-api-key-and-a-4904",
-      "https://dev.to/misterlsj/i-connected-a-construction-estimating-saas-to-claude-through-mcp-128-tools-one-api-key-and-a-4904"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/book0feli/why-we-added-keeta-to-paycheck-and-what-an-x402-payment-looks-like-there-4fk3",
-      "https://dev.to/book0feli/why-we-added-keeta-to-paycheck-and-what-an-x402-payment-looks-like-there-4fk3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc",
       "https://dev.to/sascha-ms/a-brake-and-a-kill-switch-for-runaway-amazon-bedrock-spend-26mc"
     ],
@@ -3507,6 +3444,69 @@
     "keys": [
       "community:https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05",
       "https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/anypush/your-ai-agent-asks-your-tap-is-the-answer-13c3",
+      "https://dev.to/anypush/your-ai-agent-asks-your-tap-is-the-answer-13c3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50840728",
+      "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50838259",
+      "https://apps.apple.com/us/app/telos-heads-up-display/id6821814757?mt=12"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50837918",
+      "https://caviar-app.com/en"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50837451",
+      "https://news.ycombinator.com/item?id=50837451"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yopu/the-boundary-tests-that-outlive-your-code-9i",
+      "https://dev.to/yopu/the-boundary-tests-that-outlive-your-code-9i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yuu1ch13/running-qwen4-35b-a3b-on-an-m1-pro-32gb-macbook-pro-building-and-optimizing-phollama-beyond-strata-5hdd",
+      "https://dev.to/yuu1ch13/running-qwen4-35b-a3b-on-an-m1-pro-32gb-macbook-pro-building-and-optimizing-phollama-beyond-strata-5hdd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50840649",
+      "https://baudwell.com/"
     ],
     "alerted": false
   }
