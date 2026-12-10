@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg",
-      "https://dev.to/sam_devvv/hi-my-name-is-sam-and-i-am-13-years-old-dreaming-to-be-a-billionaire-in-the-future-i-like-to-51mg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50761623",
-      "https://leanpub.com/quantum-computing-for-software-engineers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/faizzyhon/how-i-built-pocketbot-a-fine-tuned-chatbot-that-runs-entirely-in-the-browser-3hnl",
-      "https://dev.to/faizzyhon/how-i-built-pocketbot-a-fine-tuned-chatbot-that-runs-entirely-in-the-browser-3hnl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/udaipurai/your-next-customer-may-ask-chatgpt-not-google-getting-found-in-ai-answers-983",
-      "https://dev.to/udaipurai/your-next-customer-may-ask-chatgpt-not-google-getting-found-in-ai-answers-983"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/udaipurai/the-2-am-receptionist-what-a-hinglish-ai-voice-agent-can-and-cannot-do-4blm",
-      "https://dev.to/udaipurai/the-2-am-receptionist-what-a-hinglish-ai-voice-agent-can-and-cannot-do-4blm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yzh317179958/unifying-storefront-ai-chat-and-email-tickets-with-order-logistics-and-inventory-systems-1e6j",
-      "https://dev.to/yzh317179958/unifying-storefront-ai-chat-and-email-tickets-with-order-logistics-and-inventory-systems-1e6j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/udaipurai/what-does-ai-actually-cost-to-run-in-a-small-business-223j",
-      "https://dev.to/udaipurai/what-does-ai-actually-cost-to-run-in-a-small-business-223j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11",
-      "https://dev.to/udaipurai/which-jobs-to-hand-to-ai-first-a-scoring-method-for-udaipur-businesses-4o11"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.costperform.com/olivia-the-ai-assistant-for-costperform-insights",
-      "https://costperform.com/olivia-the-ai-assistant-for-costperform-insights"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://wiki.heptabase.com/changelog/changelog",
-      "https://wiki.heptabase.com/changelog/changelog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ukrmedia.news/en/science-tech/naikrashchi-bezkoshtovni-shi-servisy-velykyi-hid",
-      "https://ukrmedia.news/en/science-tech/naikrashchi-bezkoshtovni-shi-servisy-velykyi-hid"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/eatnaya/posts/youve-seen-it-youve-asked-about-it-and-now-it-could-be-yours-this-holiday-season/1805166414943754",
-      "https://facebook.com/eatnaya/posts/youve-seen-it-youve-asked-about-it-and-now-it-could-be-yours-this-holiday-season/1805166414943754"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts",
       "https://dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts"
     ],
@@ -3504,6 +3420,90 @@
     "keys": [
       "community:https://dev.to/galagent/seven-questions-that-stopped-my-agent-from-deleting-the-project-folder-3jgd",
       "https://dev.to/galagent/seven-questions-that-stopped-my-agent-from-deleting-the-project-folder-3jgd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/texhnogatsby/status/2130273058837459368",
+      "https://x.com/texhnogatsby/status/2130273058837459368"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Jackmudr/status/2130227116100972821",
+      "https://x.com/Jackmudr/status/2130227116100972821"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/fanfankp/status/2130213275748991070",
+      "https://x.com/fanfankp/status/2130213275748991070"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@leadgenman/video/DgrVaj5jV5B/video-most-ai-agents-do-the-same-handful-of-jobs-all-day-and-every-one-still-goes-to",
+      "https://threads.com/@leadgenman/video/DgrVaj5jV5B/video-most-ai-agents-do-the-same-handful-of-jobs-all-day-and-every-one-still-goes-to"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DgrS3h1Eeud/dots-itu-bukan-saingan-cursor-codex-claude-code-dots-itu-mirip-muse-dari-meta",
+      "https://threads.com/@meta.ai/post/DgrS3h1Eeud/dots-itu-bukan-saingan-cursor-codex-claude-code-dots-itu-mirip-muse-dari-meta"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Suu766/status/2130167056666710342",
+      "https://x.com/Suu766/status/2130167056666710342"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/swordBluesy/status/2130149560727064867",
+      "https://x.com/swordBluesy/status/2130149560727064867"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@hoge764",
+      "https://threads.com/@hoge764"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9",
+      "https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+      "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0",
+      "https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i",
+      "https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i"
     ],
     "alerted": false
   }
