@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6",
-      "https://dev.to/rony_mia_2e903de144584326/photofit-building-a-free-online-passport-and-visa-photo-editor-49f6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yapapp/voice-dictation-for-claude-code-cursor-and-codex-in-2026-what-actually-gets-sent-to-the-cloud-2m7g",
-      "https://dev.to/yapapp/voice-dictation-for-claude-code-cursor-and-codex-in-2026-what-actually-gets-sent-to-the-cloud-2m7g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yapapp/offline-voice-typing-on-windows-11-in-2026-win-h-vs-voice-access-vs-local-parakeet-and-whisper-4l2h",
-      "https://dev.to/yapapp/offline-voice-typing-on-windows-11-in-2026-win-h-vs-voice-access-vs-local-parakeet-and-whisper-4l2h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/max_quimby/the-byo-sub-stack-is-here-your-ai-bills-dont-have-to-be-oj5",
-      "https://dev.to/max_quimby/the-byo-sub-stack-is-here-your-ai-bills-dont-have-to-be-oj5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o",
       "https://dev.to/rudra_surti_25c43b47a0558/before-you-trust-an-ai-written-test-a-four-step-review-541o"
     ],
@@ -3507,6 +3479,34 @@
     "keys": [
       "community:https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969",
       "https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/finquest/an-mcp-server-that-answers-why-did-earnings-change-with-the-companys-own-filing-text-korean-322l",
+      "https://dev.to/finquest/an-mcp-server-that-answers-why-did-earnings-change-with-the-companys-own-filing-text-korean-322l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50838745",
+      "https://webrail.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05",
+      "https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05"
     ],
     "alerted": false
   }
