@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92",
-      "https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/forgottenl5/half-the-ai-crawlers-hitting-my-tiny-site-were-fakes-4ha5",
-      "https://dev.to/forgottenl5/half-the-ai-crawlers-hitting-my-tiny-site-were-fakes-4ha5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n",
-      "https://dev.to/the3ammarketer/managing-gemini-3-output-limits-and-reasoning-token-costs-1b2n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://outwar.com/news?all=1",
-      "https://outwar.com/news?all=1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50767121",
-      "https://losslesslocker.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50767278",
-      "https://superdurable.io/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/stretchcloud/status/2128950720112324867",
-      "https://x.com/stretchcloud/status/2128950720112324867"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Amank1412/status/2128921432180830244",
-      "https://x.com/Amank1412/status/2128921432180830244"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/babayagatwt/status/2128915126376092151",
-      "https://x.com/babayagatwt/status/2128915126376092151"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/ishanxtwt/status/2128913430606487765",
-      "https://x.com/ishanxtwt/status/2128913430606487765"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/EyeingAI/status/2128906164394225868",
-      "https://x.com/EyeingAI/status/2128906164394225868"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/heyshrutimishra/status/2128445980580221130",
-      "https://x.com/heyshrutimishra/status/2128445980580221130"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3",
       "https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3"
     ],
@@ -3506,6 +3422,91 @@
     "keys": [
       "hn:50830951",
       "https://github.com/sandover/plasmite"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/samsheffer/status/2130796033278087386",
+      "https://x.com/samsheffer/status/2130796033278087386"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/k1rallik/status/2130776789064552828",
+      "https://x.com/k1rallik/status/2130776789064552828"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/codyschneider/status/2130775682229883226",
+      "https://x.com/codyschneider/status/2130775682229883226"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/mika_systems/status/2130765821970461091",
+      "https://x.com/mika_systems/status/2130765821970461091"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/OpenDesignHQ/status/2130666921200939117",
+      "https://x.com/OpenDesignHQ/status/2130666921200939117"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/godofprompt/status/2130324048467132592",
+      "https://x.com/godofprompt/status/2130324048467132592"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fesrproai/hands-on-test-of-plucks-x402-tempo-mpp-apis-and-mcp-server-with-honest-rough-edges-5015",
+      "https://dev.to/fesrproai/hands-on-test-of-plucks-x402-tempo-mpp-apis-and-mcp-server-with-honest-rough-edges-5015"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/do_zerorendaextra_aff01/muse-is-now-in-36-countries-get-1-billion-free-tokens-with-an-invite-code-48-hour-window-1hp0",
+      "https://dev.to/do_zerorendaextra_aff01/muse-is-now-in-36-countries-get-1-billion-free-tokens-with-an-invite-code-48-hour-window-1hp0",
+      "https://muse.ai/join"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/felixwang007/ranks-12-27-28-29-3504-stars-zero-lines-of-code-one-12846991-byte-zip-192e",
+      "https://dev.to/felixwang007/ranks-12-27-28-29-3504-stars-zero-lines-of-code-one-12846991-byte-zip-192e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50",
+      "https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6",
+      "https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6"
     ],
     "alerted": false
   }
