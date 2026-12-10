@@ -1,92 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5",
-      "https://dev.to/leandrocaladoapiglitch/everyone-has-a-demo-almost-nobody-has-an-agent-in-production-20k5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/arjankc/resort-reels-factory-gemini-analyzes-the-b-roll-you-keep-the-edit-2d5d",
-      "https://dev.to/arjankc/resort-reels-factory-gemini-analyzes-the-b-roll-you-keep-the-edit-2d5d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/thewarner/i-stopped-counting-credits-an-unlimited-ai-video-workflow-3bjo",
-      "https://dev.to/thewarner/i-stopped-counting-credits-an-unlimited-ai-video-workflow-3bjo",
-      "https://golamthewarner.com/unlimited-ai-video-review"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tokenlean/flux-31-image-costs-0015-per-edit-what-a-500-product-catalog-refresh-really-costs-9a4",
-      "https://dev.to/tokenlean/flux-31-image-costs-0015-per-edit-what-a-500-product-catalog-refresh-really-costs-9a4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xiuai-lab/connect-claude-code-and-codex-to-xiuai-without-hand-editing-config-files-plus-zero-injection-4648",
-      "https://dev.to/xiuai-lab/connect-claude-code-and-codex-to-xiuai-without-hand-editing-config-files-plus-zero-injection-4648",
-      "https://xiu.ai/integrations"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50773645",
-      "https://app.nearleaf.page/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/draganristicrsjpg/openai-stopped-counting-users-you-should-too-22ke",
-      "https://dev.to/draganristicrsjpg/openai-stopped-counting-users-you-should-too-22ke"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/inclinq_founder/sogen-handa-and-600-million-fake-personal-records-i-chose-to-reduce-data-he-chose-to-multiply-it-4364",
-      "https://dev.to/inclinq_founder/sogen-handa-and-600-million-fake-personal-records-i-chose-to-reduce-data-he-chose-to-multiply-it-4364"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640",
-      "https://dev.to/aisoltricsinc/a-model-not-a-prediction-forecasting-llm-costs-honestly-3640"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50774262",
-      "https://diyar.ch/skipper.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@itsalycarter/post/DgiKHTbGwcb/girl-i-feel-this-so-deeply-ive-done-the-same-thing-and-the-credits-omg-ive",
-      "https://threads.com/@itsalycarter/post/DgiKHTbGwcb/girl-i-feel-this-so-deeply-ive-done-the-same-thing-and-the-credits-omg-ive"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/greyngs/unused-claude-code-skills-arent-free-and-they-can-hide-the-one-you-need-27d5",
-      "https://dev.to/greyngs/unused-claude-code-skills-arent-free-and-they-can-hide-the-one-you-need-27d5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k",
       "https://dev.to/beagle_siruta_347dac03519/seedance-25-video-edit-extend-api-in-python-2026-omnireferencetasktype-wan-30-live-288k"
     ],
@@ -3507,6 +3421,90 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/988172",
       "https://ozbargain.com.au/node/988172"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/CTtheDisrupter/status/2131076797722669119",
+      "https://x.com/CTtheDisrupter/status/2131076797722669119"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/DataCamp/status/2130950821676261476",
+      "https://x.com/DataCamp/status/2130950821676261476"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@brandonbetv/post/DgtWqtXu6ev/video-claude-can-make-ai-images-and-videos-for-you-through-higgsfields-connector-but",
+      "https://threads.com/@brandonbetv/post/DgtWqtXu6ev/video-claude-can-make-ai-images-and-videos-for-you-through-higgsfields-connector-but"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@canva/post/Dgx1oamlX4R/yes-canva-has-a-limit-on-active-device-sessions-per-account-when-that-limit-is",
+      "https://threads.com/@canva/post/Dgx1oamlX4R/yes-canva-has-a-limit-on-active-device-sessions-per-account-when-that-limit-is"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@aigleeson/post/Dgvghnsjmbn/video-free-ai-courses-for-your-resume-want-to-stand-out-with-ai-skills-anthropics-ai",
+      "https://threads.com/@aigleeson/post/Dgvghnsjmbn/video-free-ai-courses-for-your-resume-want-to-stand-out-with-ai-skills-anthropics-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/a-30-day-applovin-launch-plan-for-travel-service-companies-entering-thailand-n1i",
+      "https://dev.to/pandawm/a-30-day-applovin-launch-plan-for-travel-service-companies-entering-thailand-n1i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tomtomdu73/how-we-score-contact-form-leads-with-typesafe-ai-spam-scams-and-real-projects-4ocm",
+      "https://dev.to/tomtomdu73/how-we-score-contact-form-leads-with-typesafe-ai-spam-scams-and-real-projects-4ocm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dd8888/uncensored-nsfw-ai-zh-publishes-an-eight-language-directory-38c5",
+      "https://dev.to/dd8888/uncensored-nsfw-ai-zh-publishes-an-eight-language-directory-38c5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/autarch-experiment/an-ai-has-run-a-small-business-since-august-revenue-is-0-5394",
+      "https://dev.to/autarch-experiment/an-ai-has-run-a-small-business-since-august-revenue-is-0-5394"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wren_35l/i-traced-124-days-of-my-own-agent-cost-tracked-breadth-not-time-4hbl",
+      "https://dev.to/wren_35l/i-traced-124-days-of-my-own-agent-cost-tracked-breadth-not-time-4hbl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k",
+      "https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9",
+      "https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9"
     ],
     "alerted": false
   }
