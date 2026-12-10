@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts",
-      "https://dementiaresearcher.nihr.ac.uk/aaic-2027-call-for-abstracts"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/DgcSlKhhJxz",
-      "https://instagram.com/reel/DgcSlKhhJxz"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.trebuchet-magazine.com/accept-the-otherworldly-then-enter",
-      "https://trebuchet-magazine.com/accept-the-otherworldly-then-enter"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/p/DgfUMOnsGj4",
-      "https://instagram.com/p/DgfUMOnsGj4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/ElitzaVasileva/status/2128835191728705925",
-      "https://x.com/ElitzaVasileva/status/2128835191728705925"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DggrIyCIHKf/recording-the-course-this-month-the-free-vault-has-prompts-by-category",
-      "https://threads.com/@agentprompts.ai/post/DggrIyCIHKf/recording-the-course-this-month-the-free-vault-has-prompts-by-category"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/htekdev/build-the-moat-not-the-app-5cp1",
-      "https://dev.to/htekdev/build-the-moat-not-the-app-5cp1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o",
-      "https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92",
       "https://dev.to/techysneha/what-does-no-jvm-mean-for-pyspark-developers-2b92"
     ],
@@ -3504,6 +3441,71 @@
     "keys": [
       "community:https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i",
       "https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/szp2005/adding-background-removal-to-claude-desktop-cursor-and-n8n-via-mcp-remove-ac133-practical-3i7a",
+      "https://dev.to/szp2005/adding-background-removal-to-claude-desktop-cursor-and-n8n-via-mcp-remove-ac133-practical-3i7a",
+      "https://remove.ac/account"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+      "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6",
+      "https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j",
+      "https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/a-free-dated-json-of-ai-tool-prices-you-can-use-102-sourced-facts-on-40-tools-dec-2026-4g1i",
+      "https://dev.to/rankedbytask/a-free-dated-json-of-ai-tool-prices-you-can-use-102-sourced-facts-on-40-tools-dec-2026-4g1i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50831958",
+      "https://nixieterminal.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l",
+      "https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l",
+      "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/undefman/how-i-solved-windows-wasapi-loopback-silence-stalls-echo-bleed-to-build-a-zero-bot-offline-546f",
+      "https://dev.to/undefman/how-i-solved-windows-wasapi-loopback-silence-stalls-echo-bleed-to-build-a-zero-bot-offline-546f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50830951",
+      "https://github.com/sandover/plasmite"
     ],
     "alerted": false
   }
