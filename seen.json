@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser",
-      "https://codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.articulatesupport.com/article/Articulate-Storyline-360-Version-History",
-      "https://articulatesupport.com/article/Articulate-Storyline-360-Version-History"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.snsinsider.com/reports/ai-in-software-development-market-11845",
-      "https://snsinsider.com/reports/ai-in-software-development-market-11845"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds",
-      "https://youtrack.jetbrains.com/articles/SUPPORT-A-509/Common-AI-Assistant-questions-and-workarounds"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/what-ai-video-actually-costs-per-second-runway-kling-luma-veo-and-pika-4kpi",
-      "https://dev.to/rankedbytask/what-ai-video-actually-costs-per-second-runway-kling-luma-veo-and-pika-4kpi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/niravsutariya/too-many-ssh-aliases-to-remember-i-built-a-free-app-for-that-22d0",
-      "https://dev.to/niravsutariya/too-many-ssh-aliases-to-remember-i-built-a-free-app-for-that-22d0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/watchingyourback1/happywan-wan-40-vs-seedance-25-pricing-dec-2026-45s-video-cost-tracker-verified-benchmarks-l1l",
-      "https://dev.to/watchingyourback1/happywan-wan-40-vs-seedance-25-pricing-dec-2026-45s-video-cost-tracker-verified-benchmarks-l1l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hermoso/best-social-media-mcp-servers-for-2027-what-changed-and-what-to-pick-1pnk",
-      "https://dev.to/hermoso/best-social-media-mcp-servers-for-2027-what-changed-and-what-to-pick-1pnk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/wyeco_ai/day-47-one-live-lane-four-proposals-and-an-honest-zero-5611",
-      "https://dev.to/wyeco_ai/day-47-one-live-lane-four-proposals-and-an-honest-zero-5611"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50778093",
-      "https://github.com/EdwardLiuyc/kapelle"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4",
-      "https://dev.to/asfand_studio_9fc51af7c8a/business-automation-for-small-businesses-10-tasks-to-automate-first-1nl4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/novaspivack/status/2129264332483776961",
-      "https://x.com/novaspivack/status/2129264332483776961"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i",
       "https://threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i"
     ],
@@ -3506,6 +3422,90 @@
     "keys": [
       "community:https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik",
       "https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/josesilesdata/status/2131373072888267238",
+      "https://x.com/josesilesdata/status/2131373072888267238"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/kernelstub/status/2131308681182498971",
+      "https://x.com/kernelstub/status/2131308681182498971"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/DevinsBookie/status/2131136738781479083",
+      "https://x.com/DevinsBookie/status/2131136738781479083"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DgwuKmqCLtK/thats-the-claude-pro-new-user-off-in-the-screenshot-its-discount-total-how-to",
+      "https://threads.com/@meta.ai/post/DgwuKmqCLtK/thats-the-claude-pro-new-user-off-in-the-screenshot-its-discount-total-how-to"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/rubenhassid/status/2131283644643987963",
+      "https://x.com/rubenhassid/status/2131283644643987963"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ccarter01011/how-many-ai-agents-does-your-company-run-the-5-questions-every-engineering-lead-gets-asked-3gf4",
+      "https://dev.to/ccarter01011/how-many-ai-agents-does-your-company-run-the-5-questions-every-engineering-lead-gets-asked-3gf4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gharachi/ussd-copilot-1loi",
+      "https://dev.to/gharachi/ussd-copilot-1loi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/trademavllc/mavdeck-ai-helpdesk-for-email-chat-whatsapp-flat-pricing-no-per-ticket-ai-fees-3o7d",
+      "https://dev.to/trademavllc/mavdeck-ai-helpdesk-for-email-chat-whatsapp-flat-pricing-no-per-ticket-ai-fees-3o7d"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882",
+      "https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/zyphra-zaya15-8b-diffusion-611-on-swe-bench-with-13b-active-parameters-31ck",
+      "https://dev.to/paullovelace/zyphra-zaya15-8b-diffusion-611-on-swe-bench-with-13b-active-parameters-31ck"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50854691",
+      "https://aicredits.space/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50854008",
+      "https://thebugdojo.com/"
     ],
     "alerted": false
   }
