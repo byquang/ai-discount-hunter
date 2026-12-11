@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp",
-      "https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d",
       "https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d"
     ],
@@ -3505,6 +3498,13 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/988430",
       "https://ozbargain.com.au/node/988430"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50847903",
+      "https://modakmmo.com/"
     ],
     "alerted": false
   }
