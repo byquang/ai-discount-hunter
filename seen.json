@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0",
-      "https://dev.to/nidavellirs/mastering-ai-generated-link-copy-from-concept-to-click-28m0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/taskmonkai/labeling-rare-classes-how-to-point-your-annotation-budget-at-the-long-tail-356b",
-      "https://dev.to/taskmonkai/labeling-rare-classes-how-to-point-your-annotation-budget-at-the-long-tail-356b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/muhammad_owais_8e6dc80e33/how-text-based-video-editing-works-under-the-hood-word-timestamps-silence-trimming-and-synced-4715",
-      "https://dev.to/muhammad_owais_8e6dc80e33/how-text-based-video-editing-works-under-the-hood-word-timestamps-silence-trimming-and-synced-4715"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50776204",
-      "https://news.ycombinator.com/item?id=50776204"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aakashgupta/status/2129181994861129785",
-      "https://x.com/aakashgupta/status/2129181994861129785"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/realpython/status/2128898645386825828",
-      "https://x.com/realpython/status/2128898645386825828"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp",
       "https://dev.to/gpt288/introducing-gpt288-chatgpt-plus-pro-top-up-with-alipay-and-wechat-pay-38pp"
     ],
@@ -3505,6 +3463,48 @@
     "keys": [
       "community:https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49",
       "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/seaart-ai-vs-coderabbit",
+      "https://startupcredits.org/vs/seaart-ai-vs-coderabbit"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/google-antigravity-vs-jetbrains",
+      "https://startupcredit.ai/vs/google-antigravity-vs-jetbrains"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial",
+      "https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/github-vs-google-antigravity",
+      "https://startupcredits.org/vs/github-vs-google-antigravity"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/agentrouter-vs-zed-dev",
+      "https://startupcredits.org/vs/agentrouter-vs-zed-dev"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988430",
+      "https://ozbargain.com.au/node/988430"
     ],
     "alerted": false
   }
