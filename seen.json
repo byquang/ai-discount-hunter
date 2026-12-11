@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i",
-      "https://threads.com/@arshan2012/post/Dgi3muMEyKZ/all-free-api-online-when-openrouter-and-work-buddy-a-i-are-out-of-tokens-i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/g_factor/the-new-economics-of-agentic-workflows-self-hosted-qwen4-35b-a3b-vs-frontier-models-under-4ag8",
-      "https://dev.to/g_factor/the-new-economics-of-agentic-workflows-self-hosted-qwen4-35b-a3b-vs-frontier-models-under-4ag8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/cosmic-connections-unlocking-the-secrets-of-the-universe-with-daily-horoscopes-49ln",
-      "https://dev.to/yagyaraj_sharma_6cd410179/cosmic-connections-unlocking-the-secrets-of-the-universe-with-daily-horoscopes-49ln"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aws-builders/can-reinvent-2026s-data-for-agents-features-use-fsx-for-ontap-data-without-copying-it-ae9",
-      "https://dev.to/aws-builders/can-reinvent-2026s-data-for-agents-features-use-fsx-for-ontap-data-without-copying-it-ae9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/amado2k5/how-to-let-claude-run-a-fleet-for-you-rented-gpus-a-mac-a-windows-laptop-and-one-private-git-repo-502k",
-      "https://dev.to/amado2k5/how-to-let-claude-run-a-fleet-for-you-rented-gpus-a-mac-a-windows-laptop-and-one-private-git-repo-502k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8",
-      "https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f",
-      "https://dev.to/kfortune/2027s-fire-goat-year-starts-at-1046-on-a-thursday-morning-f7f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.shopify.com/blog/grants-for-black-women",
       "https://shopify.com/blog/grants-for-black-women"
     ],
@@ -3506,6 +3450,62 @@
     "keys": [
       "hn:50854008",
       "https://thebugdojo.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agentsearchhq/how-to-add-web-search-to-roo-code-and-kilo-code-with-mcp-50a3",
+      "https://dev.to/agentsearchhq/how-to-add-web-search-to-roo-code-and-kilo-code-with-mcp-50a3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/monktechnologies/how-to-learn-ai-from-scratch-complete-roadmap-for-beginners-2026-3pa9",
+      "https://dev.to/monktechnologies/how-to-learn-ai-from-scratch-complete-roadmap-for-beginners-2026-3pa9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb",
+      "https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8",
+      "https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vectle/cant-connect-through-this-proxy-is-the-best-failure-your-agent-stack-has-fail-at-launch-3m01",
+      "https://dev.to/vectle/cant-connect-through-this-proxy-is-the-best-failure-your-agent-stack-has-fail-at-launch-3m01"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/taskade/why-ai-agents-need-an-ontology-the-write-path-nobody-talks-about-2026-3f2i",
+      "https://dev.to/taskade/why-ai-agents-need-an-ontology-the-write-path-nobody-talks-about-2026-3f2i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50853168",
+      "https://miskibin.github.io/synkopa"
     ],
     "alerted": false
   }
