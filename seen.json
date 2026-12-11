@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.shopify.com/blog/grants-for-black-women",
-      "https://shopify.com/blog/grants-for-black-women"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/groups/493337004878854/posts/2162770037935534",
-      "https://facebook.com/groups/493337004878854/posts/2162770037935534"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.buxtedparishcouncil.gov.uk/news",
-      "https://buxtedparishcouncil.gov.uk/news"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:http://abutamam.blogspot.com",
-      "https://abutamam.blogspot.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/Su6689/status/2128738635717677388",
       "https://x.com/Su6689/status/2128738635717677388"
     ],
@@ -3506,6 +3478,34 @@
     "keys": [
       "hn:50853168",
       "https://miskibin.github.io/synkopa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50857172",
+      "https://headstart.decoupled.cam/announcement"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50857068",
+      "https://apps.apple.com/us/app/facer-desktop-clock/id6788139573?mt=12"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50856815",
+      "https://github.com/BrianWeiHaoMa/ImageStash"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding"
     ],
     "alerted": false
   }
