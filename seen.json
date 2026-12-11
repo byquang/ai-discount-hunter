@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d",
-      "https://dev.to/aurelix_solutions/research-paper-search-over-openalex-and-crossref-in-python-4g6d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/ask-for-a-zambo-receipt-3n4b",
-      "https://dev.to/rambozambo/ask-for-a-zambo-receipt-3n4b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/the-zambo-receipt-check-five-minutes-no-account-no-trust-required-4m18",
-      "https://dev.to/rambozambo/the-zambo-receipt-check-five-minutes-no-account-no-trust-required-4m18"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ooyu_a97cfac41c3/nobody-wants-another-19mo-ai-wrapper-in-late-2026-they-want-a-12-workflow-that-just-works-2b7a",
-      "https://dev.to/ooyu_a97cfac41c3/nobody-wants-another-19mo-ai-wrapper-in-late-2026-they-want-a-12-workflow-that-just-works-2b7a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/zambo-swarms-every-agent-in-the-swarm-leaves-a-zambo-receipt-3pl9",
-      "https://dev.to/rambozambo/zambo-swarms-every-agent-in-the-swarm-leaves-a-zambo-receipt-3pl9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/what-is-a-zambo-receipt-28a",
-      "https://dev.to/rambozambo/what-is-a-zambo-receipt-28a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme",
-      "https://dev.to/frankchu/207-days-to-pqc-2-labs-wont-name-the-weakness-5hme"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://github.com/KnockOutEZ/wigolo",
-      "https://github.com/KnockOutEZ/wigolo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.bankingnewsai.com/banks/goldman-sachs/ai-strategy",
-      "https://bankingnewsai.com/banks/goldman-sachs/ai-strategy"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://openagents.org/blog",
-      "https://openagents.org/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.equinetacademy.com/blog/midjourney-vs-chatgpt-images-vs-firefly",
-      "https://equinetacademy.com/blog/midjourney-vs-chatgpt-images-vs-firefly"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://kombai.com/changelog",
-      "https://kombai.com/changelog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser",
       "https://codestory.co/episodes/s13-bonus-the-spatial-web-shift-building-an-ai-native-browser-supporting-agentic-ai-with-charles-maddock-strawberry-browser"
     ],
@@ -3505,6 +3421,91 @@
     "keys": [
       "hn:50847903",
       "https://modakmmo.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/teedubya/status/2131195828232671274",
+      "https://x.com/teedubya/status/2131195828232671274"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@abu_bakar_dev/post/Dgzimv8k5tD/anthropic-fears-astra-so-much-they-started-handing-out-credits",
+      "https://threads.com/@abu_bakar_dev/post/Dgzimv8k5tD/anthropic-fears-astra-so-much-they-started-handing-out-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theaiimpact/post/DgyngLViDTi/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
+      "https://threads.com/@theaiimpact/post/DgyngLViDTi/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theaiimpact/post/Dgyn7bvCG6D/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
+      "https://threads.com/@theaiimpact/post/Dgyn7bvCG6D/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@techtiff.ai/post/DgzXW2OmCNe/i-gave-claude-duet-a-job-last-month-if-youre-just-getting-started-with-the-app",
+      "https://threads.com/@techtiff.ai/post/DgzXW2OmCNe/i-gave-claude-duet-a-job-last-month-if-youre-just-getting-started-with-the-app"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@agentprompts.ai/post/DgyNWWdErIi/dont-screenshot-this-whole-thread-the-free-vault-has-prompts-sorted-by-category",
+      "https://threads.com/@agentprompts.ai/post/DgyNWWdErIi/dont-screenshot-this-whole-thread-the-free-vault-has-prompts-sorted-by-category"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets",
+      "https://threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
+      "https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
+      "https://superplane.com/open-source"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/skilland/2026-complete-guide-where-major-ai-agents-store-skillmd-international-chinese-agents-compared-3f3g",
+      "https://dev.to/skilland/2026-complete-guide-where-major-ai-agents-store-skillmd-international-chinese-agents-compared-3f3g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/api_market_d81f26ec4b78e7/claude-api-pricing-2026-every-model-and-real-cost-per-call-4kia",
+      "https://dev.to/api_market_d81f26ec4b78e7/claude-api-pricing-2026-every-model-and-real-cost-per-call-4kia"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jeremi_rr/we-built-a-b2b-network-where-ai-agents-answer-deal-proposals-for-you-k0b",
+      "https://dev.to/jeremi_rr/we-built-a-b2b-network-where-ai-agents-answer-deal-proposals-for-you-k0b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik",
+      "https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik"
     ],
     "alerted": false
   }
