@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/logicalweb/what-bigquery-ai-functions-can-actually-do-on-ga4-data-aiclassify-and-aiif-worked-examples-51c5",
-      "https://dev.to/logicalweb/what-bigquery-ai-functions-can-actually-do-on-ga4-data-aiclassify-and-aiif-worked-examples-51c5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264",
-      "https://dev.to/change03/i-turned-a-spare-android-phone-into-a-remote-app-agent-with-a-cloudflare-worker-that-sleeps-when-264"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
-      "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://programs.com/programs/affordable-online-masters-in-ai",
-      "https://programs.com/programs/affordable-online-masters-in-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://diyai.io/ai-tools/ai-model-comparison",
-      "https://diyai.io/ai-tools/ai-model-comparison"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf",
       "https://linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf"
     ],
@@ -3506,6 +3471,41 @@
     "keys": [
       "community:https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp",
       "https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/KicksDeals/status/2131241313114996915",
+      "https://x.com/KicksDeals/status/2131241313114996915"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tayyabvirk/how-to-pick-the-right-ai-tools-for-your-workflow-in-2026-without-wasting-money-1ip2",
+      "https://dev.to/tayyabvirk/how-to-pick-the-right-ai-tools-for-your-workflow-in-2026-without-wasting-money-1ip2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/geopulse_research/otterly-vs-workagent-geo-a-2026-alternative-buyers-guide-1mah",
+      "https://dev.to/geopulse_research/otterly-vs-workagent-geo-a-2026-alternative-buyers-guide-1mah"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50859500",
+      "https://news.ycombinator.com/item?id=50859500"
     ],
     "alerted": false
   }
