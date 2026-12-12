@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/ziwenxu_/status/2129467269012967521",
-      "https://x.com/ziwenxu_/status/2129467269012967521"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@photogpt_official/post/DglFb5cFf9D/comment-app-to-get-the-discount-and-link-of-the-app-your-selfies-live-on-your",
-      "https://threads.com/@photogpt_official/post/DglFb5cFf9D/comment-app-to-get-the-discount-and-link-of-the-app-your-selfies-live-on-your"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/blubiu/seedance-25-vs-kling-40-vs-grok-imagine-video-15-api-2026-30s-multi-asset-editing-keyframe-1hki",
-      "https://dev.to/blubiu/seedance-25-vs-kling-40-vs-grok-imagine-video-15-api-2026-30s-multi-asset-editing-keyframe-1hki"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od",
       "https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od"
     ],
@@ -3506,6 +3478,34 @@
     "keys": [
       "community:https://dev.to/aihubmix/gpt-63-astra-vs-claude-fable-52-which-should-build-your-web-app-4de1",
       "https://dev.to/aihubmix/gpt-63-astra-vs-claude-fable-52-which-should-build-your-web-app-4de1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/agentrouter-vs-hashicorp",
+      "https://startupcredit.ai/vs/agentrouter-vs-hashicorp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/merlin-ai-vs-browser-use-inc",
+      "https://startupcredits.org/vs/merlin-ai-vs-browser-use-inc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/higgsfield-ai-vs-chatgpt-free-trial",
+      "https://startupcredits.org/vs/higgsfield-ai-vs-chatgpt-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/softr-vs-zed-dev",
+      "https://startupcredits.org/vs/softr-vs-zed-dev"
     ],
     "alerted": false
   }
