@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://aioffers.net/en/free-ai-credits",
-      "https://aioffers.net/en/free-ai-credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50785717",
-      "https://github.com/manili/ButterSim"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@realtornikeo/post/Dgk1crtDcFL/the-compute-credits-in-the-google-ai-ultra-plan-are-generous-the-plan-gives-you",
-      "https://threads.com/@realtornikeo/post/Dgk1crtDcFL/the-compute-credits-in-the-google-ai-ultra-plan-are-generous-the-plan-gives-you"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f",
-      "https://dev.to/taskade/best-ai-research-assistants-in-2026-deep-research-tools-compared-and-the-one-job-they-cannot-do-b4f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tradefusion/putting-grok-chatgpt-and-deepseek-inside-a-metatrader-5-trading-system-what-the-llms-do-and-what-1fen",
-      "https://dev.to/tradefusion/putting-grok-chatgpt-and-deepseek-inside-a-metatrader-5-trading-system-what-the-llms-do-and-what-1fen"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
-      "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d",
-      "https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
       "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h"
     ],
@@ -3506,6 +3457,55 @@
     "keys": [
       "community:https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae",
       "https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=wROvI87i7Xs",
+      "https://youtube.com/watch?v=wROvI87i7Xs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://learn.g2.com/best-ai-agent-integration-platforms",
+      "https://learn.g2.com/best-ai-agent-integration-platforms"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://spiritt.ai/resources/guides/qwen-pricing",
+      "https://spiritt.ai/resources/guides/qwen-pricing"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/AIAutomationexp/videos/build-your-first-two-ai-agents-free-for-your-business-no-api-key-no-coding-about/1473857294278907",
+      "https://facebook.com/AIAutomationexp/videos/build-your-first-two-ai-agents-free-for-your-business-no-api-key-no-coding-about/1473857294278907"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
+      "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.facebook.com/nikhilbhagat05/videos/%E0%A4%85%E0%A4%AC-webdeveloper-%E0%A4%95%E0%A5%80-%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8-%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%AE-asked-a-developer-to-build-a-website-got-a-timelin/29935969419340797",
+      "https://facebook.com/nikhilbhagat05/videos/%E0%A4%85%E0%A4%AC-webdeveloper-%E0%A4%95%E0%A5%80-%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8-%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%AE-asked-a-developer-to-build-a-website-got-a-timelin/29935969419340797"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50867179",
+      "https://github.com/abird-ai/zerogravity"
     ],
     "alerted": false
   }
