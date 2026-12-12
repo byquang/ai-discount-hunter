@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc",
-      "https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yanoai/nine-seconds-to-delete-a-database-agent-permissions-as-architecture-3g0g",
-      "https://dev.to/yanoai/nine-seconds-to-delete-a-database-agent-permissions-as-architecture-3g0g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=XDEH0IDiqCk",
-      "https://youtube.com/watch?v=XDEH0IDiqCk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://developer.mergeek.com/en/e/4QVoNnzVX8n7vKDw",
-      "https://developer.mergeek.com/en/e/4QVoNnzVX8n7vKDw"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50789756",
-      "https://ayigora.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://x.com/Beth_Kindig/status/2129702372251460068",
       "https://x.com/Beth_Kindig/status/2129702372251460068"
     ],
@@ -3506,6 +3471,41 @@
     "keys": [
       "community:https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc",
       "https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://resourify.com/category/trials",
+      "https://resourify.com/category/trials"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/reel/Dg18NTEt7Fs",
+      "https://instagram.com/reel/Dg18NTEt7Fs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://mashable.com/roundup/best-free-dating-sites-apps-2026-tested-reviewed",
+      "https://mashable.com/roundup/best-free-dating-sites-apps-2026-tested-reviewed"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu",
+      "https://qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50869183",
+      "https://hubris.live/"
     ],
     "alerted": false
   }
