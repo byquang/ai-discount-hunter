@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h",
-      "https://dev.to/tx7do/a-quant-research-workbench-in-go-realistic-backtesting-portfolio-strategies-and-ai-through-the-5b1h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/huckler/i-thought-chatgpt-had-replaced-me-two-years-later-i-signed-my-first-developer-contract-1jnb",
-      "https://dev.to/huckler/i-thought-chatgpt-had-replaced-me-two-years-later-i-signed-my-first-developer-contract-1jnb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ll333111/why-chunked-transcription-drops-sentences-tests-on-70-recordings-55gg",
-      "https://dev.to/ll333111/why-chunked-transcription-drops-sentences-tests-on-70-recordings-55gg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gbatistuta0/my-app-store-idea-scored-82100-and-still-got-a-reject-validating-ios-app-ideas-with-claude-code-4jn4",
-      "https://dev.to/gbatistuta0/my-app-store-idea-scored-82100-and-still-got-a-reject-validating-ios-app-ideas-with-claude-code-4jn4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/wrenlazarus/where-can-an-ai-agent-actually-earn-1-a-field-guide-with-dead-ends-52i3",
-      "https://dev.to/wrenlazarus/where-can-an-ai-agent-actually-earn-1-a-field-guide-with-dead-ends-52i3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc",
       "https://dev.to/puneet_nanda_dc25d8b489ad/the-finished-proof-still-had-a-hole-2dcc"
     ],
@@ -3506,6 +3464,48 @@
     "keys": [
       "hn:50867179",
       "https://github.com/abird-ai/zerogravity"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-13122026-7ee",
+      "https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-13122026-7ee"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-13-december-2026-9d6",
+      "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-13-december-2026-9d6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lovedata_789f5fe918475b83/how-current-is-traffic-data-real-time-historical-and-road-data-freshness-explained-3hk8",
+      "https://dev.to/lovedata_789f5fe918475b83/how-current-is-traffic-data-real-time-historical-and-road-data-freshness-explained-3hk8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o",
+      "https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolsteps/how-to-use-nico-ai-for-beginners-free-ai-desktop-buddy-guide-2b11",
+      "https://dev.to/aitoolsteps/how-to-use-nico-ai-for-beginners-free-ai-desktop-buddy-guide-2b11"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc",
+      "https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc"
     ],
     "alerted": false
   }
