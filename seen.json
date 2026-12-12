@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb",
-      "https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj",
       "https://dev.to/naraen_405f9e77e451764b89/project-sentinel-building-ai-assisted-incident-investigation-with-controlled-self-healing-2ejj"
     ],
@@ -3506,6 +3499,13 @@
     "keys": [
       "community:https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9",
       "https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/the-one-page-ai-tool-cheat-sheet-the-1-pick-per-job-and-what-it-costs-dec-2026-37b6",
+      "https://dev.to/rankedbytask/the-one-page-ai-tool-cheat-sheet-the-1-pick-per-job-and-what-it-costs-dec-2026-37b6"
     ],
     "alerted": false
   }
