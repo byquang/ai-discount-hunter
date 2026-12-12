@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm",
-      "https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk",
-      "https://dev.to/tamizuddin/signing-your-cicd-with-post-quantum-keys-an-ml-dsa-playbook-for-ssh-and-artifacts-8gk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/germey/size-a-30-day-ai-coding-budget-with-a-credit-burn-rate-worksheet-43ka",
-      "https://dev.to/germey/size-a-30-day-ai-coding-budget-with-a-credit-burn-rate-worksheet-43ka"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47",
       "https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47"
     ],
@@ -3506,6 +3485,27 @@
     "keys": [
       "community:https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe",
       "https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/agentrouter-vs-codex",
+      "https://startupcredits.org/vs/agentrouter-vs-codex"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/runable-vs-hashicorp",
+      "https://startupcredit.ai/vs/runable-vs-hashicorp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50865302",
+      "https://notesplus.io/linux-versions"
     ],
     "alerted": false
   }
