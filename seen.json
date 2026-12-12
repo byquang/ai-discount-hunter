@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47",
-      "https://dev.to/tech4genz0/best-ai-tools-for-research-2026-5d47"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alanwest/mistral-vibe-vs-claude-code-for-large-codebases-57x-cheaper-25-points-behind-4jj1",
-      "https://dev.to/alanwest/mistral-vibe-vs-claude-code-for-large-codebases-57x-cheaper-25-points-behind-4jj1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8",
-      "https://dev.to/danilapps/custom-gpts-retire-december-11-how-to-keep-a-full-copy-of-yours-np8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50784431",
-      "https://news.ycombinator.com/item?id=50784431"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50784377",
-      "https://thomask.github.io/WaveformQL"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/dyfwsammy/status/2129533354332598322",
-      "https://x.com/dyfwsammy/status/2129533354332598322"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/alicialyttle/status/2129233109707100429",
-      "https://x.com/alicialyttle/status/2129233109707100429"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@thedigitalkinggg/post/DglMW1HDYVo/video-comment-claude-to-get-both-links-you-can-now-apply-for-months-of-claudes-ultra",
-      "https://threads.com/@thedigitalkinggg/post/DglMW1HDYVo/video-comment-claude-to-get-both-links-you-can-now-apply-for-months-of-claudes-ultra"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgmvuLKFtvs/settings-done-the-ai-side-of-your-phone-free-prompts-sorted-by-category-in-my",
-      "https://threads.com/@agentprompts.ai/post/DgmvuLKFtvs/settings-done-the-ai-side-of-your-phone-free-prompts-sorted-by-category-in-my"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kankan-ai/stop-learning-bi-tools-just-ask-your-spreadsheet-questions-in-plain-english-1f6g",
-      "https://dev.to/kankan-ai/stop-learning-bi-tools-just-ask-your-spreadsheet-questions-in-plain-english-1f6g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50785290",
-      "https://coveredyears.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dqrshan/i-built-a-developer-friendly-json-api-for-vtu-academic-data-4k37",
-      "https://dev.to/dqrshan/i-built-a-developer-friendly-json-api-for-vtu-academic-data-4k37"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i",
       "https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i"
     ],
@@ -3506,6 +3422,90 @@
     "keys": [
       "hn:50865302",
       "https://notesplus.io/linux-versions"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/unshuckled/status/2131650042809196929",
+      "https://x.com/unshuckled/status/2131650042809196929"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/StatsWire/status/2131547078921003090",
+      "https://x.com/StatsWire/status/2131547078921003090"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/teedubya/status/2131104208413671730",
+      "https://x.com/teedubya/status/2131104208413671730"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@josesiles.data/video/DgyyXxqvvdY/video-grammarly-premium-skip-it-more-ai-tools-you-dont-need-to-pay-for-grammarly-ask",
+      "https://threads.com/@josesiles.data/video/DgyyXxqvvdY/video-grammarly-premium-skip-it-more-ai-tools-you-dont-need-to-pay-for-grammarly-ask"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@nextforai/post/Dg0YcIqDXcf/most-people-pay-every-month-for-a-camera-they-already-own-few-people-know",
+      "https://threads.com/@nextforai/post/Dg0YcIqDXcf/most-people-pay-every-month-for-a-camera-they-already-own-few-people-know"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@danyelletheauthor/post/DgyTckBk6-1/hey-love-you-can-actually-self-publish-through-amazon-kdp-for-free-ingram-spark",
+      "https://threads.com/@danyelletheauthor/post/DgyTckBk6-1/hey-love-you-can-actually-self-publish-through-amazon-kdp-for-free-ingram-spark"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chet103cc/seedance-25-now-does-4k-what-43-credits-a-second-buys-59d",
+      "https://dev.to/chet103cc/seedance-25-now-does-4k-what-43-credits-a-second-buys-59d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chet103cc/seedance-prices-just-dropped-again-the-new-per-second-table-56fe",
+      "https://dev.to/chet103cc/seedance-prices-just-dropped-again-the-new-per-second-table-56fe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chet103cc/is-your-ai-video-api-running-the-official-seedance-model-hi",
+      "https://dev.to/chet103cc/is-your-ai-video-api-running-the-official-seedance-model-hi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chet103cc/seedance-25-flash-the-cheapest-way-to-run-the-25-family-433b",
+      "https://dev.to/chet103cc/seedance-25-flash-the-cheapest-way-to-run-the-25-family-433b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h",
+      "https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50865741",
+      "https://kado.so/"
     ],
     "alerted": false
   }
