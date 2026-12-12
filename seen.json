@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i",
-      "https://dev.to/sodhuumendsanaaoss/want-to-learn-ai-for-free-start-here-with-microsoft-learn-3p9i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dragos_roua/-video-local-ai-testing-deepseek4-distilled-on-qwen-35-9b-on-a-16-gb-macbook-pro-5ak",
-      "https://dev.to/dragos_roua/-video-local-ai-testing-deepseek4-distilled-on-qwen-35-9b-on-a-16-gb-macbook-pro-5ak"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50784893",
-      "https://kuber.studio/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://aioffers.net/en/free-ai-credits",
       "https://aioffers.net/en/free-ai-credits"
     ],
@@ -3506,6 +3485,27 @@
     "keys": [
       "hn:50865741",
       "https://kado.so/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dbalodia/rag-or-fine-tuning-they-solve-different-problems-4ecc",
+      "https://dev.to/dbalodia/rag-or-fine-tuning-they-solve-different-problems-4ecc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dbalodia/what-mcp-actually-does-in-plain-words-31h1",
+      "https://dev.to/dbalodia/what-mcp-actually-does-in-plain-words-31h1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae",
+      "https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae"
     ],
     "alerted": false
   }
