@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/Beth_Kindig/status/2129702372251460068",
-      "https://x.com/Beth_Kindig/status/2129702372251460068"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/oliviscusAI/status/2129655527160639601",
-      "https://x.com/oliviscusAI/status/2129655527160639601"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/yashmp2004/status/2129410735864480200",
-      "https://x.com/yashmp2004/status/2129410735864480200"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/songlyricsreview/how-i-use-ai-to-analyze-song-lyrics-and-write-better-music-reviews-1167",
-      "https://dev.to/songlyricsreview/how-i-use-ai-to-analyze-song-lyrics-and-write-better-music-reviews-1167"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom",
       "https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom"
     ],
@@ -3506,6 +3478,34 @@
     "keys": [
       "hn:50869183",
       "https://hubris.live/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/skillwrightlabs/how-to-write-a-claude-code-skill-that-actually-triggers-lessons-from-writing-245-of-them-55o2",
+      "https://dev.to/skillwrightlabs/how-to-write-a-claude-code-skill-that-actually-triggers-lessons-from-writing-245-of-them-55o2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g",
+      "https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh",
+      "https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i",
+      "https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i"
     ],
     "alerted": false
   }
