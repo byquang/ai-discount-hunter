@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od",
-      "https://dev.to/rambozambo/your-agent-said-done-at-2am-the-branch-had-zero-changes-40od"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/agentyak/we-asked-7-llms-to-promise-a-5050-split-then-told-them-nobody-would-check-4mn1",
-      "https://dev.to/agentyak/we-asked-7-llms-to-promise-a-5050-split-then-told-them-nobody-would-check-4mn1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/976905690/youtube-stops-paying-subscription-royalties-to-music-that-is-entirely-ai-made-27k0",
-      "https://dev.to/976905690/youtube-stops-paying-subscription-royalties-to-music-that-is-entirely-ai-made-27k0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/adipriya/structured-growth-marketing-workflow-for-ai-teams-a-practical-guide-to-sustainable-growth-31b3",
-      "https://dev.to/adipriya/structured-growth-marketing-workflow-for-ai-teams-a-practical-guide-to-sustainable-growth-31b3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/976905690/openais-independent-safety-auditor-says-it-was-handed-a-keyhole-not-a-lab-4efl",
-      "https://dev.to/976905690/openais-independent-safety-auditor-says-it-was-handed-a-keyhole-not-a-lab-4efl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko",
-      "https://dev.to/976905690/nvidia-missed-its-10-q-for-the-first-time-since-2006-and-admitted-a-material-weakness-4iko"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/stretchcloud/status/2129499083391767030",
-      "https://x.com/stretchcloud/status/2129499083391767030"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/giants_library/supremacy-by-parmy-olson-key-takeaways-audio-summary-3m7b",
-      "https://dev.to/giants_library/supremacy-by-parmy-olson-key-takeaways-audio-summary-3m7b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-hacker-news-startup-show-hn-signal-extractor-using-n8n-mcp-m9g",
-      "https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-hacker-news-startup-show-hn-signal-extractor-using-n8n-mcp-m9g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm",
       "https://dev.to/samaylankesh/how-to-check-whether-chatgpt-and-googles-ai-recommend-a-business-a-30-minute-method-1hnm"
     ],
@@ -3506,6 +3443,69 @@
     "keys": [
       "open-web:https://startupcredits.org/vs/softr-vs-zed-dev",
       "https://startupcredits.org/vs/softr-vs-zed-dev"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@patrickslashielife/post/DgwCOeyktrE/2-%E5%A4%A7%E9%97%9C%E9%8D%B5%E6%97%A5%E6%9C%9F-%E6%96%B0%E8%88%8A%E8%A8%82%E9%96%B1%E9%81%BF%E5%9D%91%E4%B8%80%E6%AC%A1%E7%9C%8B-127-%E8%B5%B7-slackgithub-%E6%94%B9%E6%A8%99-build1214-%E8%B5%B7%E4%BD%8E%E6%96%BC-318-%E6%A1%8C%E9%9D%A2%E7%89%88%E5%81%9C%E7%94%A8%E5%8D%87%E7%B4%9A%E6%96%B0%E7%89%88%E5%A6%82-332%E4%BF%9D%E7%95%99%E8%A8%AD%E5%AE%9A-%E4%B8%8D%E5%88%87%E6%96%B0%E6%96%B9",
+      "https://threads.com/@patrickslashielife/post/DgwCOeyktrE/2-%E5%A4%A7%E9%97%9C%E9%8D%B5%E6%97%A5%E6%9C%9F-%E6%96%B0%E8%88%8A%E8%A8%82%E9%96%B1%E9%81%BF%E5%9D%91%E4%B8%80%E6%AC%A1%E7%9C%8B-127-%E8%B5%B7-slackgithub-%E6%94%B9%E6%A8%99-build1214-%E8%B5%B7%E4%BD%8E%E6%96%BC-318-%E6%A1%8C%E9%9D%A2%E7%89%88%E5%81%9C%E7%94%A8%E5%8D%87%E7%B4%9A%E6%96%B0%E7%89%88%E5%A6%82-332%E4%BF%9D%E7%95%99%E8%A8%AD%E5%AE%9A-%E4%B8%8D%E5%88%87%E6%96%B0%E6%96%B9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jamie_gledhill_fe6caf6801/buying-uk-b2b-email-data-in-2026-what-to-check-and-what-an-ai-agent-should-be-able-to-do-38ge",
+      "https://dev.to/jamie_gledhill_fe6caf6801/buying-uk-b2b-email-data-in-2026-what-to-check-and-what-an-ai-agent-should-be-able-to-do-38ge"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_bd591a1907f9af94491a9/10-vs-29-ai-agent-subscriptions-whats-left-after-fees-and-inference-26na",
+      "https://dev.to/_bd591a1907f9af94491a9/10-vs-29-ai-agent-subscriptions-whats-left-after-fees-and-inference-26na"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chetparker/whats-new-in-x402-and-how-to-hire-an-agent-on-payapi-market-46og",
+      "https://dev.to/chetparker/whats-new-in-x402-and-how-to-hire-an-agent-on-payapi-market-46og"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/stratumpraxis/the-mini-gets-an-email-address-on-day-one-who-decided-what-it-can-read-2m8c",
+      "https://dev.to/stratumpraxis/the-mini-gets-an-email-address-on-day-one-who-decided-what-it-can-read-2m8c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mamadou_hurbourg_797b27d3/glm-53-flash-free-and-paid-access-model-ids-rate-limits-and-api-formats-5ai7",
+      "https://dev.to/mamadou_hurbourg_797b27d3/glm-53-flash-free-and-paid-access-model-ids-rate-limits-and-api-formats-5ai7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cudababy/be-honest-have-you-ever-actually-measured-how-many-tokens-your-mcp-servers-burn-5eoc",
+      "https://dev.to/cudababy/be-honest-have-you-ever-actually-measured-how-many-tokens-your-mcp-servers-burn-5eoc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lezli01/why-i-built-bug-buster-an-ai-code-review-skill-that-aims-to-converge-53dl",
+      "https://dev.to/lezli01/why-i-built-bug-buster-an-ai-code-review-skill-that-aims-to-converge-53dl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe",
+      "https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe"
     ],
     "alerted": false
   }
