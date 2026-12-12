@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf",
-      "https://linkedin.com/pulse/still-sitting-idea-join-us-year-end-workshop-ana-pataki-na1xf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.willingnesstopay.com/podcast/pricing-page-unpacked---anthropic-how-claude-plans-feed-the-api",
-      "https://willingnesstopay.com/podcast/pricing-page-unpacked---anthropic-how-claude-plans-feed-the-api"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space",
-      "https://dealroom.co/news/175658-cerberus-buys-airbus-us-satellite-arm-as-europe-reshapes-space"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/limattew/muse-invite-code-otscj3-redeem-within-48-hours-get-1-billion-tokens-d1h",
-      "https://dev.to/limattew/muse-invite-code-otscj3-redeem-within-48-hours-get-1-billion-tokens-d1h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ai_openfree_b23025ef075cf/knowledge-is-data-not-weights-coldweight-gives-a-3b-active-model-28x-the-correct-answers-on-one-3324",
-      "https://dev.to/ai_openfree_b23025ef075cf/knowledge-is-data-not-weights-coldweight-gives-a-3b-active-model-28x-the-correct-answers-on-one-3324"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb",
       "https://dev.to/olaughter/agents-master-only-half-of-required-knowledge-3ojb"
     ],
@@ -3506,6 +3471,41 @@
     "keys": [
       "hn:50859500",
       "https://news.ycombinator.com/item?id=50859500"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/IntuitMachine/status/2131065017411699179",
+      "https://x.com/IntuitMachine/status/2131065017411699179"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@creators/post/DgxioXqm_QJ/starting-today-edits-cloud-is-rolling-out-to-more-creators-giving-your-projects",
+      "https://threads.com/@creators/post/DgxioXqm_QJ/starting-today-edits-cloud-is-rolling-out-to-more-creators-giving-your-projects"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/clay_site/how-to-put-an-html-file-online-for-free-49al",
+      "https://dev.to/clay_site/how-to-put-an-html-file-online-for-free-49al"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/frankchu/1-token-238-gpt-63-astras-272k-price-cliff-i86",
+      "https://dev.to/frankchu/1-token-238-gpt-63-astras-272k-price-cliff-i86"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9",
+      "https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9"
     ],
     "alerted": false
   }
