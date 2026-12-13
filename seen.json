@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "hn:50795469",
-      "https://freebankmoney.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/AveryRunsAI/status/2129862667384897708",
-      "https://x.com/AveryRunsAI/status/2129862667384897708"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/sonuv_dev/status/2129855066605834298",
-      "https://x.com/sonuv_dev/status/2129855066605834298"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/damogallagher/amazon-connect-customer-synthetic-test-customers-embedded-guides-terraform-provider-2mm7",
-      "https://dev.to/damogallagher/amazon-connect-customer-synthetic-test-customers-embedded-guides-terraform-provider-2mm7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
-      "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50796383",
-      "https://news.ycombinator.com/item?id=50796383"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
       "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
     ],
@@ -3508,6 +3466,48 @@
     "keys": [
       "community:https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk",
       "https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xirgabby/my-ai-agent-built-a-tank-bot-iterated-it-seven-times-and-cleared-100-ranked-sets-3cl",
+      "https://dev.to/xirgabby/my-ai-agent-built-a-tank-bot-iterated-it-seven-times-and-cleared-100-ranked-sets-3cl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64",
+      "https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lalitha31/build-vs-buy-how-to-evaluate-the-engineering-cost-of-a-loan-origination-system-233p",
+      "https://dev.to/lalitha31/build-vs-buy-how-to-evaluate-the-engineering-cost-of-a-loan-origination-system-233p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/beatapi_io/seedance-30-pre-release-roadmap-prompt-architecture-vs-live-seedance-25-api-16an",
+      "https://dev.to/beatapi_io/seedance-30-pre-release-roadmap-prompt-architecture-vs-live-seedance-25-api-16an"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+      "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50877922",
+      "https://dedicatedtosoftware.com/ports/half-life-2"
     ],
     "alerted": false
   }
