@@ -1,49 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko",
-      "https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30",
-      "https://dev.to/imaga/git-as-the-cms-how-to-let-an-ai-agent-edit-a-production-website-without-breaking-it-l30"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/987792",
-      "https://ozbargain.com.au/node/987792"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/987714",
-      "https://ozbargain.com.au/node/987714",
-      "https://apps.apple.com/redeem?code=OZBARGAIN1YR&ctx=offercodes&id=6808637997"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/firstrun",
-      "https://producthunt.com/products/firstrun"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/broad_digix_28115b4e6f719/managed-it-service-vs-in-house-it-which-is-better-10h7",
-      "https://dev.to/broad_digix_28115b4e6f719/managed-it-service-vs-in-house-it-which-is-better-10h7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi",
       "https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi"
     ],
@@ -3506,6 +3463,48 @@
     "keys": [
       "community:https://www.producthunt.com/products/free-ai-mastering",
       "https://producthunt.com/products/free-ai-mastering"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/DataChaz/status/2132017592613343260",
+      "https://x.com/DataChaz/status/2132017592613343260"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@theaiimpact/post/Dg0fBXEkhbf/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
+      "https://threads.com/@theaiimpact/post/Dg0fBXEkhbf/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9",
+      "https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+      "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cuebor/cuebor-vs-notion-ai-what-an-agency-gets-from-each-14n2",
+      "https://dev.to/cuebor/cuebor-vs-notion-ai-what-an-agency-gets-from-each-14n2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/barcuchj/building-clean-rag-ai-research-corpora-from-hugging-face-reddit-and-any-webpage-18dp",
+      "https://dev.to/barcuchj/building-clean-rag-ai-research-corpora-from-hugging-face-reddit-and-any-webpage-18dp"
     ],
     "alerted": false
   }
