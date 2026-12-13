@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/appjs_7055/a-pairing-exercise-for-task-scope-workspace-folder-reference-or-upload-58jf",
-      "https://dev.to/appjs_7055/a-pairing-exercise-for-task-scope-workspace-folder-reference-or-upload-58jf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vicky-22/building-long-term-partnerships-for-ai-api-supply-1lb0",
-      "https://dev.to/vicky-22/building-long-term-partnerships-for-ai-api-supply-1lb0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/2pizza/casino-retention-when-a-player-is-worth-a-few-dollars-o2k",
-      "https://dev.to/2pizza/casino-retention-when-a-player-is-worth-a-few-dollars-o2k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50792301",
-      "https://x.heedeo.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/stratumpraxis/before-you-buy-another-ai-tool-audit-your-organs-5b5d",
-      "https://dev.to/stratumpraxis/before-you-buy-another-ai-tool-audit-your-organs-5b5d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/StudentOffersHQ/status/2129713748541952420",
-      "https://x.com/StudentOffersHQ/status/2129713748541952420"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rohan_nath_8392bf98a23feb/notion-vs-obsidian-2026-which-note-app-wins-for-real-productivity-51n",
-      "https://dev.to/rohan_nath_8392bf98a23feb/notion-vs-obsidian-2026-which-note-app-wins-for-real-productivity-51n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
       "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
     ],
@@ -3506,6 +3457,55 @@
     "keys": [
       "community:https://dev.to/jakeserota/what-googles-ai-cites-in-10-creator-niches-em6",
       "https://dev.to/jakeserota/what-googles-ai-cites-in-10-creator-niches-em6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@liz.on.the.web/post/Dg20TCmiGqx/the-month-ai-opportunity-starts-with-a-useful-skill-open-works-pays-up-to-month",
+      "https://threads.com/@liz.on.the.web/post/Dg20TCmiGqx/the-month-ai-opportunity-starts-with-a-useful-skill-open-works-pays-up-to-month"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thienng65/ferry-a-windows-ssh-and-sftp-client-46c0",
+      "https://dev.to/thienng65/ferry-a-windows-ssh-and-sftp-client-46c0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/feedmcp/how-to-build-an-ai-competitor-ad-intelligence-agent-across-reddit-x-youtube-tiktok-4-ad-dmb",
+      "https://dev.to/feedmcp/how-to-build-an-ai-competitor-ad-intelligence-agent-across-reddit-x-youtube-tiktok-4-ad-dmb"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/appjs_7055/one-cell-should-change-a-pairing-exercise-for-selection-scoped-ai-edits-1mci",
+      "https://dev.to/appjs_7055/one-cell-should-change-a-pairing-exercise-for-selection-scoped-ai-edits-1mci"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/deiaynguyen/openai-vs-anthropic-math-debates-how-ai-proof-benchmarks-work-132m",
+      "https://dev.to/deiaynguyen/openai-vs-anthropic-math-debates-how-ai-proof-benchmarks-work-132m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj",
+      "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h",
+      "https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h"
     ],
     "alerted": false
   }
