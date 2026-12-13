@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5",
-      "https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50798309",
       "https://fikata.com/"
     ],
@@ -3508,6 +3501,13 @@
     "keys": [
       "community:https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g",
       "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial",
+      "https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial"
     ],
     "alerted": false
   }
