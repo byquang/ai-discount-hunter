@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-      "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh",
-      "https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm",
       "https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "hn:50877922",
       "https://dedicatedtosoftware.com/ports/half-life-2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://theusefulmedia.com/apps/deals",
+      "https://theusefulmedia.com/apps/deals"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/reel/Dg2EOxbxipH",
+      "https://instagram.com/reel/Dg2EOxbxipH"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-entire-rpg-000014997.html",
+      "https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-entire-rpg-000014997.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.shiksha.com/engineering/computer-science-engineering-chp",
+      "https://shiksha.com/engineering/computer-science-engineering-chp"
     ],
     "alerted": false
   }
