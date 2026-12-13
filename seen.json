@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7",
-      "https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_85b9b0ff3e40d93cf80ed/llm-api-price-shifts-automation-tco-report-2026-12-07-12j7",
-      "https://dev.to/_85b9b0ff3e40d93cf80ed/llm-api-price-shifts-automation-tco-report-2026-12-07-12j7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd",
-      "https://dev.to/david_roberts_56add5ffe37/amazon-kiro-vs-claude-code-vs-cursor-which-ai-coding-tool-fits-46gd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/teamkiller7112/get-a-phone-notification-when-claude-code-finishes-or-needs-you-2h7e",
-      "https://dev.to/teamkiller7112/get-a-phone-notification-when-claude-code-finishes-or-needs-you-2h7e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/search-for-agents/",
-      "https://blog.cloudflare.com/search-for-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6",
       "https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6"
     ],
@@ -3509,5 +3474,40 @@
       "https://apps.apple.com/redeem?code=OZBARGAIN1YR&ctx=offercodes&id=6808637997"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=XDEH0IDiqCk",
+      "https://youtube.com/watch?v=XDEH0IDiqCk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aioffers.net/en/free-ai-credits",
+      "https://aioffers.net/en/free-ai-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.tiktok.com/discover/jft-research-labs",
+      "https://tiktok.com/discover/jft-research-labs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.sktthemes.org/wordpress/big-savings-black-friday-cyber-monday-wordpress-deals",
+      "https://sktthemes.org/wordpress/big-savings-black-friday-cyber-monday-wordpress-deals"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.advance-africa.com/Career-Point-Kenya.html",
+      "https://advance-africa.com/Career-Point-Kenya.html"
+    ],
+    "alerted": false
   }
 ]
