@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "hn:50798309",
-      "https://fikata.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j",
-      "https://dev.to/iictp/ai-in-2027-cheaper-per-task-pricier-per-team-and-your-model-has-an-expiry-date-596j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/nrqa__/status/2129961509023633867",
-      "https://x.com/nrqa__/status/2129961509023633867"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgoROazmthp/all-set-now-give-your-phones-ai-apps-better-prompts-free-sorted-by-category-in",
-      "https://threads.com/@agentprompts.ai/post/DgoROazmthp/all-set-now-give-your-phones-ai-apps-better-prompts-free-sorted-by-category-in"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an",
       "https://threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "open-web:https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial",
       "https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko",
+      "https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50881400",
+      "https://cadarn.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/libme/ai-coding-assistant-per-seat-subscription-vs-bring-your-own-api-key-and-how-to-find-your-1lfb",
+      "https://dev.to/libme/ai-coding-assistant-per-seat-subscription-vs-bring-your-own-api-key-and-how-to-find-your-1lfb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ooyu_a97cfac41c3/--4i46",
+      "https://dev.to/ooyu_a97cfac41c3/--4i46"
     ],
     "alerted": false
   }
