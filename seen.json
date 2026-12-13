@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
-      "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
-      "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mohamedmeman/small-business-website-with-no-enquiries-3-things-that-fix-it-2m1k",
-      "https://dev.to/mohamedmeman/small-business-website-with-no-enquiries-3-things-that-fix-it-2m1k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85",
-      "https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko",
       "https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko"
     ],
@@ -3506,6 +3478,34 @@
     "keys": [
       "community:https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h",
       "https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/github-vs-notion-startup-program",
+      "https://startupcredit.ai/vs/github-vs-notion-startup-program"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/microsoft-for-startups-program-vs-agentrouter",
+      "https://startupcredits.org/vs/microsoft-for-startups-program-vs-agentrouter"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/pixverse-ai-vs-coderabbit",
+      "https://startupcredits.org/vs/pixverse-ai-vs-coderabbit"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/free-ai-mastering",
+      "https://producthunt.com/products/free-ai-mastering"
     ],
     "alerted": false
   }
