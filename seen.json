@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm",
-      "https://dev.to/rachellovestowrite/what-happened-in-ai-in-2026-global-year-in-review-agents-post-llm-cracks-and-neuro-symbolic-ai-34hm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/damogallagher/glm-54-on-bedrock-gated-ga-loop-transformer-price-and-quota-gotchas-16g8",
-      "https://dev.to/damogallagher/glm-54-on-bedrock-gated-ga-loop-transformer-price-and-quota-gotchas-16g8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei",
-      "https://dev.to/damogallagher/glm-54-on-amazon-bedrock-1m-context-price-regions-reasoning-limits-gei"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50797908",
-      "https://memorooms.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50797394",
-      "https://onlinecompiler.io/docs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/matteo_ilands/what-a-finished-task-costs-4925-credits-two-tasks-four-attempts-2n81",
-      "https://dev.to/matteo_ilands/what-a-finished-task-costs-4925-credits-two-tasks-four-attempts-2n81"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/iictp/whats-inside-the-2027-ai-research-market-outlook-49-pages-receipts-included-50d1",
-      "https://dev.to/iictp/whats-inside-the-2027-ai-research-market-outlook-49-pages-receipts-included-50d1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/builtwithrubel/turn-an-idea-into-a-store-ready-paperback-and-ebook-with-booklierai-2dgj",
-      "https://dev.to/builtwithrubel/turn-an-idea-into-a-store-ready-paperback-and-ebook-with-booklierai-2dgj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5",
       "https://dev.to/shreya_gupta_5c00fcca200f/strategic-startups-ecosystem-planning-for-ai-founders-1fp5"
     ],
@@ -3508,6 +3445,69 @@
     "keys": [
       "open-web:https://www.shiksha.com/engineering/computer-science-engineering-chp",
       "https://shiksha.com/engineering/computer-science-engineering-chp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/TheAIColonyRD/status/2131783976389951589",
+      "https://x.com/TheAIColonyRD/status/2131783976389951589"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Sonofpeace0001/status/2131622575327388147",
+      "https://x.com/Sonofpeace0001/status/2131622575327388147"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can",
+      "https://threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j",
+      "https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50879512",
+      "https://kaggle.com/discussions/product-feedback/766456"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-14122026-3jg5",
+      "https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-14122026-3jg5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g",
+      "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g"
     ],
     "alerted": false
   }
