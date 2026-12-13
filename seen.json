@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi",
-      "https://dev.to/louis_propdev/why-unsharp-mask-leaves-white-halos-on-soft-photos-and-a-25-line-python-check-before-you-export-2khi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louis_propdev/how-to-find-where-a-tiktok-or-instagram-reels-clip-was-first-uploaded-3-step-frame-extraction--4l6",
-      "https://dev.to/louis_propdev/how-to-find-where-a-tiktok-or-instagram-reels-clip-was-first-uploaded-3-step-frame-extraction--4l6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7",
       "https://dev.to/k4rthik_/every-line-on-my-resume-has-a-git-blame-2kc7"
     ],
@@ -3507,5 +3493,21 @@
       "https://dev.to/barcuchj/building-clean-rag-ai-research-corpora-from-hugging-face-reddit-and-any-webpage-18dp"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987792",
+      "https://ozbargain.com.au/node/987792",
+      "https://one.google.com/about/google-ai-plans"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987714",
+      "https://ozbargain.com.au/node/987714",
+      "https://apps.apple.com/redeem?code=OZBARGAIN1YR&ctx=offercodes&id=6808637997"
+    ],
+    "alerted": true
   }
 ]
