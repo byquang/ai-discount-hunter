@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom",
-      "https://dev.to/robin_m/gta-6-ai-generator-turn-photos-into-gta-6-style-artwork-2fom"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd",
-      "https://dev.to/smartremotegigs/runway-credit-math-calculating-real-cost-per-video-second-across-gen-45-and-turbo-4djd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/muskonomy/status/2129600598391783894",
-      "https://x.com/muskonomy/status/2129600598391783894"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@leadgenman/video/DgnJE-9isBE/video-before-you-pay-for-anything-online-let-claude-look-for-a-discount-code-first",
-      "https://threads.com/@leadgenman/video/DgnJE-9isBE/video-before-you-pay-for-anything-online-let-claude-look-for-a-discount-code-first"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgoIBAIEkvS/because-a-free-local-model-isnt-the-same-engine-to-match-claude-code-opus-level",
-      "https://threads.com/@meta.ai/post/DgoIBAIEkvS/because-a-free-local-model-isnt-the-same-engine-to-match-claude-code-opus-level"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/Dgoh-JsDUUR/thats-the-student-promo-us-students-get-google-ai-pro-tb-free-for-months",
-      "https://threads.com/@meta.ai/post/Dgoh-JsDUUR/thats-the-student-promo-us-students-get-google-ai-pro-tb-free-for-months"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@agentprompts.ai/post/Dglt4XCGlUe/thats-the-cleanup-your-phones-ai-side-prompts-in-the-free-vault-sorted-in-the",
       "https://threads.com/@agentprompts.ai/post/Dglt4XCGlUe/thats-the-cleanup-your-phones-ai-side-prompts-in-the-free-vault-sorted-in-the"
     ],
@@ -3506,6 +3464,48 @@
     "keys": [
       "community:https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i",
       "https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cloudgpu_app/running-embedding-reranker-llm-rag-stacks-on-a-single-cloud-gpu-vram-budgeting-for-rtx-4090-470c",
+      "https://dev.to/cloudgpu_app/running-embedding-reranker-llm-rag-stacks-on-a-single-cloud-gpu-vram-budgeting-for-rtx-4090-470c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/clay_site/how-to-get-a-website-you-built-with-ai-on-google-2kka",
+      "https://dev.to/clay_site/how-to-get-a-website-you-built-with-ai-on-google-2kka"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb",
+      "https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/edmedprices/connecting-claude-cursor-and-python-agents-to-live-us-ed-medication-cash-prices-via-remote-mcp-21bi",
+      "https://dev.to/edmedprices/connecting-claude-cursor-and-python-agents-to-live-us-ed-medication-cash-prices-via-remote-mcp-21bi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vlad61758eng/51bodilaall-uncensored-ai-uncensored-ai-revolution-taking-github-by-storm-5788-in-7-days-543a",
+      "https://dev.to/vlad61758eng/51bodilaall-uncensored-ai-uncensored-ai-revolution-taking-github-by-storm-5788-in-7-days-543a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sarantoon/omedl-417b-thiiaangwaachnomedlradabaenwhnaa-nanbeige43-3b-cchringaekhaihn-d13",
+      "https://dev.to/sarantoon/omedl-417b-thiiaangwaachnomedlradabaenwhnaa-nanbeige43-3b-cchringaekhaihn-d13"
     ],
     "alerted": false
   }
