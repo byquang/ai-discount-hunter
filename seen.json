@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6",
-      "https://dev.to/xingkong0508/new-free-public-apis-for-mcp-agents-2026-12-07-16n6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_bd591a1907f9af94491a9/qwen4-35b-a3b-vram-16-24-and-32-gb-5b7p",
-      "https://dev.to/_bd591a1907f9af94491a9/qwen4-35b-a3b-vram-16-24-and-32-gb-5b7p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kayashaolu/the-database-keeps-the-address-205b",
-      "https://dev.to/kayashaolu/the-database-keeps-the-address-205b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tandev/ai-agents-vs-deterministic-workflows-when-to-use-each-in-production-2510",
-      "https://dev.to/tandev/ai-agents-vs-deterministic-workflows-when-to-use-each-in-production-2510"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50795219",
-      "https://github.com/LK-maker-007/Underdog-src"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
-      "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50795289",
-      "https://news.ycombinator.com/item?id=50795289"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50796125",
-      "https://truvisits.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50795469",
       "https://freebankmoney.com/"
     ],
@@ -3507,6 +3451,63 @@
     "keys": [
       "open-web:https://www.advance-africa.com/Career-Point-Kenya.html",
       "https://advance-africa.com/Career-Point-Kenya.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@choi.openai/post/DgyewTpmey_",
+      "https://threads.com/@choi.openai/post/DgyewTpmey_"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mungyu6/two-ai-assistants-i-hand-daily-chores-to-and-their-invite-codes-45b6",
+      "https://dev.to/mungyu6/two-ai-assistants-i-hand-daily-chores-to-and-their-invite-codes-45b6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zarc/bu-zai-wei-hai-wai-xin-yong-qia-yu-yue-fei-e-du-jiao-lu-xie-cheng-shi-yong-claude-code-yu-cursor-gai-jie-tai-wan-tong-zha-dao-shuang-jin-yao-sheng-ban-shi-ce-57d9",
+      "https://dev.to/zarc/bu-zai-wei-hai-wai-xin-yong-qia-yu-yue-fei-e-du-jiao-lu-xie-cheng-shi-yong-claude-code-yu-cursor-gai-jie-tai-wan-tong-zha-dao-shuang-jin-yao-sheng-ban-shi-ce-57d9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aryan_singh_b9a446845b228/how-we-built-a-free-ai-study-app-for-college-students-and-what-i-learned-1a6o",
+      "https://dev.to/aryan_singh_b9a446845b228/how-we-built-a-free-ai-study-app-for-college-students-and-what-i-learned-1a6o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/beatapi_io/running-24-hour-gpt-63-astra-persistent-agents-without-paying-840-or-500mo-exact-token-math-5gi5",
+      "https://dev.to/beatapi_io/running-24-hour-gpt-63-astra-persistent-agents-without-paying-840-or-500mo-exact-token-math-5gi5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wakthi_anam_53e2b233ccdd9/introducing-ai-life-rescue-your-personal-ai-operating-system-beta-2l3b",
+      "https://dev.to/wakthi_anam_53e2b233ccdd9/introducing-ai-life-rescue-your-personal-ai-operating-system-beta-2l3b",
+      "https://ai-life-rescue.pages.dev/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paxtechnologyservices/gpt-63-astra-can-work-for-a-day-who-checks-what-it-did-at-hour-14-1g11",
+      "https://dev.to/paxtechnologyservices/gpt-63-astra-can-work-for-a-day-who-checks-what-it-did-at-hour-14-1g11"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk",
+      "https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk"
     ],
     "alerted": false
   }
