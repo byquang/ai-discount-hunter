@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/deanwperkins/status/2130043267274141811",
-      "https://x.com/deanwperkins/status/2130043267274141811"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@letsdodizz/post/DgneRx6k-OT/video-claude-can-now-find-discount-codes-and-even-test-them-at-checkout-for-you-this",
-      "https://threads.com/@letsdodizz/post/DgneRx6k-OT/video-claude-can-now-find-discount-codes-and-even-test-them-at-checkout-for-you-this"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/metechtech/llm-cost-per-successful-output-the-math-every-pricing-guide-skips-2kb5",
-      "https://dev.to/metechtech/llm-cost-per-successful-output-the-math-every-pricing-guide-skips-2kb5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-      "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ommega666lgtm/multi-chain-anti-rug-token-security-checks-inside-autonomous-agents-via-http-402-dec-2026-3ep5",
-      "https://dev.to/ommega666lgtm/multi-chain-anti-rug-token-security-checks-inside-autonomous-agents-via-http-402-dec-2026-3ep5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/maninaai/build-an-android-ai-agent-in-python-with-adb-screenshot-in-tap-out-100-lines-2165",
-      "https://dev.to/maninaai/build-an-android-ai-agent-in-python-with-adb-screenshot-in-tap-out-100-lines-2165"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/blusguo/we-added-llmstxt-to-our-static-tool-site-here-is-what-actually-happened-3lm3",
       "https://dev.to/blusguo/we-added-llmstxt-to-our-static-tool-site-here-is-what-actually-happened-3lm3"
     ],
@@ -3508,6 +3466,48 @@
     "keys": [
       "community:https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67",
       "https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/WhiteWhaleLabs/status/2132170049431458274",
+      "https://x.com/WhiteWhaleLabs/status/2132170049431458274"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankmesh/schema-for-ai-search-the-types-engines-actually-read-1hih",
+      "https://dev.to/rankmesh/schema-for-ai-search-the-types-engines-actually-read-1hih"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/inferencekey/building-a-video-checker-on-wemm-video-ask-one-question-per-claim-not-one-for-the-list-1jne",
+      "https://dev.to/inferencekey/building-a-video-checker-on-wemm-video-ask-one-question-per-claim-not-one-for-the-list-1jne"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rihpig/inkling-2-mini-free-rokeol-silhaeng-bangbeob-806",
+      "https://dev.to/rihpig/inkling-2-mini-free-rokeol-silhaeng-bangbeob-806"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c",
+      "https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hassann/what-is-inkling-2-mini-the-small-model-aimed-at-qwen-27b-480",
+      "https://dev.to/hassann/what-is-inkling-2-mini-the-small-model-aimed-at-qwen-27b-480"
     ],
     "alerted": false
   }
