@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo",
-      "https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-agent-memory-dec-2026-185p",
-      "https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-agent-memory-dec-2026-185p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/renato_silva_71eef0fc385f/i-tracked-every-minute-of-ai-coding-for-a-month-real-costs-1ccc",
-      "https://dev.to/renato_silva_71eef0fc385f/i-tracked-every-minute-of-ai-coding-for-a-month-real-costs-1ccc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/neerajjj6785/status/2130013207364542761",
-      "https://x.com/neerajjj6785/status/2130013207364542761"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/yagyaraj_sharma_6cd410179/ethereums-22-weekly-slide-shakes-trader-confidence-dragging-altcoin-market-cap-below-880b-2569",
       "https://dev.to/yagyaraj_sharma_6cd410179/ethereums-22-weekly-slide-shakes-trader-confidence-dragging-altcoin-market-cap-below-880b-2569"
     ],
@@ -3507,6 +3479,35 @@
     "keys": [
       "community:https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27",
       "https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saul_zhang_7708ec42a83c8c/how-to-set-up-smooth-60-fps-3d-face-filters-in-obs-studio-twitch-tiktok-live-2026-guide-355h",
+      "https://dev.to/saul_zhang_7708ec42a83c8c/how-to-set-up-smooth-60-fps-3d-face-filters-in-obs-studio-twitch-tiktok-live-2026-guide-355h",
+      "https://facefxlive.com/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg",
+      "https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/_5641bfd26c43aa2add69d/mac-mini-m4-vs-mac-studio-m5-max-vs-nvidia-dgx-spark-for-local-ai-bandwidth-watts-and-real-198n",
+      "https://dev.to/_5641bfd26c43aa2add69d/mac-mini-m4-vs-mac-studio-m5-max-vs-nvidia-dgx-spark-for-local-ai-bandwidth-watts-and-real-198n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi",
+      "https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi"
     ],
     "alerted": false
   }
