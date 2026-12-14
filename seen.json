@@ -1,56 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/clevaa/ai-tutors-that-draw-while-they-explain-2026-compared-47bb",
-      "https://dev.to/clevaa/ai-tutors-that-draw-while-they-explain-2026-compared-47bb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50802843",
-      "https://mouthfle.hahamoment.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50802246",
-      "https://getfrostbyte.dev/?via=hn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-3379",
-      "https://dev.to/voice_developer/the-rise-of-ai-narration-in-publishing-3379"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aiinnovationstudio/your-rss-to-podcast-automation-will-break-at-5000-characters-heres-the-make-elevenlabs-50a5",
-      "https://dev.to/aiinnovationstudio/your-rss-to-podcast-automation-will-break-at-5000-characters-heres-the-make-elevenlabs-50a5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci",
-      "https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci",
-      "https://getknowhow.dev/tools/claude-md-generator"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3",
-      "https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
       "https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
       "https://antiaifilter.app/"
@@ -3508,6 +3458,56 @@
     "keys": [
       "community:https://www.producthunt.com/products/filament-3",
       "https://producthunt.com/products/filament-3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/github-vs-qoder",
+      "https://startupcredit.ai/vs/github-vs-qoder"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains",
+      "https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/higgsfield-ai-vs-jetbrains",
+      "https://startupcredit.ai/vs/higgsfield-ai-vs-jetbrains"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/qoder-vs-grok-bot-free-trial",
+      "https://startupcredit.ai/vs/qoder-vs-grok-bot-free-trial"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredit.ai/vs/krea-ai-inc-vs-openai",
+      "https://startupcredit.ai/vs/krea-ai-inc-vs-openai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988858",
+      "https://ozbargain.com.au/node/988858",
+      "https://workbuddy.ai/pricing?fromSource=intl.25961947.25961947.25961947"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50888578",
+      "https://github.com/fattymango/gegen"
     ],
     "alerted": false
   }
