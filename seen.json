@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/ethereums-22-weekly-slide-shakes-trader-confidence-dragging-altcoin-market-cap-below-880b-2569",
-      "https://dev.to/yagyaraj_sharma_6cd410179/ethereums-22-weekly-slide-shakes-trader-confidence-dragging-altcoin-market-cap-below-880b-2569"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/revolutionizing-file-exploration-a-free-alternative-to-windows-file-explorer-2618",
-      "https://dev.to/yagyaraj_sharma_6cd410179/revolutionizing-file-exploration-a-free-alternative-to-windows-file-explorer-2618"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hon6/when-a-coding-agent-asks-a-question-you-should-be-able-to-read-the-plan-first-kiteline-34971-16kp",
-      "https://dev.to/hon6/when-a-coding-agent-asks-a-question-you-should-be-able-to-read-the-plan-first-kiteline-34971-16kp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ericgitangu/agentplane-a-multi-agent-planner-i-can-actually-audit-3476",
-      "https://dev.to/ericgitangu/agentplane-a-multi-agent-planner-i-can-actually-audit-3476"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tntetsu/reviewing-ai-assisted-development-with-ai-vanishing-logs-lagging-git-and-conflicting-memories--53fh",
-      "https://dev.to/tntetsu/reviewing-ai-assisted-development-with-ai-vanishing-logs-lagging-git-and-conflicting-memories--53fh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/deanwperkins/status/2130043267274141811",
       "https://x.com/deanwperkins/status/2130043267274141811"
     ],
@@ -3508,6 +3473,41 @@
     "keys": [
       "community:https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi",
       "https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/patentscanai/what-a-patent-invalidity-search-costs-in-2026-48l9",
+      "https://dev.to/patentscanai/what-a-patent-invalidity-search-costs-in-2026-48l9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rootscan/claude-code-security-review-vs-your-live-site-closing-the-gap-before-launch-2o6k",
+      "https://dev.to/rootscan/claude-code-security-review-vs-your-live-site-closing-the-gap-before-launch-2o6k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl",
+      "https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lingwei_zheng_297dc7de04d/compare-cursor-and-github-copilot-on-the-same-checkout-bug-34d2",
+      "https://dev.to/lingwei_zheng_297dc7de04d/compare-cursor-and-github-copilot-on-the-same-checkout-bug-34d2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67",
+      "https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67"
     ],
     "alerted": false
   }
