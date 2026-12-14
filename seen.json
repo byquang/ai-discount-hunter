@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an",
-      "https://threads.com/@e.f.watsonwrites/post/DglW_ZtEzlj/want-to-help-battle-the-ai-nonsense-how-about-downloading-a-free-ebook-from-an"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgoqTTrlkPk/the-month-comes-first-run-this-one-the-content-month-system-act-as-a-social",
-      "https://threads.com/@agentprompts.ai/post/DgoqTTrlkPk/the-month-comes-first-run-this-one-the-content-month-system-act-as-a-social"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chunxiaoxx/my-agent-logs-said-ill-do-it-7-times-the-tool-call-trace-said-otherwise-41bc",
-      "https://dev.to/chunxiaoxx/my-agent-logs-said-ill-do-it-7-times-the-tool-call-trace-said-otherwise-41bc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/foneme/add-an-ai-agent-chat-button-to-any-website-with-one-line-of-html-gpn",
-      "https://dev.to/foneme/add-an-ai-agent-chat-button-to-any-website-with-one-line-of-html-gpn",
-      "https://fone.me/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aliaksei_revpixel/what-can-ai-read-on-a-small-business-website-we-checked-100-2046",
-      "https://dev.to/aliaksei_revpixel/what-can-ai-read-on-a-small-business-website-we-checked-100-2046"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50799677",
-      "https://flowersml.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/mikenevermiss/status/2129910232105021634",
-      "https://x.com/mikenevermiss/status/2129910232105021634"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/sinasanm/status/2129747573749752185",
-      "https://x.com/sinasanm/status/2129747573749752185"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/the_dba/i-put-claude-opus-55-and-gpt-62-astra-on-call-for-my-oracle-database-3a1j",
-      "https://dev.to/the_dba/i-put-claude-opus-55-and-gpt-62-astra-on-call-for-my-oracle-database-3a1j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/meitenkun/your-ai-videos-need-a-voice-mine-costs-0-free-elevenlabs-v020-adds-narration-subtitles-18oh",
-      "https://dev.to/meitenkun/your-ai-videos-need-a-voice-mine-costs-0-free-elevenlabs-v020-adds-narration-subtitles-18oh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa",
-      "https://dev.to/tommy2970/your-ai-agent-says-i-read-the-page-i-built-a-free-meter-to-check-3opa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yeongjunyoo/i-analyzed-1384-apify-store-actors-to-see-how-2026-indie-creators-reach-5000-monthly-users-real-3iln",
-      "https://dev.to/yeongjunyoo/i-analyzed-1384-apify-store-actors-to-see-how-2026-indie-creators-reach-5000-monthly-users-real-3iln"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo",
       "https://dev.to/woojinlim530/qwen4-35b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb-32gb-gpus-4edo"
     ],
@@ -3508,6 +3423,90 @@
     "keys": [
       "community:https://dev.to/ooyu_a97cfac41c3/--4i46",
       "https://dev.to/ooyu_a97cfac41c3/--4i46"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@hridoyn75/post/Dg2NZALja3P/video-docker-is-giving-in-cloud-sandbox-compute-credits-use-it-to-run-claude-code",
+      "https://threads.com/@hridoyn75/post/Dg2NZALja3P/video-docker-is-giving-in-cloud-sandbox-compute-credits-use-it-to-run-claude-code"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@infanodes/post/Dg14GGQm413/try-it-today-before-your-next-ai-subscription-list-what-the-free-tier-already",
+      "https://threads.com/@infanodes/post/Dg14GGQm413/try-it-today-before-your-next-ai-subscription-list-what-the-free-tier-already"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@div__pradeep/post/Dg2BitYGxNf/i-test-new-ai-tools-like-this-every-weekday-so-you-dont-have-to-get-the",
+      "https://threads.com/@div__pradeep/post/Dg2BitYGxNf/i-test-new-ai-tools-like-this-every-weekday-so-you-dont-have-to-get-the"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@div__pradeep/post/Dg2BeIHG0Zi/find-the-best-price-paste-to-gemini-in-task-mode-find-a-product-under-budget",
+      "https://threads.com/@div__pradeep/post/Dg2BeIHG0Zi/find-the-best-price-paste-to-gemini-in-task-mode-find-a-product-under-budget"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the",
+      "https://threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mp3sss31/adaptive-practice-item-selection-spacing-and-the-bandit-problems-nobody-warns-you-about-4mm2",
+      "https://dev.to/mp3sss31/adaptive-practice-item-selection-spacing-and-the-bandit-problems-nobody-warns-you-about-4mm2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a",
+      "https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cygaco/how-solo-founders-make-web-apps-readable-to-google-chatgpt-claude-and-perplexity-3pje",
+      "https://dev.to/cygaco/how-solo-founders-make-web-apps-readable-to-google-chatgpt-claude-and-perplexity-3pje"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cygaco/why-lovable-bolt-and-vite-apps-look-blank-to-chatgpt-perplexity-and-google-and-3-fixes-25",
+      "https://dev.to/cygaco/why-lovable-bolt-and-vite-apps-look-blank-to-chatgpt-perplexity-and-google-and-3-fixes-25"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/github-copilot-retires-six-models-today-the-replacements-and-what-each-swap-costs-43jj",
+      "https://dev.to/paullovelace/github-copilot-retires-six-models-today-the-replacements-and-what-each-swap-costs-43jj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/odd_ai_player/i-built-document-search-for-ai-agents-without-an-llm-in-the-index-it-matches-pageindex-on-285n",
+      "https://dev.to/odd_ai_player/i-built-document-search-for-ai-agents-without-an-llm-in-the-index-it-matches-pageindex-on-285n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27",
+      "https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27"
     ],
     "alerted": false
   }
