@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j",
-      "https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-gemini-4-live-for-beginners-free-guide-2026-2fd9",
-      "https://dev.to/aitoolsteps/how-to-use-gemini-4-live-for-beginners-free-guide-2026-2fd9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50811721",
-      "https://hitpdx.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50812281",
-      "https://news.ycombinator.com/item?id=50812281"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50812421",
-      "https://misento.app/agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/google-antigravity-vs-qoder",
-      "https://startupcredit.ai/vs/google-antigravity-vs-qoder"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freetierfinder.com/use/coding-agents",
-      "https://freetierfinder.com/use/coding-agents"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/wispr-ai-inc-vs-jio",
-      "https://startupcredits.org/vs/wispr-ai-inc-vs-jio"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/agentrouter-vs-grok-bot-free-trial",
-      "https://startupcredit.ai/vs/agentrouter-vs-grok-bot-free-trial"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/seaart-ai-vs-bolt-new",
-      "https://startupcredits.org/vs/seaart-ai-vs-bolt-new"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/merlin-ai-vs-agentrouter",
-      "https://startupcredits.org/vs/merlin-ai-vs-agentrouter"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredits.org/vs/manus-ai-vs-agentrouter",
       "https://startupcredits.org/vs/manus-ai-vs-agentrouter"
     ],
@@ -3509,6 +3432,83 @@
     "keys": [
       "community:https://www.producthunt.com/products/sakana-fugu",
       "https://producthunt.com/products/sakana-fugu"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/for/ai-developers",
+      "https://startupcredits.org/for/ai-developers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freevpslab.com/posts/free-ai-coding-tools",
+      "https://freevpslab.com/posts/free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetierfinder.com/compare/best-free-ai-coding-tools",
+      "https://freetierfinder.com/compare/best-free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html",
+      "https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/resources/qoder",
+      "https://startupcredits.org/resources/qoder"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ribbonpost.com/category/developer-tools",
+      "https://ribbonpost.com/category/developer-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/topics/vibe-coding",
+      "https://startupcredits.org/topics/vibe-coding"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/luzanovdm/why-finance-trackers-replaced-the-todo-app-as-softwares-favorite-weekend-project-3gp2",
+      "https://dev.to/luzanovdm/why-finance-trackers-replaced-the-todo-app-as-softwares-favorite-weekend-project-3gp2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i",
+      "https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/depizo/how-to-evaluate-an-ai-resume-builder-before-you-trust-it-with-your-developer-cv-4goh",
+      "https://dev.to/depizo/how-to-evaluate-an-ai-resume-builder-before-you-trust-it-with-your-developer-cv-4goh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50926444",
+      "https://caratrank.com/"
     ],
     "alerted": false
   }
