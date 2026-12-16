@@ -69,6 +69,7 @@ jobs:
             python -m promo_hunter
           fi
       - name: Save hunt state
+        id: save_state
         if: ${{ !cancelled() && (steps.hunt.outcome == 'success' || steps.hunt.outcome == 'failure') }}
         run: |
           git add -- seen.json
@@ -82,3 +83,23 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update promo hunt state'
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - name: Report unhandled hunt failure
+        if: ${{ failure() && inputs.test_telegram != true && steps.hunt.outputs.failure_handled != 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SAVE_STATE_OUTCOME: ${{ steps.save_state.outcome }}
+        run: |
+          if [[ -z "${TELEGRAM_BOT_TOKEN//[[:space:]]/}" || -z "${TELEGRAM_CHAT_ID//[[:space:]]/}" ]]; then
+            echo "Could not send scan failure alert: Telegram is not configured"
+            exit 0
+          fi
+          reason="Could not start or complete the scan"
+          if [[ "$SAVE_STATE_OUTCOME" == failure ]]; then
+            reason="Could not save scan state"
+          fi
+          if ! curl --fail --silent --output /dev/null --connect-timeout 5 --max-time 20 \
+            --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=Scan failed: $reason" \
+            "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage"; then
+            echo "Could not send scan failure alert via Telegram"
+          fi
