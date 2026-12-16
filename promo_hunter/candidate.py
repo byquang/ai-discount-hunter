@@ -6,6 +6,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 X_EPOCH_MS = 1288834974657
 X_STATUS_PATH = re.compile(r"^/(?:i/web|[^/]+)/status/([0-9]{1,19})(?:/|$)")
 REDDIT_POST_PATH = re.compile(r"/(?:r/[^/]+/)?comments/([a-z0-9]+)(?:/[^/]+)?/?", re.IGNORECASE)
+CLAUDE_RELEASE_NOTES = "https://platform.claude.com/docs/en/release-notes/overview"
+RELEASE_DATE_ANCHOR = re.compile(r"[a-z]+-[0-9]{1,2}-[0-9]{4}")
 
 
 def web_url(value: object) -> str | None:
@@ -37,7 +39,12 @@ def url_key(url: str) -> str:
     ]
     host = parts.netloc.lower().removeprefix("www.")
     host = host.removesuffix(":443") if parts.scheme == "https" else host.removesuffix(":80")
-    return urlunsplit(("https", host, parts.path.rstrip("/") or "/", urlencode(sorted(query)), ""))
+    path = parts.path.rstrip("/") or "/"
+    fragment = (
+        parts.fragment if f"https://{host}{path}" == CLAUDE_RELEASE_NOTES
+        and RELEASE_DATE_ANCHOR.fullmatch(parts.fragment) else ""
+    )
+    return urlunsplit(("https", host, path, urlencode(sorted(query)), fragment))
 
 
 def x_post_time(url: str) -> datetime | None:

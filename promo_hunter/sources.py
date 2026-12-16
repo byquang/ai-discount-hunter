@@ -1,15 +1,17 @@
 import logging
+import re
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from typing import Literal
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
 
 import requests
 
-from .candidate import Candidate, reddit_post_id, web_url, x_post_time
+from .candidate import CLAUDE_RELEASE_NOTES, Candidate, reddit_post_id, web_url, x_post_time
 
 SUBREDDITS = ("ClaudeAI", "OpenAI", "cursor", "LocalLLaMA", "vibecoding", "ArtificialInteligence")
 HN_URL = "https://hn.algolia.com/api/v1/search_by_date"
@@ -33,14 +35,20 @@ OFFICIAL_FEEDS = {
     "Cloudflare": "https://blog.cloudflare.com/rss/",
     "Microsoft Foundry": "https://devblogs.microsoft.com/foundry/feed/",
     "AWS Machine Learning": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "Devin / Windsurf": "https://devin.ai/rss.xml",
 }
 COMMUNITY_FEEDS = {
     "Product Hunt": "https://www.producthunt.com/feed",
     "DEV Community (AI)": "https://dev.to/feed/tag/ai",
+    "Lobsters (AI)": "https://lobste.rs/t/ai.rss",
 }
 DEAL_FEEDS = {
     "OzBargain (AI)": "https://www.ozbargain.com.au/tag/artificial-intelligence/feed",
 }
+ANTHROPIC_NEWS = "https://www.anthropic.com/news"
+ANTHROPIC_ROOT_ARTICLE = re.compile(r"/[a-z0-9]+(?:-[a-z0-9]+)*/?")
+CLAUDE_RELEASE_HEADINGS = re.compile(r"^### ([A-Z][a-z]+ [0-9]{1,2}, [0-9]{4})[ \t]*$", re.MULTILINE)
+MARKDOWN_LINK = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+)\)")
 COMMUNITY_WINDOW = timedelta(days=2)
 PROMOTION_WINDOW = timedelta(days=14)
 MAX_FEED_BYTES = 2 * 1024 * 1024
@@ -184,9 +192,7 @@ def feed_posts(raw: bytes, since: datetime, now: datetime, prefix: str) -> list[
     return posts
 
 
-def fetch_feed(
-    session: requests.Session, url: str, since: datetime, now: datetime, prefix: str
-) -> list[Candidate]:
+def fetch_source(session: requests.Session, url: str) -> bytes:
     with session.get(url, stream=True, timeout=FEED_TIMEOUT, allow_redirects=False) as response:
         response.raise_for_status()
         if response.status_code != 200:
@@ -196,7 +202,125 @@ def fetch_feed(
             payload.extend(chunk)
             if len(payload) > MAX_FEED_BYTES:
                 raise ValueError("Feed too large")
-        return feed_posts(bytes(payload), since, now, prefix)
+        return bytes(payload)
+
+
+def fetch_feed(
+    session: requests.Session, url: str, since: datetime, now: datetime, prefix: str
+) -> list[Candidate]:
+    return feed_posts(fetch_source(session, url), since, now, prefix)
+
+
+class AnthropicNews(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.rows: list[tuple[str, str, str, str]] = []
+        self.depth = 0
+        self.anchor = ""
+        self.url = ""
+        self.field = ""
+        self.fields: dict[str, list[str]] = {}
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "li":
+            if self.depth:
+                self.depth += 1
+            elif "data-listing-row" in dict(attrs):
+                self.depth = 1
+                self.anchor = self.url = self.field = ""
+                self.fields = {}
+        if not self.depth:
+            return
+        if tag == "a":
+            self.anchor = dict(attrs).get("href") or ""
+        if tag == "h3" and not self.url:
+            if self.anchor.startswith(("/news/", "/research/", "/engineering/")) or ANTHROPIC_ROOT_ARTICLE.fullmatch(
+                self.anchor
+            ):
+                self.url = urljoin(ANTHROPIC_NEWS, self.anchor)
+        if tag in {"time", "p"} or (tag == "h3" and self.url):
+            if tag not in self.fields:
+                self.field = tag
+                self.fields[tag] = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == self.field:
+            self.field = ""
+        if tag == "a":
+            self.anchor = ""
+        if tag == "li" and self.depth:
+            self.depth -= 1
+            if self.depth == 0 and self.url:
+                title, body, date = (
+                    " ".join("".join(self.fields.get(field, [])).split()) for field in ("h3", "p", "time")
+                )
+                if title and date:
+                    self.rows.append((self.url, title, body, date))
+
+    def handle_data(self, data: str) -> None:
+        if self.field:
+            self.fields[self.field].append(data)
+
+
+def anthropic_news_posts(raw: bytes, since: datetime, now: datetime) -> list[Candidate]:
+    parser = AnthropicNews()
+    parser.feed(raw.decode("utf-8", errors="replace"))
+    parser.close()
+    posts = {}
+    parsed = False
+    for url, title, text, date in parser.rows:
+        try:
+            day = datetime.strptime(date, "%b %d, %Y").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if not web_url(url):
+            continue
+        parsed = True
+        if since <= day <= now:
+            posts[url] = Candidate(f"official:{url}", title[:350], text[:1800], url, updated=day)
+    if not parsed:
+        raise ValueError("Missing dated Anthropic news posts")
+    return list(posts.values())
+
+
+def claude_release_posts(raw: bytes, since: datetime, now: datetime) -> list[Candidate]:
+    markdown = raw.decode("utf-8", errors="replace")
+    headings = list(CLAUDE_RELEASE_HEADINGS.finditer(markdown))
+    if not headings:
+        raise ValueError("Missing Claude Platform release headings")
+    posts = []
+    for index, heading in enumerate(headings):
+        label = heading[1]
+        try:
+            day = datetime.strptime(label, "%B %d, %Y").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if not since <= day <= now:
+            continue
+        end = headings[index + 1].start() if index + 1 < len(headings) else len(markdown)
+        section = markdown[heading.end():end].split("\n## ", 1)[0]
+        body = " ".join(MARKDOWN_LINK.sub(r"\1", section).split())[:1800]
+        links = (url for match in MARKDOWN_LINK.finditer(section) if (url := web_url(match[2])))
+        url = CLAUDE_RELEASE_NOTES + "#" + label.lower().replace(",", "").replace(" ", "-")
+        if body:
+            posts.append(Candidate(
+                f"official:{url}", f"Claude Platform release notes: {label}", body, url,
+                links=tuple(dict.fromkeys(links))[:8], updated=day,
+            ))
+    return posts
+
+
+OFFICIAL_LISTINGS = (
+    ("Anthropic News", ANTHROPIC_NEWS, anthropic_news_posts),
+    ("Claude Platform release notes", CLAUDE_RELEASE_NOTES + ".md", claude_release_posts),
+)
+
+
+def fetch_listing(
+    session: requests.Session, url: str, since: datetime, now: datetime,
+    parser: Callable[[bytes, datetime, datetime], list[Candidate]],
+) -> list[Candidate]:
+    return parser(fetch_source(session, url), since, now)
 
 
 def web_posts(results: list[dict], scope: SearchScope = "social") -> list[Candidate]:
@@ -332,7 +456,7 @@ def discover(
 
     if feeds != "none":
         feeds_to_check = [
-            (label, url, cutoff, prefix)
+            (f"{label} feed", cutoff, fetch_feed, (session, url, cutoff, now, prefix))
             for prefix, group, cutoff in (
                 ("official", OFFICIAL_FEEDS, promo_since),
                 ("community", COMMUNITY_FEEDS, community_since),
@@ -340,10 +464,14 @@ def discover(
             )
             for label, url in group.items()
         ]
+        feeds_to_check.extend(
+            (label, promo_since, fetch_listing, (session, url, promo_since, now, parser))
+            for label, url, parser in OFFICIAL_LISTINGS
+        )
         if feeds == "rotating":
             feeds_to_check = feeds_to_check[now.astimezone(timezone.utc).hour % 2::2]
-        for label, url, cutoff, prefix in feeds_to_check:
-            ingest(f"{label} feed", cutoff, fetch_feed, session, url, cutoff, now, prefix)
+        for label, cutoff, fetch, args in feeds_to_check:
+            ingest(label, cutoff, fetch, *args)
     for query in HN_QUERIES:
         if not ingest("Hacker News", community_since, fetch_hn, query):
             break

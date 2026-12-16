@@ -8,8 +8,9 @@ from unittest.mock import Mock, patch
 import requests
 
 from promo_hunter.sources import (
-    COMMUNITY_FEEDS, DEAL_FEEDS, HN_QUERIES, HN_URL, OFFICIAL_FEEDS, SUBREDDITS, discover, feed_posts,
-    fetch_web, hn_posts, scheduled_web_scope, web_posts,
+    COMMUNITY_FEEDS, DEAL_FEEDS, HN_QUERIES, HN_URL, OFFICIAL_FEEDS, OFFICIAL_LISTINGS, SUBREDDITS,
+    anthropic_news_posts, claude_release_posts, discover, feed_posts, fetch_web, hn_posts,
+    scheduled_web_scope, web_posts,
 )
 from promo_hunter.state import reserve_search_hour
 
@@ -60,6 +61,34 @@ OZB_RSS = b"""<rss xmlns:ozb="https://www.ozbargain.com.au"><channel>
 <pubDate>Fri, 20 Nov 2026 08:00:00 +1100</pubDate>
 <ozb:meta url="https://vendor.example/future" starting="2026-11-22T00:00:00+11:00"/></item>
 </channel></rss>"""
+ANTHROPIC_HTML = b"""<ul>
+<li data-listing-row="recent">
+<a href="/news/free-credits"><span><h3>Free credits &amp; tools</h3></span></a>
+<a href="/news/free-credits"><span><p>Claim free credits through Monday.</p></span></a>
+<a href="/news/announcements">Announcements</a><time>Nov 20, 2026</time>
+<div><a href="/news/free-credits"><h3>Duplicate title</h3></a></div></li>
+<li data-listing-row="old"><a href="/news/old"><h3>Old news</h3></a><time>Nov 1, 2026</time></li>
+<li data-listing-row="future"><a href="/news/future"><h3>Future news</h3></a><time>Nov 22, 2026</time></li>
+<li><a href="/news/unrelated"><h3>Unrelated list</h3></a><time>Nov 20, 2026</time></li>
+</ul>"""
+CLAUDE_MARKDOWN = b"""# Claude Platform release notes
+
+## November 2026
+
+### November 20, 2026
+
+* [Claim credits](https://platform.claude.com/offer) through Monday.
+
+### November 19, 2026
+
+* Another Claude Console release.
+
+## October 2026
+
+### October 31, 2026
+
+* Old offer.
+"""
 
 
 def rss_response(body):
@@ -90,6 +119,10 @@ class SourceTests(unittest.TestCase):
                 return hn
             if url in DEAL_FEEDS.values():
                 return rss_response(OZB_RSS)
+            if url == "https://www.anthropic.com/news":
+                return rss_response(ANTHROPIC_HTML)
+            if url == "https://platform.claude.com/docs/en/release-notes/overview.md":
+                return rss_response(CLAUDE_MARKDOWN)
             return rss_response(community if url in COMMUNITY_FEEDS.values() else RSS)
 
         session.get.side_effect = fetch
@@ -97,7 +130,7 @@ class SourceTests(unittest.TestCase):
         self.assertFalse(result.partial)
         posts = result.candidates
         official = [post for post in posts if post.source_id.startswith("official:")]
-        self.assertEqual(len(official), len(OFFICIAL_FEEDS))
+        self.assertEqual(len(official), len(OFFICIAL_FEEDS) + 3)
         self.assertEqual(official[0].published, datetime(2026, 11, 17, 16, tzinfo=timezone.utc))
         self.assertEqual(official[0].links, ("https://vendor.example/claim",))
         deals = [post for post in posts if post.source_id.startswith("community:")]
@@ -106,8 +139,11 @@ class SourceTests(unittest.TestCase):
         self.assertLess(deals[-1].published, SINCE)
         self.assertEqual(deals[-1].url, "https://www.ozbargain.com.au/node/42")
         self.assertEqual([post.source_id for post in posts if post.source_id.startswith("hn:")], ["hn:42"] * 5)
-        feed_count = len(OFFICIAL_FEEDS) + len(COMMUNITY_FEEDS) + len(DEAL_FEEDS)
+        feed_count = len(OFFICIAL_FEEDS) + len(COMMUNITY_FEEDS) + len(DEAL_FEEDS) + len(OFFICIAL_LISTINGS)
         self.assertEqual(session.get.call_count, feed_count + len(HN_QUERIES))
+        urls = {call.args[0] for call in session.get.call_args_list[:feed_count]}
+        self.assertIn("https://devin.ai/rss.xml", urls)
+        self.assertIn("https://lobste.rs/t/ai.rss", urls)
         for call in session.get.call_args_list[feed_count:]:
             self.assertEqual(call.args, (HN_URL,))
             self.assertEqual(call.kwargs["params"]["numericFilters"], f"created_at_i>{int(SINCE.timestamp())}")
@@ -117,17 +153,62 @@ class SourceTests(unittest.TestCase):
         session = Mock()
         session.get.return_value.json.return_value = {"hits": []}
         local = timezone(timedelta(hours=5))
-        with patch("promo_hunter.sources.fetch_feed", return_value=[]) as fetch:
+        with patch("promo_hunter.sources.fetch_feed", return_value=[]) as fetch, patch(
+            "promo_hunter.sources.fetch_listing", return_value=[]
+        ) as listing:
             discover(session, NOW.astimezone(local), feeds="rotating")
-            even = {call.args[1] for call in fetch.call_args_list}
+            even = {call.args[1] for call in fetch.call_args_list + listing.call_args_list}
             fetch.reset_mock()
+            listing.reset_mock()
             discover(session, NOW + timedelta(hours=1), feeds="rotating")
-            odd = {call.args[1] for call in fetch.call_args_list}
+            odd = {call.args[1] for call in fetch.call_args_list + listing.call_args_list}
         self.assertTrue(even)
         self.assertTrue(odd)
         self.assertFalse(even & odd)
-        self.assertEqual(even | odd, {*OFFICIAL_FEEDS.values(), *COMMUNITY_FEEDS.values(), *DEAL_FEEDS.values()})
+        self.assertEqual(even | odd, {
+            *OFFICIAL_FEEDS.values(), *COMMUNITY_FEEDS.values(), *DEAL_FEEDS.values(),
+            *(url for _, url, _ in OFFICIAL_LISTINGS),
+        })
         self.assertLessEqual(abs(len(even) - len(odd)), 1)
+
+    def test_anthropic_news_uses_dated_rows_and_keeps_claim_timing_unknown(self):
+        post, = anthropic_news_posts(ANTHROPIC_HTML, SINCE, NOW)
+        self.assertEqual(post.url, "https://www.anthropic.com/news/free-credits")
+        self.assertEqual(post.title, "Free credits & tools")
+        self.assertEqual(post.text, "Claim free credits through Monday.")
+        self.assertEqual(post.freshness, datetime(2026, 11, 20, tzinfo=timezone.utc))
+        self.assertIsNone(post.source_published)
+
+    def test_anthropic_news_accepts_root_article_paths_only_in_news_cards(self):
+        html = ANTHROPIC_HTML.replace(b"/news/free-credits", b"/claude-fable-and-mythos-5-2").replace(
+            b"/news/unrelated", b"/about"
+        )
+        post, = anthropic_news_posts(html, SINCE, NOW)
+        self.assertEqual(post.url, "https://www.anthropic.com/claude-fable-and-mythos-5-2")
+
+    def test_claude_release_sections_have_distinct_seen_keys_and_keep_link_evidence(self):
+        first, second = claude_release_posts(CLAUDE_MARKDOWN, SINCE, NOW)
+        self.assertTrue(first.url.endswith("#november-20-2026"))
+        self.assertEqual(first.text, "* Claim credits through Monday.")
+        self.assertEqual(first.links, ("https://platform.claude.com/offer",))
+        self.assertTrue(set(first.keys).isdisjoint(second.keys))
+        self.assertIsNone(first.source_published)
+
+    def test_unrecognized_listings_are_partial_without_breaking_rss_discovery(self):
+        session = Mock()
+        hn = Mock()
+        hn.json.return_value = {"hits": []}
+        session.get.side_effect = lambda url, **_: (
+            hn if url == HN_URL else rss_response(
+                b"<html>Unexpected listing</html>" if url in {u for _, u, _ in OFFICIAL_LISTINGS} else RSS
+            )
+        )
+        with self.assertLogs("promo_hunter.sources", level="WARNING") as logs:
+            result = discover(session, NOW)
+        self.assertTrue(result.candidates)
+        self.assertTrue(result.partial)
+        self.assertIn("Anthropic News unavailable (ValueError)", logs.output[0])
+        self.assertIn("Claude Platform release notes unavailable (ValueError)", logs.output[1])
 
     def test_atom_uses_alternate_url_and_preserves_html_and_xhtml_evidence(self):
         offer, edit = feed_posts(ATOM, SINCE, NOW, "official")
