@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "hn:50808318",
-      "https://apps.apple.com/us/app/mathdojo/id6820043175"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50807836",
-      "https://reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50807748",
-      "https://isitlegitreviews.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50807654",
-      "https://workwing.io/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/huhbyteai",
-      "https://producthunt.com/products/huhbyteai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50807715",
-      "https://news.ycombinator.com/item?id=50807715"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@brightchuksm/post/DgqixPgjqvj/video-claudes-month-ultra-plan-is-free-for-months-and-claude-can-now-make-seedance",
-      "https://threads.com/@brightchuksm/post/DgqixPgjqvj/video-claudes-month-ultra-plan-is-free-for-months-and-claude-can-now-make-seedance"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/justinpennington/your-notes-column-is-a-schema-migration-nobody-wrote-4eb5",
-      "https://dev.to/justinpennington/your-notes-column-is-a-schema-migration-nobody-wrote-4eb5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kondasviktor/i-let-claude-and-cursor-build-on-floot-heres-what-held-up-4m9d",
-      "https://dev.to/kondasviktor/i-let-claude-and-cursor-build-on-floot-heres-what-held-up-4m9d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50810173",
-      "https://aarecords.tech/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl",
       "https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl"
     ],
@@ -3510,5 +3426,89 @@
       "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/rubenhassid/status/2133170300556550268",
+      "https://x.com/rubenhassid/status/2133170300556550268"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/semichenkko/status/2132879777447223643",
+      "https://x.com/semichenkko/status/2132879777447223643"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/andreysuperior/status/2132774403695898648",
+      "https://x.com/andreysuperior/status/2132774403695898648"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@alimirza2k/post/DhAcsHEiFuJ/git-hub-version-control-free-claude-coding-mo-namecheap-domain-yr-cloudflare",
+      "https://threads.com/@alimirza2k/post/DhAcsHEiFuJ/git-hub-version-control-free-claude-coding-mo-namecheap-domain-yr-cloudflare"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@hridoyn75/post/Dg7l2TymPU-/k-free-ai-tokens-a-month-no-card-cosmics-free-plan-is-forever-k-in-k-out-ai",
+      "https://threads.com/@hridoyn75/post/Dg7l2TymPU-/k-free-ai-tokens-a-month-no-card-cosmics-free-plan-is-forever-k-in-k-out-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.net/@nvllionn",
+      "https://threads.net/@nvllionn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@sabrina_ramonov/post/Dg6HiGuHVeg/this-is-how-you-get-the-free-ai-editor-open-claude-code-grok-bot-or-chat-gpt",
+      "https://threads.com/@sabrina_ramonov/post/Dg6HiGuHVeg/this-is-how-you-get-the-free-ai-editor-open-claude-code-grok-bot-or-chat-gpt"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for",
+      "https://threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@rubenhassid/post/Dg63AiqEaPf/do-not-upgrade-your-claude-plan-to-month-just-because-you-keep-hitting-the",
+      "https://threads.com/@rubenhassid/post/Dg63AiqEaPf/do-not-upgrade-your-claude-plan-to-month-just-because-you-keep-hitting-the"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/crawler-waste-freshness/",
+      "https://blog.cloudflare.com/crawler-waste-freshness"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock"
+    ],
+    "alerted": false
   }
 ]
