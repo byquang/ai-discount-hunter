@@ -287,6 +287,28 @@ class ScanTests(unittest.TestCase):
             self.assertEqual(main(), 1)
         self.send_message.assert_not_called()
 
+    def test_gemini_error_logs_diagnostics_without_secrets(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        self.classify.side_effect = APIError(400, {"error": {
+            "status": "INVALID_ARGUMENT",
+            "message": "Request rejected for fake-key at https://example.test/generate?key=fake-key&trace=private",
+            "details": [
+                {"reason": "API_KEY_INVALID", "metadata": {"service": "unlogged-metadata"}},
+                {"reason": "SECOND_REASON"},
+                {"fieldViolations": []},
+            ],
+        }})
+
+        with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+            self.assertEqual(main(), 1)
+
+        self.assertEqual(logs.output, [
+            "ERROR:promo_hunter.__main__:Gemini returned HTTP 400; status='INVALID_ARGUMENT'; "
+            "message='Request rejected for [redacted] at https://example.test/generate?[redacted]'; "
+            "reasons=['API_KEY_INVALID', 'SECOND_REASON']",
+        ])
+        self.send_message.assert_not_called()
+
     def test_telegram_connection_test_only_sends_its_english_test_message(self):
         with patch.object(sys, "argv", ["promo_hunter", "--test-telegram"]):
             self.assertEqual(main(), 0)
