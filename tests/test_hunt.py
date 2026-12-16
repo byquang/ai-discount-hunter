@@ -172,6 +172,13 @@ class ScanTests(unittest.TestCase):
             setattr(self, name, setup.start())
             self.addCleanup(setup.stop)
 
+    def mock_groq_response(self, status, payload):
+        setup = patch("requests.Session.post")
+        post = setup.start()
+        self.addCleanup(setup.stop)
+        post.return_value = Mock(status_code=status, **{"json.return_value": payload})
+        return post
+
     def test_no_candidates_sends_one_update_without_classification(self):
         self.discover.return_value = DiscoveryResult([])
         self.assertEqual(main(), 0)
@@ -308,6 +315,87 @@ class ScanTests(unittest.TestCase):
             "reasons=['API_KEY_INVALID', 'SECOND_REASON']",
         ])
         self.send_message.assert_not_called()
+
+    def test_groq_is_not_called_when_gemini_succeeds(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        self.classify.return_value = [None]
+        post = self.mock_groq_response(200, {})
+        with patch.dict(os.environ, {"GROQ_API_KEY": "fake-groq-key"}):
+            self.assertEqual(main(), 0)
+        self.classify.assert_called_once()
+        post.assert_not_called()
+
+    def test_groq_classifies_the_same_batch_after_gemini_http_error(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        self.classify.side_effect = APIError(400, {"error": {"status": "FAILED_PRECONDITION"}})
+        post = self.mock_groq_response(200, {
+            "choices": [{"message": {"content": json.dumps({"verdicts": [VERDICT]})}}],
+        })
+        with patch.dict(os.environ, {"GROQ_API_KEY": "fake-groq-key", "GITHUB_EVENT_NAME": "schedule"}):
+            with patch("promo_hunter.__main__.datetime") as clock, self.assertLogs(
+                "promo_hunter.__main__", level="ERROR"
+            ) as logs:
+                clock.now.return_value = NOW
+                self.assertEqual(main(), 0)
+        self.assertIn("Gemini returned HTTP 400", logs.output[0])
+        self.classify.assert_called_once()
+        post.assert_called_once()
+        self.assertEqual(post.call_args.args, ("https://api.groq.com/openai/v1/chat/completions",))
+        request = post.call_args.kwargs
+        self.assertEqual(request["headers"], {"Authorization": "Bearer fake-groq-key"})
+        self.assertFalse(request["allow_redirects"])
+        self.assertEqual(request["json"]["model"], "openai/gpt-oss-120b")
+        self.assertEqual(request["json"]["response_format"], {"type": "json_object"})
+        self.assertEqual(json.loads(request["json"]["messages"][1]["content"])["posts"][0]["source_url"], POST.url)
+        self.assertEqual(self.send_message.call_args.args[-1], format_alert(OFFER))
+        self.assertTrue(Seen(self.seen.path).contains(POST.keys, alerted_only=True))
+
+    def test_groq_only_uses_model_override(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        post = self.mock_groq_response(200, {
+            "choices": [{"message": {"content": json.dumps({"verdicts": [VERDICT | {"approved": False}]})}}],
+        })
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "", "GROQ_API_KEY": "fake-groq-key", "GROQ_MODEL": "override"}):
+            self.assertEqual(main(), 0)
+        self.classify.assert_not_called()
+        self.assertEqual(post.call_args.kwargs["json"]["model"], "override")
+        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+
+    def test_both_providers_fail_without_alerting_or_marking_candidates_seen(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        self.classify.side_effect = ValueError("Unusable verdict")
+        self.mock_groq_response(401, {"error": {
+            "type": "invalid_request_error",
+            "message": "Invalid fake-groq-key at https://example.test/v1?trace=private",
+            "code": "invalid_api_key",
+        }})
+        with patch.dict(os.environ, {"GROQ_API_KEY": "fake-groq-key"}):
+            with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+                self.assertEqual(main(), 1)
+        self.assertEqual(logs.output, [
+            "ERROR:promo_hunter.__main__:Gemini classification failed (ValueError)",
+            "ERROR:promo_hunter.__main__:Groq returned HTTP 401; status='invalid_request_error'; "
+            "message='Invalid [redacted] at https://example.test/v1?[redacted]'; reasons=['invalid_api_key']",
+        ])
+        self.send_message.assert_not_called()
+        self.assertFalse(Seen(self.seen.path).contains(POST.keys))
+
+    def test_groq_incomplete_verdicts_fail_validation(self):
+        self.discover.return_value = DiscoveryResult([POST])
+        self.mock_groq_response(200, {"choices": [{"message": {"content": '{"verdicts": []}'}}]})
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "", "GROQ_API_KEY": "fake-groq-key"}):
+            with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+                self.assertEqual(main(), 1)
+        self.assertIn("Groq classification failed (ValueError)", logs.output[0])
+        self.send_message.assert_not_called()
+        self.assertFalse(Seen(self.seen.path).contains(POST.keys))
+
+    def test_missing_both_classifier_keys_keeps_existing_error(self):
+        with patch.dict(os.environ, {"GEMINI_API_KEY": ""}):
+            with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+                self.assertEqual(main(), 1)
+        self.assertIn("Missing required environment variables: GEMINI_API_KEY", logs.output[0])
+        self.discover.assert_not_called()
 
     def test_telegram_connection_test_only_sends_its_english_test_message(self):
         with patch.object(sys, "argv", ["promo_hunter", "--test-telegram"]):

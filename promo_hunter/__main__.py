@@ -10,7 +10,16 @@ import requests
 from google.genai.errors import APIError
 
 from .candidate import Candidate, url_key
-from .filtering import DEFAULT_MODEL, MAX_BATCH, Offer, classify, keyword_score
+from .filtering import (
+    DEFAULT_GROQ_MODEL,
+    DEFAULT_MODEL,
+    MAX_BATCH,
+    GroqAPIError,
+    Offer,
+    classify,
+    classify_groq,
+    keyword_score,
+)
 from .sources import discover, scheduled_web_scope
 from .state import Seen, reserve_search_hour
 from .telegram import TelegramError, format_alert, format_empty_scan, send_message
@@ -18,24 +27,52 @@ from .telegram import TelegramError, format_alert, format_empty_scan, send_messa
 LOG = logging.getLogger(__name__)
 
 
-def log_gemini_error(exc: APIError, api_key: str) -> None:
+def log_provider_error(
+    provider: str, code: int, status: object, message: object, reasons: list[object], api_key: str
+) -> None:
     def redact(value: object) -> str | None:
         if not isinstance(value, str):
             return None
         value = re.sub(r"""\?[^\s<>"']+""", "?[redacted]", value)
         return value.replace(api_key, "[redacted]") if api_key else value
 
+    LOG.error(
+        "%s returned HTTP %s; status=%r; message=%r; reasons=%r",
+        provider, code, redact(status), redact(message),
+        [text for reason in reasons if (text := redact(reason)) is not None],
+    )
+
+
+def log_gemini_error(exc: APIError, api_key: str) -> None:
     payload = exc.details
     error = payload.get("error", payload) if isinstance(payload, dict) else None
     details = error.get("details") if isinstance(error, dict) else None
     reasons = [
-        reason for detail in details
-        if isinstance(detail, dict) and (reason := redact(detail.get("reason"))) is not None
+        detail.get("reason") for detail in details if isinstance(detail, dict)
     ] if isinstance(details, list) else []
-    LOG.error(
-        "Gemini returned HTTP %s; status=%r; message=%r; reasons=%r",
-        exc.code, redact(exc.status), redact(exc.message), reasons,
-    )
+    log_provider_error("Gemini", exc.code, exc.status, exc.message, reasons, api_key)
+
+
+def classify_batch(
+    session: requests.Session, env: dict[str, str], batch: list[Candidate], now: datetime
+) -> list[Offer | None] | None:
+    if gemini_key := env["GEMINI_API_KEY"]:
+        try:
+            return classify(gemini_key, env["GEMINI_MODEL"] or DEFAULT_MODEL, batch, now)
+        except APIError as exc:
+            log_gemini_error(exc, gemini_key)
+        except Exception as exc:
+            LOG.error("Gemini classification failed (%s)", type(exc).__name__)
+    if groq_key := env["GROQ_API_KEY"]:
+        try:
+            return classify_groq(session, groq_key, env["GROQ_MODEL"] or DEFAULT_GROQ_MODEL, batch, now)
+        except GroqAPIError as exc:
+            log_provider_error(
+                "Groq", exc.code, exc.error.get("type"), exc.error.get("message"), [exc.error.get("code")], groq_key
+            )
+        except Exception as exc:
+            LOG.error("Groq classification failed (%s)", type(exc).__name__)
+    return None
 
 
 def select_candidates(
@@ -107,10 +144,10 @@ def main() -> int:
 
     env = {name: os.getenv(name, "").strip() for name in (
         "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GEMINI_API_KEY", "GEMINI_MODEL",
-        "TAVILY_API_KEY", "BRAVE_API_KEY",
+        "GROQ_API_KEY", "GROQ_MODEL", "TAVILY_API_KEY", "BRAVE_API_KEY",
     )}
     required = ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"]
-    if not args.test_telegram:
+    if not args.test_telegram and not env["GROQ_API_KEY"]:
         required.append("GEMINI_API_KEY")
     missing = [key for key in required if not env[key]]
     if missing:
@@ -140,7 +177,9 @@ def main() -> int:
             sent = 0
             if batch:
                 try:
-                    offers = classify(env["GEMINI_API_KEY"], env["GEMINI_MODEL"] or DEFAULT_MODEL, batch, now)
+                    offers = classify_batch(session, env, batch, now)
+                    if offers is None:
+                        return 1
                     sent = process_batch(batch, offers, seen, notify)
                 finally:
                     seen.save()
@@ -148,8 +187,6 @@ def main() -> int:
                 notify(format_empty_scan(result.partial))
             LOG.info("Classified %s of %s source results; sent %s alerts", len(batch), len(candidates), sent)
             return 0
-        except APIError as exc:
-            log_gemini_error(exc, env["GEMINI_API_KEY"])
         except TelegramError as exc:
             LOG.error("%s", exc)
         except Exception as exc:
