@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
-      "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/bubble-maker",
-      "https://producthunt.com/products/bubble-maker"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/coreyganim/status/2130300334098493644",
-      "https://x.com/coreyganim/status/2130300334098493644"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/garlotic/status/2129989267782865154",
-      "https://x.com/garlotic/status/2129989267782865154"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8",
-      "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-      "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/ai-tool-deals-for-december-2026-only-the-ones-the-vendor-actually-confirms-4g2o",
-      "https://dev.to/rankedbytask/ai-tool-deals-for-december-2026-only-the-ones-the-vendor-actually-confirms-4g2o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j",
       "https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j"
     ],
@@ -3509,6 +3460,55 @@
     "keys": [
       "hn:50896936",
       "https://ledachat.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/tabbit-3",
+      "https://producthunt.com/products/tabbit-3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+      "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/sakana-fugu",
+      "https://producthunt.com/products/sakana-fugu"
     ],
     "alerted": false
   }
