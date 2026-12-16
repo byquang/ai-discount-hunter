@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "hn:50813547",
-      "https://flyrun.aethersummon.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rishuatgithub/introducing-koonj-know-your-data-archive-cold-files-and-bring-them-back-when-you-need-them-1o28",
-      "https://dev.to/rishuatgithub/introducing-koonj-know-your-data-archive-cold-files-and-bring-them-back-when-you-need-them-1o28"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mikefluff/perplexity-brings-its-computer-agent-to-local-nvidia-hardware-378n",
-      "https://dev.to/mikefluff/perplexity-brings-its-computer-agent-to-local-nvidia-hardware-378n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/richardlemon/writing-decisions-for-a-future-ai-assistant-4gb9",
-      "https://dev.to/richardlemon/writing-decisions-for-a-future-ai-assistant-4gb9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37",
       "https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37"
     ],
@@ -3509,6 +3460,56 @@
     "keys": [
       "community:https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn",
       "https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/handwritingtotextconverter/convert-handwritten-notes-to-text-free-a-practical-step-by-step-guide-4kpi",
+      "https://dev.to/handwritingtotextconverter/convert-handwritten-notes-to-text-free-a-practical-step-by-step-guide-4kpi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k",
+      "https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j",
+      "https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j",
+      "https://painpointsolved.pages.dev/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hongrong_lianghrope_dc/how-to-budget-multi-model-ai-video-renders-across-magi-2-veo-31-and-kling-40-1oc6",
+      "https://dev.to/hongrong_lianghrope_dc/how-to-budget-multi-model-ai-video-renders-across-magi-2-veo-31-and-kling-40-1oc6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc",
+      "https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hiapi/i-batch-generated-christmas-cards-with-one-api-and-three-image-models-44e",
+      "https://dev.to/hiapi/i-batch-generated-christmas-cards-with-one-api-and-three-image-models-44e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni",
+      "https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni"
     ],
     "alerted": false
   }
