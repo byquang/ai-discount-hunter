@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
-      "https://dev.to/hu_kosan_0a67352d6de8ce24/building-a-100-browser-local-anti-ai-filter-in-typescript-html5-canvas-zero-server-uploads-52hc",
-      "https://antiaifilter.app/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ivan_skinner_d2c88c2bcc8c/my-llm-app-kept-breaking-when-a-provider-went-down-so-i-built-a-fallback-router-5217",
-      "https://dev.to/ivan_skinner_d2c88c2bcc8c/my-llm-app-kept-breaking-when-a-provider-went-down-so-i-built-a-fallback-router-5217"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026",
-      "https://shiprank.co.uk/guides/best-free-ai-coding-tools-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Tegadesigns/status/2130016105708257755",
-      "https://x.com/Tegadesigns/status/2130016105708257755"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i",
-      "https://dev.to/rambozambo/how-to-trial-an-mcp-server-before-you-pay-run-real-work-keep-the-record-c7i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a",
-      "https://dev.to/agent-room/make-claude-code-and-codex-review-each-others-work-in-5-minutes-no-install-325a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@leadpages/post/DgqLe7sGPXy/we-extended-cyber-week-same-offer-up-to-off-your-first-year-on-every-annual",
-      "https://threads.com/@leadpages/post/DgqLe7sGPXy/we-extended-cyber-week-same-offer-up-to-off-your-first-year-on-every-annual"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/the-developer-guide-to-voice-cloning-technology-32d3",
-      "https://dev.to/voice_developer/the-developer-guide-to-voice-cloning-technology-32d3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nora_podium/how-to-manage-claude-code-codex-cursor-and-opencode-from-one-place-2026-43m0",
-      "https://dev.to/nora_podium/how-to-manage-claude-code-codex-cursor-and-opencode-from-one-place-2026-43m0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50805240",
-      "https://warmerthan.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50805029",
-      "https://ritual.from81.app/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/soutalab/muses-browser-umgebungen-trennen-umgebung-2-fur-die-arbeit-reservieren-auf-die-es-ankommt-phm",
-      "https://dev.to/soutalab/muses-browser-umgebungen-trennen-umgebung-2-fur-die-arbeit-reservieren-auf-die-es-ankommt-phm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j",
       "https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j"
     ],
@@ -3508,6 +3423,91 @@
     "keys": [
       "hn:50888578",
       "https://github.com/fattymango/gegen"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.onewavehq.com/free-ai-credits",
+      "https://onewavehq.com/free-ai-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers",
+      "https://aifree.dev/offers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://emergent.sh/learn/best-free-ai-coding-agents",
+      "https://emergent.sh/learn/best-free-ai-coding-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52",
+      "https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/ai-gateway/models/arrow-2.5"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway"
     ],
     "alerted": false
   }
