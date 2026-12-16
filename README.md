@@ -6,7 +6,7 @@ Finds time-limited free credits, free paid-plan months, and 100%-off offers for 
 
 1. Set up at least one classifier. Create a [Gemini API key](https://aistudio.google.com/apikey) in a **free-tier project without billing**, a [Groq API key](https://console.groq.com/keys), or both. Gemini is tried first when configured; Groq is used if Gemini is unconfigured or cannot classify the batch.
    - Gemini defaults to `gemini-3.5-flash-lite`. To override it, set the Actions **variable** `GEMINI_MODEL` to a compatible model.
-   - Groq defaults to `llama-3.3-70b-versatile`. To override it, set the Actions **variable** `GROQ_MODEL` to a [Groq model that supports JSON Object Mode](https://console.groq.com/docs/structured-outputs#json-object-mode).
+   - Groq defaults to `openai/gpt-oss-120b`. To override it, set the Actions **variable** `GROQ_MODEL` to a [Groq model that supports JSON Object Mode](https://console.groq.com/docs/structured-outputs#json-object-mode).
 2. Create a Telegram bot with [BotFather](https://t.me/BotFather). Send the new bot `/start`, or add it to your destination group and send it a command. Use [getUpdates](https://core.telegram.org/bots/api#getupdates) to read the destination's `message.chat.id`; don't share the bot token or paste it into a chat. For a channel, add the bot as an admin with permission to post and use the channel's `@username` or numeric ID.
 3. Add these [repository Actions secrets](https://github.com/byquang/ai-discount-hunter/settings/secrets/actions):
 

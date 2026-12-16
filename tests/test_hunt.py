@@ -344,7 +344,7 @@ class ScanTests(unittest.TestCase):
         request = post.call_args.kwargs
         self.assertEqual(request["headers"], {"Authorization": "Bearer fake-groq-key"})
         self.assertFalse(request["allow_redirects"])
-        self.assertEqual(request["json"]["model"], "llama-3.3-70b-versatile")
+        self.assertEqual(request["json"]["model"], "openai/gpt-oss-120b")
         self.assertEqual(request["json"]["response_format"], {"type": "json_object"})
         self.assertEqual(json.loads(request["json"]["messages"][1]["content"])["posts"][0]["source_url"], POST.url)
         self.assertEqual(self.send_message.call_args.args[-1], format_alert(OFFER))

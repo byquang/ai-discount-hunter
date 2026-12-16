@@ -10,7 +10,7 @@ from google.genai import types
 from .candidate import Candidate
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
-DEFAULT_GROQ_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
 GROQ_COMPLETIONS_URL = "https://api.groq.com/openai/v1/chat/completions"
 MAX_BATCH = 12
 STRONG = re.compile(
