@@ -179,6 +179,13 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(post.freshness, datetime(2026, 11, 20, tzinfo=timezone.utc))
         self.assertIsNone(post.source_published)
 
+    def test_anthropic_news_accepts_root_article_paths_only_in_news_cards(self):
+        html = ANTHROPIC_HTML.replace(b"/news/free-credits", b"/claude-fable-and-mythos-5-2").replace(
+            b"/news/unrelated", b"/about"
+        )
+        post, = anthropic_news_posts(html, SINCE, NOW)
+        self.assertEqual(post.url, "https://www.anthropic.com/claude-fable-and-mythos-5-2")
+
     def test_claude_release_sections_have_distinct_seen_keys_and_keep_link_evidence(self):
         first, second = claude_release_posts(CLAUDE_MARKDOWN, SINCE, NOW)
         self.assertTrue(first.url.endswith("#november-20-2026"))

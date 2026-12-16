@@ -46,6 +46,7 @@ DEAL_FEEDS = {
     "OzBargain (AI)": "https://www.ozbargain.com.au/tag/artificial-intelligence/feed",
 }
 ANTHROPIC_NEWS = "https://www.anthropic.com/news"
+ANTHROPIC_ROOT_ARTICLE = re.compile(r"/[a-z0-9]+(?:-[a-z0-9]+)*/?")
 CLAUDE_RELEASE_HEADINGS = re.compile(r"^### ([A-Z][a-z]+ [0-9]{1,2}, [0-9]{4})[ \t]*$", re.MULTILINE)
 MARKDOWN_LINK = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+)\)")
 COMMUNITY_WINDOW = timedelta(days=2)
@@ -232,8 +233,11 @@ class AnthropicNews(HTMLParser):
             return
         if tag == "a":
             self.anchor = dict(attrs).get("href") or ""
-        if tag == "h3" and self.anchor.startswith(("/news/", "/research/", "/engineering/")) and not self.url:
-            self.url = urljoin(ANTHROPIC_NEWS, self.anchor)
+        if tag == "h3" and not self.url:
+            if self.anchor.startswith(("/news/", "/research/", "/engineering/")) or ANTHROPIC_ROOT_ARTICLE.fullmatch(
+                self.anchor
+            ):
+                self.url = urljoin(ANTHROPIC_NEWS, self.anchor)
         if tag in {"time", "p"} or (tag == "h3" and self.url):
             if tag not in self.fields:
                 self.field = tag
