@@ -1,6 +1,7 @@
 import argparse
 import logging
 import os
+import re
 from collections.abc import Callable
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,6 +16,26 @@ from .state import Seen, reserve_search_hour
 from .telegram import TelegramError, format_alert, format_empty_scan, send_message
 
 LOG = logging.getLogger(__name__)
+
+
+def log_gemini_error(exc: APIError, api_key: str) -> None:
+    def redact(value: object) -> str | None:
+        if not isinstance(value, str):
+            return None
+        value = re.sub(r"""\?[^\s<>"']+""", "?[redacted]", value)
+        return value.replace(api_key, "[redacted]") if api_key else value
+
+    payload = exc.details
+    error = payload.get("error", payload) if isinstance(payload, dict) else None
+    details = error.get("details") if isinstance(error, dict) else None
+    reasons = [
+        reason for detail in details
+        if isinstance(detail, dict) and (reason := redact(detail.get("reason"))) is not None
+    ] if isinstance(details, list) else []
+    LOG.error(
+        "Gemini returned HTTP %s; status=%r; message=%r; reasons=%r",
+        exc.code, redact(exc.status), redact(exc.message), reasons,
+    )
 
 
 def select_candidates(
@@ -128,7 +149,7 @@ def main() -> int:
             LOG.info("Classified %s of %s source results; sent %s alerts", len(batch), len(candidates), sent)
             return 0
         except APIError as exc:
-            LOG.error("Gemini returned HTTP %s; check key, model availability and free-tier quota", exc.code)
+            log_gemini_error(exc, env["GEMINI_API_KEY"])
         except TelegramError as exc:
             LOG.error("%s", exc)
         except Exception as exc:
