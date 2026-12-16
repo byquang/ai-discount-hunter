@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredits.org/vs/manus-ai-vs-agentrouter",
-      "https://startupcredits.org/vs/manus-ai-vs-agentrouter"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/agentrouter-vs-muse-ai",
-      "https://startupcredits.org/vs/agentrouter-vs-muse-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial",
       "https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "hn:50926444",
       "https://caratrank.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@shipped_ai",
+      "https://threads.com/@shipped_ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway"
     ],
     "alerted": false
   }
