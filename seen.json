@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j",
-      "https://dev.to/soutalab/zwei-inoffizielle-wege-muse-in-discord-zu-nutzen-ein-open-source-bot-und-mcp-konnektoren-1c7j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aiera.blog/openai-chatgpt-enterprise-california-agencies",
-      "https://aiera.blog/openai-chatgpt-enterprise-california-agencies"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50805617",
-      "https://news.ycombinator.com/item?id=50805617"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/weave",
-      "https://producthunt.com/products/weave"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/DataChaz/status/2130231920353263740",
-      "https://x.com/DataChaz/status/2130231920353263740"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/pryzmat_tech/status/2130227056751300651",
-      "https://x.com/pryzmat_tech/status/2130227056751300651"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@rubenhassid/post/DgrT2sLkXE6/not-to-be-a-nerd-or-anything-but-the-people-who-build-claude-code-grok-are",
-      "https://threads.com/@rubenhassid/post/DgrT2sLkXE6/not-to-be-a-nerd-or-anything-but-the-people-who-build-claude-code-grok-are"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/viberankdev/we-added-an-mcp-server-to-our-launch-directory-here-is-what-the-agent-cannot-do-jjh",
-      "https://dev.to/viberankdev/we-added-an-mcp-server-to-our-launch-directory-here-is-what-the-agent-cannot-do-jjh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
-      "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/soma_samakeforgo_46ce543/plan-operationnel-distribution-tout-azimut-mxeomfch-3g1e",
-      "https://dev.to/soma_samakeforgo_46ce543/plan-operationnel-distribution-tout-azimut-mxeomfch-3g1e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi",
-      "https://dev.to/paullovelace/github-copilot-fusion-is-now-generally-available-the-multi-model-router-that-tops-the-coding-agent-opi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/987980",
-      "https://ozbargain.com.au/node/987980",
-      "https://tencentcloud.com/act/pro/workbuddy?fromSource=intl.25953895.25953895.25953895"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "hn:50808318",
       "https://apps.apple.com/us/app/mathdojo/id6820043175"
     ],
@@ -3510,5 +3425,90 @@
       "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://thegrantindex.com/guides/ai-coding-and-developer-workflow-credits-for-startups",
+      "https://thegrantindex.com/guides/ai-coding-and-developer-workflow-credits-for-startups"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.nodeloc.com/en/n/ai",
+      "https://nodeloc.com/en/n/ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/vs/37signals-llc-vs-jio",
+      "https://startupcredits.org/vs/37signals-llc-vs-jio"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.instagram.com/reel/DgjkEuEzNHg",
+      "https://instagram.com/reel/DgjkEuEzNHg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://koh.com/pages/promotion-t-cs",
+      "https://koh.com/pages/promotion-t-cs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lbonavina/i-built-a-windows-notes-app-everyone-asked-why-isnt-this-on-the-web-so-i-rebuilt-it-with-ai-9f7",
+      "https://dev.to/lbonavina/i-built-a-windows-notes-app-everyone-asked-why-isnt-this-on-the-web-so-i-rebuilt-it-with-ai-9f7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50920818",
+      "https://github.com/mathnotes-app/OpenNotes"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50915152",
+      "https://tranhoangtu-it.github.io/mcp-shield"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50910578",
+      "https://proxier.com/benchmarks/open-scraping"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50910180",
+      "https://terno.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50906086",
+      "https://github.com/Nutriterm/nutriterm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988985",
+      "https://ozbargain.com.au/node/988985",
+      "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+    ],
+    "alerted": true
   }
 ]
