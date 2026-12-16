@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl",
-      "https://dev.to/databasin/power-bi-copilot-retires-jan-15-what-changes-49gl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-      "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
-      "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://zentor.ai/blog/openclaw-alternative-free-2026-guide",
-      "https://zentor.ai/blog/openclaw-alternative-free-2026-guide"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.linkedin.com/pulse/four-always-on-ai-agents-shipped-six-weeks-here-which-aspinall--f9gve",
-      "https://linkedin.com/pulse/four-always-on-ai-agents-shipped-six-weeks-here-which-aspinall--f9gve"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://screenpipe.com/blog",
-      "https://screenpipe.com/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://nedzo.ai/blog",
-      "https://nedzo.ai/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://gradient-labs.ai/guides/evaluating-ai-agents-financial-services",
-      "https://gradient-labs.ai/guides/evaluating-ai-agents-financial-services"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
       "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html"
     ],
@@ -3508,6 +3452,63 @@
     "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
       "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-your-jupyter-notebook-is-not-a-writeup-8-hot-takes-for-data-scientists-sharing-l96",
+      "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-your-jupyter-notebook-is-not-a-writeup-8-hot-takes-for-data-scientists-sharing-l96"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/luv_kanodia_b0b9b54a1bc18/promptperfect-shut-down-and-aiprm-wants-20mo-here-is-what-actually-works-free-4chd",
+      "https://dev.to/luv_kanodia_b0b9b54a1bc18/promptperfect-shut-down-and-aiprm-wants-20mo-here-is-what-actually-works-free-4chd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yossuf_yahya_18a700ec83d8/why-i-built-halfdesk-turning-ai-workflows-into-real-apps-548i",
+      "https://dev.to/yossuf_yahya_18a700ec83d8/why-i-built-halfdesk-turning-ai-workflows-into-real-apps-548i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fathomnews/deepseek-nearly-matches-claude-at-coding-for-13-cents-a-task-p1n",
+      "https://dev.to/fathomnews/deepseek-nearly-matches-claude-at-coding-for-13-cents-a-task-p1n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987980",
+      "https://ozbargain.com.au/node/987980",
+      "https://workbuddy.ai/pricing?fromSource=intl.25977119.25977119.25977119"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50921022",
+      "https://helio.mihaicristian.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50905358",
+      "https://github.com/bloknayrb/tandem"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50896936",
+      "https://ledachat.com/"
     ],
     "alerted": false
   }
