@@ -22,9 +22,13 @@ from .filtering import (
 )
 from .sources import discover, scheduled_web_scope
 from .state import Seen, reserve_search_hour
-from .telegram import TelegramError, format_alert, format_empty_scan, send_message
+from .telegram import TelegramError, format_alert, format_empty_scan, format_failed_scan, send_message
 
 LOG = logging.getLogger(__name__)
+
+
+class ScanFailure(RuntimeError):
+    pass
 
 
 def log_provider_error(
@@ -43,7 +47,7 @@ def log_provider_error(
     )
 
 
-def log_gemini_error(exc: APIError, api_key: str) -> None:
+def log_gemini_error(exc: APIError, api_key: str) -> list[object]:
     payload = exc.details
     error = payload.get("error", payload) if isinstance(payload, dict) else None
     details = error.get("details") if isinstance(error, dict) else None
@@ -51,18 +55,25 @@ def log_gemini_error(exc: APIError, api_key: str) -> None:
         detail.get("reason") for detail in details if isinstance(detail, dict)
     ] if isinstance(details, list) else []
     log_provider_error("Gemini", exc.code, exc.status, exc.message, reasons, api_key)
+    return reasons
 
 
 def classify_batch(
     session: requests.Session, env: dict[str, str], batch: list[Candidate], now: datetime
-) -> list[Offer | None] | None:
+) -> list[Offer | None]:
+    failures = []
     if gemini_key := env["GEMINI_API_KEY"]:
         try:
             return classify(gemini_key, env["GEMINI_MODEL"] or DEFAULT_MODEL, batch, now)
         except APIError as exc:
-            log_gemini_error(exc, gemini_key)
+            reasons = log_gemini_error(exc, gemini_key)
+            hint = " rejected its API key," if any(
+                reason in ("API_KEY_INVALID", "API_KEY_EXPIRED") for reason in reasons
+            ) else ""
+            failures.append(f"Gemini{hint} HTTP {exc.code}")
         except Exception as exc:
             LOG.error("Gemini classification failed (%s)", type(exc).__name__)
+            failures.append(f"Gemini: {type(exc).__name__}")
     if groq_key := env["GROQ_API_KEY"]:
         try:
             return classify_groq(session, groq_key, env["GROQ_MODEL"] or DEFAULT_GROQ_MODEL, batch, now)
@@ -70,9 +81,12 @@ def classify_batch(
             log_provider_error(
                 "Groq", exc.code, exc.error.get("type"), exc.error.get("message"), [exc.error.get("code")], groq_key
             )
+            hint = " rejected its API key," if exc.error.get("code") == "invalid_api_key" else ""
+            failures.append(f"Groq{hint} HTTP {exc.code}")
         except Exception as exc:
             LOG.error("Groq classification failed (%s)", type(exc).__name__)
-    return None
+            failures.append(f"Groq: {type(exc).__name__}")
+    raise ScanFailure(f"Classification failed ({'; '.join(failures)})")
 
 
 def select_candidates(
@@ -147,20 +161,24 @@ def main() -> int:
         "GROQ_API_KEY", "GROQ_MODEL", "TAVILY_API_KEY", "BRAVE_API_KEY",
     )}
     required = ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"]
-    if not args.test_telegram and not env["GROQ_API_KEY"]:
-        required.append("GEMINI_API_KEY")
+    missing_classifier = not args.test_telegram and not (env["GEMINI_API_KEY"] or env["GROQ_API_KEY"])
     missing = [key for key in required if not env[key]]
     if missing:
+        if missing_classifier:
+            missing.append("GEMINI_API_KEY")
         LOG.error("Missing required environment variables: %s", ", ".join(missing))
         return 1
 
-    with requests.Session() as session:
-        def notify(text: str) -> None:
-            send_message(session, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"], text)
+    def notify(session: requests.Session, text: str) -> None:
+        send_message(session, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"], text)
 
-        try:
+    try:
+        if missing_classifier:
+            LOG.error("Missing required environment variables: GEMINI_API_KEY")
+            raise ScanFailure("No classifier API key is configured")
+        with requests.Session() as session:
             if args.test_telegram:
-                notify("*AI Promo Hunter:* Telegram connection test passed")
+                notify(session, "*AI Promo Hunter:* Telegram connection test passed")
                 return 0
             seen = Seen(Path("seen.json"))
             now = datetime.now(timezone.utc)
@@ -178,22 +196,37 @@ def main() -> int:
             if batch:
                 try:
                     offers = classify_batch(session, env, batch, now)
-                    if offers is None:
-                        return 1
-                    sent = process_batch(batch, offers, seen, notify)
+                    sent = process_batch(batch, offers, seen, lambda text: notify(session, text))
                 finally:
                     seen.save()
             if not sent:
-                notify(format_empty_scan(result.partial))
+                notify(session, format_empty_scan(result.partial))
             LOG.info("Classified %s of %s source results; sent %s alerts", len(batch), len(candidates), sent)
             return 0
-        except TelegramError as exc:
-            LOG.error("%s", exc)
-        except Exception as exc:
-            # Provider exceptions can contain request URLs or bodies; log only the failure type.
-            LOG.error("Hunt failed (%s)", type(exc).__name__)
+    except TelegramError as exc:
+        LOG.error("%s", exc)
         return 1
+    except ScanFailure as exc:
+        reason = str(exc)
+    except Exception as exc:
+        reason = f"Unexpected error ({type(exc).__name__})"
+        LOG.error("Hunt failed (%s)", type(exc).__name__)
+    if not args.test_telegram:
+        try:
+            with requests.Session() as session:
+                notify(session, format_failed_scan(reason))
+        except Exception as exc:
+            LOG.error("Could not send scan failure alert (%s)", type(exc).__name__)
+    return 1
+
+
+def cli() -> int:
+    result = main()
+    if result and (output := os.getenv("GITHUB_OUTPUT")):
+        with open(output, "a", encoding="utf-8") as stream:
+            stream.write("failure_handled=true\n")
+    return result
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(cli())

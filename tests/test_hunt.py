@@ -13,7 +13,7 @@ import requests
 from google import genai
 from google.genai.errors import APIError
 
-from promo_hunter.__main__ import main, process_batch, select_candidates
+from promo_hunter.__main__ import cli, main, process_batch, select_candidates
 from promo_hunter.candidate import Candidate, url_key, web_url
 from promo_hunter.filtering import MAX_BATCH, Offer, classify, keyword_score, parse_verdicts
 from promo_hunter.sources import DiscoveryResult
@@ -282,17 +282,21 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(self.send_message.call_args.args[-1], format_alert(OFFER))
 
     def test_total_source_failure_does_not_send_an_empty_update(self):
-        self.discover.side_effect = RuntimeError("All promotion sources failed")
+        self.discover.side_effect = RuntimeError("https://example.test/?token=fake-key")
         with self.assertLogs("promo_hunter.__main__", level="ERROR"):
             self.assertEqual(main(), 1)
-        self.send_message.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(self.send_message.call_args.args[-1], r"Scan failed: Unexpected error \(RuntimeError\)")
 
     def test_classification_failure_does_not_send_an_empty_update(self):
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.side_effect = ValueError("Unusable verdict")
         with self.assertLogs("promo_hunter.__main__", level="ERROR"):
             self.assertEqual(main(), 1)
-        self.send_message.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(
+            self.send_message.call_args.args[-1], r"Scan failed: Classification failed \(Gemini: ValueError\)"
+        )
 
     def test_gemini_error_logs_diagnostics_without_secrets(self):
         self.discover.return_value = DiscoveryResult([POST])
@@ -314,7 +318,11 @@ class ScanTests(unittest.TestCase):
             "message='Request rejected for [redacted] at https://example.test/generate?[redacted]'; "
             "reasons=['API_KEY_INVALID', 'SECOND_REASON']",
         ])
-        self.send_message.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(
+            self.send_message.call_args.args[-1],
+            r"Scan failed: Classification failed \(Gemini rejected its API key, HTTP 400\)",
+        )
 
     def test_groq_is_not_called_when_gemini_succeeds(self):
         self.discover.return_value = DiscoveryResult([POST])
@@ -361,7 +369,7 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(post.call_args.kwargs["json"]["model"], "override")
         self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
 
-    def test_both_providers_fail_without_alerting_or_marking_candidates_seen(self):
+    def test_both_providers_fail_with_one_failure_alert_and_no_seen_candidates(self):
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.side_effect = ValueError("Unusable verdict")
         self.mock_groq_response(401, {"error": {
@@ -377,7 +385,11 @@ class ScanTests(unittest.TestCase):
             "ERROR:promo_hunter.__main__:Groq returned HTTP 401; status='invalid_request_error'; "
             "message='Invalid [redacted] at https://example.test/v1?[redacted]'; reasons=['invalid_api_key']",
         ])
-        self.send_message.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(
+            self.send_message.call_args.args[-1],
+            r"Scan failed: Classification failed \(Gemini: ValueError; Groq rejected its API key, HTTP 401\)",
+        )
         self.assertFalse(Seen(self.seen.path).contains(POST.keys))
 
     def test_groq_incomplete_verdicts_fail_validation(self):
@@ -387,7 +399,10 @@ class ScanTests(unittest.TestCase):
             with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
                 self.assertEqual(main(), 1)
         self.assertIn("Groq classification failed (ValueError)", logs.output[0])
-        self.send_message.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(
+            self.send_message.call_args.args[-1], r"Scan failed: Classification failed \(Groq: ValueError\)"
+        )
         self.assertFalse(Seen(self.seen.path).contains(POST.keys))
 
     def test_missing_both_classifier_keys_keeps_existing_error(self):
@@ -396,6 +411,42 @@ class ScanTests(unittest.TestCase):
                 self.assertEqual(main(), 1)
         self.assertIn("Missing required environment variables: GEMINI_API_KEY", logs.output[0])
         self.discover.assert_not_called()
+        self.send_message.assert_called_once()
+        self.assertEqual(self.send_message.call_args.args[-1], "Scan failed: No classifier API key is configured")
+
+    def test_telegram_delivery_failure_is_not_followed_by_a_failure_alert(self):
+        self.discover.return_value = DiscoveryResult([])
+        self.send_message.side_effect = TelegramError("Telegram sendMessage returned HTTP 403")
+        with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+            self.assertEqual(main(), 1)
+        self.send_message.assert_called_once()
+        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+        self.assertIn("Telegram sendMessage returned HTTP 403", logs.output[0])
+
+    def test_failed_telegram_failure_alert_does_not_retry(self):
+        self.discover.side_effect = RuntimeError("Unable to read sources")
+        self.send_message.side_effect = TelegramError("Telegram sendMessage returned HTTP 403")
+        with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
+            self.assertEqual(main(), 1)
+        self.send_message.assert_called_once()
+        self.assertIn("Could not send scan failure alert (TelegramError)", logs.output[-1])
+
+    def test_missing_telegram_configuration_does_not_try_to_send_alert(self):
+        with patch.dict(os.environ, {"TELEGRAM_CHAT_ID": ""}):
+            with self.assertLogs("promo_hunter.__main__", level="ERROR"):
+                self.assertEqual(main(), 1)
+        self.send_message.assert_not_called()
+
+    def test_cli_marks_handled_failure_for_actions_but_not_success(self):
+        output = self.seen.path.parent / "github-output"
+        self.discover.return_value = DiscoveryResult([])
+        with patch.dict(os.environ, {"GITHUB_OUTPUT": str(output)}):
+            self.assertEqual(cli(), 0)
+            self.assertFalse(output.exists())
+            self.discover.side_effect = RuntimeError("Unable to read sources")
+            with self.assertLogs("promo_hunter.__main__", level="ERROR"):
+                self.assertEqual(cli(), 1)
+        self.assertEqual(output.read_text(), "failure_handled=true\n")
 
     def test_telegram_connection_test_only_sends_its_english_test_message(self):
         with patch.object(sys, "argv", ["promo_hunter", "--test-telegram"]):

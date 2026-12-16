@@ -33,6 +33,10 @@ def format_empty_scan(partial: bool) -> str:
     return "*AI Promo Hunter:* No new promotions found in this scan"
 
 
+def format_failed_scan(reason: str) -> str:
+    return f"Scan failed: {escape(reason, 240)}"
+
+
 def send_message(session: requests.Session, token: str, chat_id: str, text: str) -> None:
     try:
         response = session.post(

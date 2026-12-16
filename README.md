@@ -38,7 +38,7 @@ Use [Gemini Free Tier](https://ai.google.dev/gemini-api/docs/pricing) or [Groq's
 
 ## Behavior
 
-Each completed hunt sends new offer alerts or one “No new promotions found” message. If some sources fail, the empty-scan message notes the reduced coverage. A hunt that fails before it can determine a result does not send an empty-scan message; see its GitHub Actions log.
+Each completed hunt sends new offer alerts or one “No new promotions found” message. If some sources fail, the empty-scan message notes the reduced coverage. A failed hunt attempts to send one “Scan failed: …” alert instead of an empty-scan message and still exits with an error. If Telegram is unavailable or not configured, check the GitHub Actions log. Jobs that GitHub never starts or cancels cannot send an alert.
 
 The bot looks back two days on community posts and up to 14 days on official feeds, OzBargain deals, and open-web search. OzBargain feed entries include merchant links and listing deadlines when available. The bot classifies up to 12 unseen candidates per run. Gemini retries temporary request failures up to twice before falling back to Groq if configured; both providers' verdicts are validated before anything is sent or marked as seen. The bot rejects expired offers, evergreen free tiers, paid discounts, and tutorials. For claim windows relative to a post (such as “within 24 hours”), it calculates the deadline from publication time and skips the offer if that time is unknown. X publication times come from post IDs. Alerts distinguish a claim link found in the source data from a link to the source post itself. Search and feed coverage is not exhaustive; verify an offer on the vendor's site before entering credentials or payment details.
 
