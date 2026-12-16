@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial",
-      "https://startupcredits.org/vs/agentrouter-vs-chatgpt-free-trial"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/agentrouter-vs-jetbrains",
-      "https://startupcredit.ai/vs/agentrouter-vs-jetbrains"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50813547",
       "https://flyrun.aethersummon.com/"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "official:https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
       "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6",
+      "https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn",
+      "https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn"
     ],
     "alerted": false
   }
