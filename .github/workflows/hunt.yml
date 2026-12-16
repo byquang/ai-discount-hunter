@@ -90,7 +90,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SAVE_STATE_OUTCOME: ${{ steps.save_state.outcome }}
         run: |
-          if [[ -z "${TELEGRAM_BOT_TOKEN//[[:space:]]/}" || -z "${TELEGRAM_CHAT_ID//[[:space:]]/}" ]]; then
+          trim() {
+            local value="$1"
+            value="${value#"${value%%[![:space:]]*}"}"
+            printf '%s' "${value%"${value##*[![:space:]]}"}"
+          }
+          TELEGRAM_BOT_TOKEN="$(trim "$TELEGRAM_BOT_TOKEN")"
+          TELEGRAM_CHAT_ID="$(trim "$TELEGRAM_CHAT_ID")"
+          if [[ -z "$TELEGRAM_BOT_TOKEN" || -z "$TELEGRAM_CHAT_ID" ]]; then
             echo "Could not send scan failure alert: Telegram is not configured"
             exit 0
           fi
