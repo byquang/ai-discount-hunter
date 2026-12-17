@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4",
-      "https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/saxon17/how-to-enrich-b2b-leads-in-clay-n8n-ai-agents-with-live-hiring-signals-tech-stack-soc-2-597h",
-      "https://dev.to/saxon17/how-to-enrich-b2b-leads-in-clay-n8n-ai-agents-with-live-hiring-signals-tech-stack-soc-2-597h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8",
-      "https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/PeterMcCrory/status/2130060531394572326",
-      "https://x.com/PeterMcCrory/status/2130060531394572326"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tatasunvip/i-made-my-stores-affiliate-program-fully-operable-by-ai-agents-heres-the-exact-walkthrough-13n8",
-      "https://dev.to/tatasunvip/i-made-my-stores-affiliate-program-fully-operable-by-ai-agents-heres-the-exact-walkthrough-13n8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_7a15d9ce5ce729f89a8d5/generate-capcut-davinci-resolve-cube-3d-luts-in-one-terminal-command-zero-dependency-python--4ggc",
-      "https://dev.to/_7a15d9ce5ce729f89a8d5/generate-capcut-davinci-resolve-cube-3d-luts-in-one-terminal-command-zero-dependency-python--4ggc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a",
       "https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a"
     ],
@@ -3510,6 +3468,48 @@
     "keys": [
       "web:https://www.threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free",
       "https://threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026",
+      "https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetierfinder.com/guides/free-ai-coding-assistants",
+      "https://freetierfinder.com/guides/free-ai-coding-assistants"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=Hslk0D4dXvE",
+      "https://youtube.com/watch?v=Hslk0D4dXvE"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/modeltunnel_ai_b65e9efdff/seedance-400-dollar-short-film-budget-breakdown-2397",
+      "https://dev.to/modeltunnel_ai_b65e9efdff/seedance-400-dollar-short-film-budget-breakdown-2397"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19",
+      "https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262",
+      "https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262"
     ],
     "alerted": false
   }
