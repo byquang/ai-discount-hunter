@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/fanfankp/status/2130213275748991070",
-      "https://x.com/fanfankp/status/2130213275748991070"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@leadgenman/video/DgrVaj5jV5B/video-most-ai-agents-do-the-same-handful-of-jobs-all-day-and-every-one-still-goes-to",
-      "https://threads.com/@leadgenman/video/DgrVaj5jV5B/video-most-ai-agents-do-the-same-handful-of-jobs-all-day-and-every-one-still-goes-to"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgrS3h1Eeud/dots-itu-bukan-saingan-cursor-codex-claude-code-dots-itu-mirip-muse-dari-meta",
-      "https://threads.com/@meta.ai/post/DgrS3h1Eeud/dots-itu-bukan-saingan-cursor-codex-claude-code-dots-itu-mirip-muse-dari-meta"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Suu766/status/2130167056666710342",
-      "https://x.com/Suu766/status/2130167056666710342"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/swordBluesy/status/2130149560727064867",
-      "https://x.com/swordBluesy/status/2130149560727064867"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@hoge764",
-      "https://threads.com/@hoge764"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9",
-      "https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
-      "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0",
       "https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0"
     ],
@@ -3510,6 +3454,62 @@
     "keys": [
       "hn:50939633",
       "https://mothersnsisters.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jeff_feldman_7ab3898/new-mac-for-elixir-and-phoenix-in-2026-8-things-id-install-before-mix-phxnew-livebook-30i8",
+      "https://dev.to/jeff_feldman_7ab3898/new-mac-for-elixir-and-phoenix-in-2026-8-things-id-install-before-mix-phxnew-livebook-30i8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://huggingface.co/blog/allenai/molmo3-vllm",
+      "https://huggingface.co/blog/allenai/molmo3-vllm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+      "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nlocoding/ptc-codebeamer-ai-features-2026-complete-guide-and-comparison-p4c",
+      "https://dev.to/nlocoding/ptc-codebeamer-ai-features-2026-complete-guide-and-comparison-p4c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fun_fun_19313eced54af3c68/automate-appointment-booking-5-stages-from-form-to-no-show-3fbk",
+      "https://dev.to/fun_fun_19313eced54af3c68/automate-appointment-booking-5-stages-from-form-to-no-show-3fbk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/edgrows_aivario/the-cheapest-way-to-code-with-claude-in-december-2026-plan-by-plan-221l",
+      "https://dev.to/edgrows_aivario/the-cheapest-way-to-code-with-claude-in-december-2026-plan-by-plan-221l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yzh317179958/self-hosted-zendesk-fin-ai-alternative-2026-cost-guide-317f",
+      "https://dev.to/yzh317179958/self-hosted-zendesk-fin-ai-alternative-2026-cost-guide-317f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2",
+      "https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2"
     ],
     "alerted": false
   }
