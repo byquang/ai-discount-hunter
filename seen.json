@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/QQTeng/status/2130454426712437019",
-      "https://x.com/QQTeng/status/2130454426712437019"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/Anewczs/status/2130432986906845464",
       "https://x.com/Anewczs/status/2130432986906845464"
     ],
@@ -3508,6 +3501,13 @@
     "keys": [
       "community:https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h",
       "https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk",
+      "https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk"
     ],
     "alerted": false
   }
