@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.cloudflare.com/project-quantum-leap/",
-      "https://blog.cloudflare.com/project-quantum-leap"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/infosware_pvt_o1/the-growing-role-of-artificial-intelligence-in-software-development-33b1",
-      "https://dev.to/infosware_pvt_o1/the-growing-role-of-artificial-intelligence-in-software-development-33b1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shin7725/i-tested-plucks-pay-per-call-apis-and-mcp-server-first-hand-heres-what-actually-happened-4001",
-      "https://dev.to/shin7725/i-tested-plucks-pay-per-call-apis-and-mcp-server-first-hand-heres-what-actually-happened-4001"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/abdullah_afzal/mcp-vs-api-for-ai-agents-what-an-mcp-server-costs-your-agent-3dle",
-      "https://dev.to/abdullah_afzal/mcp-vs-api-for-ai-agents-what-an-mcp-server-costs-your-agent-3dle"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl",
-      "https://dev.to/golemfactoryhq/hook-scores-and-an-ai-shopping-host-a-sellers-first-test-of-pluck-35pl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.producthunt.com/products/career-visibility-report-by-trove",
       "https://producthunt.com/products/career-visibility-report-by-trove"
     ],
@@ -3511,6 +3476,41 @@
     "keys": [
       "community:https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675",
       "https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Mr_Buzzoni/status/2133445839477481532",
+      "https://x.com/Mr_Buzzoni/status/2133445839477481532"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/semichenkko/status/2132879398340878731",
+      "https://x.com/semichenkko/status/2132879398340878731"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@aicreatorbase/post/DhCH-7LCFjg/bonus-part-hey-i-made-something-for-you-a-free-vault-of-prompts-and-guides-to",
+      "https://threads.com/@aicreatorbase/post/DhCH-7LCFjg/bonus-part-hey-i-made-something-for-you-a-free-vault-of-prompts-and-guides-to"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/caramel-2-3",
+      "https://producthunt.com/products/caramel-2-3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
     ],
     "alerted": false
   }
