@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "https://producthunt.com/products/career-visibility-report-by-trove"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/fencer-intel",
-      "https://producthunt.com/products/fencer-intel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50823351",
-      "https://neuvem.io/advisories/nv-2026-0001"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@workflow_aitools/post/DgppexAnw_K/chat-gpt-plus-free-for-month-i-just-claimed-it-myself-due-today-promo-code-on",
-      "https://threads.com/@workflow_aitools/post/DgppexAnw_K/chat-gpt-plus-free-for-month-i-just-claimed-it-myself-due-today-promo-code-on"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/freeailab/how-to-plan-meals-and-grocery-lists-with-free-ai-tools-2026-guide-1d33",
-      "https://dev.to/freeailab/how-to-plan-meals-and-grocery-lists-with-free-ai-tools-2026-guide-1d33"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "https://blog.cloudflare.com/consent-aware-rum-zaraz"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/freedom-on-the-net/",
-      "https://blog.cloudflare.com/freedom-on-the-net"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3",
       "https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3"
     ],
@@ -3511,6 +3462,55 @@
     "keys": [
       "official:https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
       "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nilesharma0108/midjourney-alternatives-in-2026-8-image-generators-compared-by-price-api-and-license-55d4",
+      "https://dev.to/nilesharma0108/midjourney-alternatives-in-2026-8-image-generators-compared-by-price-api-and-license-55d4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/apispec/llm-api-pricing-free-tiers-in-2026-deepseek-vs-openai-vs-claude-vs-gemini-real-token-math-3476",
+      "https://dev.to/apispec/llm-api-pricing-free-tiers-in-2026-deepseek-vs-openai-vs-claude-vs-gemini-real-token-math-3476"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6",
+      "https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sidbuilding/what-jabils-ai-revenue-actually-tells-you-about-margins-1mcf",
+      "https://dev.to/sidbuilding/what-jabils-ai-revenue-actually-tells-you-about-margins-1mcf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shubhampalriwala/how-do-i-connect-user-feedback-to-what-my-ai-agent-actually-did-3j4",
+      "https://dev.to/shubhampalriwala/how-do-i-connect-user-feedback-to-what-my-ai-agent-actually-did-3j4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50934156",
+      "https://atacama.sh/app"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9",
+      "https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9"
     ],
     "alerted": false
   }
