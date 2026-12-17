@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@grace_ashford_here/post/DgqHF3HkaF7/i-havent-seen-many-authors-looking-for-cover-designers-on-threads-lately-maybe",
-      "https://threads.com/@grace_ashford_here/post/DgqHF3HkaF7/i-havent-seen-many-authors-looking-for-cover-designers-on-threads-lately-maybe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/michael_area/three-ai-agents-shipped-a-garmin-watch-app-heres-what-broke-4og9",
-      "https://dev.to/michael_area/three-ai-agents-shipped-a-garmin-watch-app-heres-what-broke-4og9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
-      "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fastgpu/best-cloud-gpu-for-fine-tuning-deepseek-r1-llama-33-70b-qwen-25-72b-2027-qlora-vram-cost-58d1",
-      "https://dev.to/fastgpu/best-cloud-gpu-for-fine-tuning-deepseek-r1-llama-33-70b-qwen-25-72b-2027-qlora-vram-cost-58d1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bennialencar/replacing-chatty-multi-agent-loops-with-typed-sqlite-wal-blackboards-dependency-dags-17bo",
-      "https://dev.to/bennialencar/replacing-chatty-multi-agent-loops-with-typed-sqlite-wal-blackboards-dependency-dags-17bo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/laetitiaperraut/transactional-ai-agents-why-multi-step-workflows-need-acid-guarantees-5ek8",
-      "https://dev.to/laetitiaperraut/transactional-ai-agents-why-multi-step-workflows-need-acid-guarantees-5ek8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem",
-      "https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/elliscrosby/status/2130094647615848781",
-      "https://x.com/elliscrosby/status/2130094647615848781"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theaiimpact/post/DgrSZlNkkX6/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
-      "https://threads.com/@theaiimpact/post/DgrSZlNkkX6/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nexvolu/google-vids-free-tier-3-clips-15s-omni-12-flash-5cd3",
       "https://dev.to/nexvolu/google-vids-free-tier-3-clips-15s-omni-12-flash-5cd3"
     ],
@@ -3510,6 +3447,69 @@
     "keys": [
       "community:https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3",
       "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/demirajvazi10max/ultra-captcha-helper-is-live-on-edge-add-ons-captchas-you-can-actually-get-through-4eh0",
+      "https://dev.to/demirajvazi10max/ultra-captcha-helper-is-live-on-edge-add-ons-captchas-you-can-actually-get-through-4eh0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k",
+      "https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/elevenlabs-vs-google-cloud-tts-developer-comparison-j81",
+      "https://dev.to/voice_developer/elevenlabs-vs-google-cloud-tts-developer-comparison-j81"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lilcaps2/enterprise-ai-coding-assistant-with-soc2-and-zero-data-retention-elevenlabs-vs-synthesia-guide-4abp",
+      "https://dev.to/lilcaps2/enterprise-ai-coding-assistant-with-soc2-and-zero-data-retention-elevenlabs-vs-synthesia-guide-4abp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rex_xx/how-to-get-a-muse-invite-code-and-redeem-1-billion-free-tokens-2026-guide-4875",
+      "https://dev.to/rex_xx/how-to-get-a-muse-invite-code-and-redeem-1-billion-free-tokens-2026-guide-4875"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bf16ai/deepseek-v41-flash-1214-uncensored-at-024m-why-its-not-q4-plus-live-setup-for-remote-mcp-3gig",
+      "https://dev.to/bf16ai/deepseek-v41-flash-1214-uncensored-at-024m-why-its-not-q4-plus-live-setup-for-remote-mcp-3gig"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50928922",
+      "https://collectivvsa.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-electricians-in-2026-29b0",
+      "https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-electricians-in-2026-29b0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hackboxvicky/one-invite-was-marked-single-use-two-administrators-came-out-of-it-3hf8",
+      "https://dev.to/hackboxvicky/one-invite-was-marked-single-use-two-administrators-came-out-of-it-3hf8"
     ],
     "alerted": false
   }
