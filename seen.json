@@ -1,28 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/988193",
-      "https://ozbargain.com.au/node/988193",
-      "https://manus.im/app"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/coinbase/status/2130728158454505495",
-      "https://x.com/coinbase/status/2130728158454505495"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@techiboy96/post/DguG-r1iH04/essential-ai-plans-free-hours-transcription-month-pro-hours-month-or-year",
-      "https://threads.com/@techiboy96/post/DguG-r1iH04/essential-ai-plans-free-hours-transcription-month-pro-hours-month-or-year"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/alifar/googles-november-2026-core-update-what-the-30-site-analysis-suggests-to-audit-1816",
       "https://dev.to/alifar/googles-november-2026-core-update-what-the-30-site-analysis-suggests-to-audit-1816"
     ],
@@ -3511,6 +3489,27 @@
     "keys": [
       "hn:50936869",
       "https://impulselabs.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://replit.com/blog/openai-daybreak-early-access",
+      "https://replit.com/blog/openai-daybreak-early-access"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "https://vercel.com/blog/the-state-of-production-ai-in-2026"
     ],
     "alerted": false
   }
