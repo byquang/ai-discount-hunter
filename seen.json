@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a",
-      "https://dev.to/quinnh496/how-a-freelance-translator-used-ai-to-build-a-32-language-remote-job-board-on-cloudflare-free-tier-2e1a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rigeltools/subtitles-for-any-audio-or-video-via-api-srt-and-vtt-for-0006-a-minute-mj2",
-      "https://dev.to/rigeltools/subtitles-for-any-audio-or-video-via-api-srt-and-vtt-for-0006-a-minute-mj2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xiaogui917/i-tested-plucks-5-ai-product-host-against-arcads-and-creatify-an-honest-guide-for-shopify--1n7b",
-      "https://dev.to/xiaogui917/i-tested-plucks-5-ai-product-host-against-arcads-and-creatify-an-honest-guide-for-shopify--1n7b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50819523",
-      "https://imissit.com/articles/aol-free-trial-hours-by-year"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6",
       "https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6"
     ],
@@ -3510,6 +3482,34 @@
     "keys": [
       "community:https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262",
       "https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/san30/deepseek-v41-flash-1214-parallel-tool-calls-peak-hour-pricing-and-what-to-change-in-your-agent-442j",
+      "https://dev.to/san30/deepseek-v41-flash-1214-parallel-tool-calls-peak-hour-pricing-and-what-to-change-in-your-agent-442j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/seanbabalala/building-a-12-tool-streamable-http-remote-mcp-server-on-cloudflare-workers-zero-local-install-5hen",
+      "https://dev.to/seanbabalala/building-a-12-tool-streamable-http-remote-mcp-server-on-cloudflare-workers-zero-local-install-5hen"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sebbasstian/ai-hulud-worm-cach-kiem-tra-repo-cua-agent-lap-trinh-co-bi-nhiem-khong-1e3h",
+      "https://dev.to/sebbasstian/ai-hulud-worm-cach-kiem-tra-repo-cua-agent-lap-trinh-co-bi-nhiem-khong-1e3h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c",
+      "https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c"
     ],
     "alerted": false
   }
