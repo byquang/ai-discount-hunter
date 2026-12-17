@@ -1,63 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/OpenDesignHQ/status/2130666921200939117",
-      "https://x.com/OpenDesignHQ/status/2130666921200939117"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/godofprompt/status/2130324048467132592",
-      "https://x.com/godofprompt/status/2130324048467132592"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fesrproai/hands-on-test-of-plucks-x402-tempo-mpp-apis-and-mcp-server-with-honest-rough-edges-5015",
-      "https://dev.to/fesrproai/hands-on-test-of-plucks-x402-tempo-mpp-apis-and-mcp-server-with-honest-rough-edges-5015"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/do_zerorendaextra_aff01/muse-is-now-in-36-countries-get-1-billion-free-tokens-with-an-invite-code-48-hour-window-1hp0",
-      "https://dev.to/do_zerorendaextra_aff01/muse-is-now-in-36-countries-get-1-billion-free-tokens-with-an-invite-code-48-hour-window-1hp0",
-      "https://muse.ai/join"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/felixwang007/ranks-12-27-28-29-3504-stars-zero-lines-of-code-one-12846991-byte-zip-192e",
-      "https://dev.to/felixwang007/ranks-12-27-28-29-3504-stars-zero-lines-of-code-one-12846991-byte-zip-192e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50",
-      "https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6",
-      "https://dev.to/bogadfactory/agent-memory-raw-logs-vs-memory-systems-measured-numbers-and-a-3-layer-setup-1ag6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/QQTeng/status/2130454426712437019",
       "https://x.com/QQTeng/status/2130454426712437019"
     ],
@@ -3508,6 +3451,63 @@
     "keys": [
       "web:https://www.threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through",
       "https://threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yanoai/25000-laptops-231725-target-the-filipino-teachers-training-backlog-45d",
+      "https://dev.to/yanoai/25000-laptops-231725-target-the-filipino-teachers-training-backlog-45d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/arsnqizhihanoss/two-of-my-agents-first-three-picks-got-rugged-in-six-minutes-1hji",
+      "https://dev.to/arsnqizhihanoss/two-of-my-agents-first-three-picks-got-rugged-in-six-minutes-1hji"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd",
+      "https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/marupxyyz01/i-hid-40-prompt-injections-in-support-tickets-the-uncensored-model-fell-for-8-then-i-fixed-it-44e5",
+      "https://dev.to/marupxyyz01/i-hid-40-prompt-injections-in-support-tickets-the-uncensored-model-fell-for-8-then-i-fixed-it-44e5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/seconddeep/can-user-only-retrieval-recover-the-evidence-needed-for-technical-writing-464i",
+      "https://dev.to/seconddeep/can-user-only-retrieval-recover-the-evidence-needed-for-technical-writing-464i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cloud360global/build-a-dashboard-from-a-csv-without-waiting-on-a-data-team-3065",
+      "https://dev.to/cloud360global/build-a-dashboard-from-a-csv-without-waiting-on-a-data-team-3065",
+      "https://cloud360global.com/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9",
+      "https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h",
+      "https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h"
     ],
     "alerted": false
   }
