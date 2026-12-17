@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6",
-      "https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j",
       "https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "official:https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
       "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+      "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
     ],
     "alerted": false
   }
