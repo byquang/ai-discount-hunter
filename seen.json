@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/samsheffer/status/2130796033278087386",
-      "https://x.com/samsheffer/status/2130796033278087386"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/k1rallik/status/2130776789064552828",
-      "https://x.com/k1rallik/status/2130776789064552828"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/codyschneider/status/2130775682229883226",
-      "https://x.com/codyschneider/status/2130775682229883226"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/mika_systems/status/2130765821970461091",
-      "https://x.com/mika_systems/status/2130765821970461091"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/OpenDesignHQ/status/2130666921200939117",
       "https://x.com/OpenDesignHQ/status/2130666921200939117"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "community:https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g",
       "https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/semichenkko/status/2133644460051304666",
+      "https://x.com/semichenkko/status/2133644460051304666"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@rubenhassid/post/DhAjkhogLk3/you-can-subscribe-for-free",
+      "https://threads.com/@rubenhassid/post/DhAjkhogLk3/you-can-subscribe-for-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@infanodes/post/DhAEAO8G8ES/million-free-ai-tokens-a-day-a-month-experiential-labs-gives-a-free-api-key",
+      "https://threads.com/@infanodes/post/DhAEAO8G8ES/million-free-ai-tokens-a-day-a-month-experiential-labs-gives-a-free-api-key"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through",
+      "https://threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through"
     ],
     "alerted": false
   }
