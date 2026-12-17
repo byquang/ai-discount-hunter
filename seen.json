@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@itsmaplelife/post/DgswuEMFghu/open-ai-is-reportedly-offering-select-users-off-their-first-month-of-chat-gpt",
-      "https://threads.com/@itsmaplelife/post/DgswuEMFghu/open-ai-is-reportedly-offering-select-users-off-their-first-month-of-chat-gpt"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kreshashah123/how-to-build-a-production-ready-ai-voice-agent-in-2026-architecture-latency-and-apis-1ja4",
-      "https://dev.to/kreshashah123/how-to-build-a-production-ready-ai-voice-agent-in-2026-architecture-latency-and-apis-1ja4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jackson_batian/i-built-a-slack-bot-that-tells-me-when-competitors-change-their-meta-ads-n5f",
-      "https://dev.to/jackson_batian/i-built-a-slack-bot-that-tells-me-when-competitors-change-their-meta-ads-n5f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tawan_shamsanor_30e1980a9/gamma-vs-canva-ai-which-is-better-in-2026-4hp7",
-      "https://dev.to/tawan_shamsanor_30e1980a9/gamma-vs-canva-ai-which-is-better-in-2026-4hp7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mu_yin_38013d1e1862383fb4/get-the-wav-of-this-song-not-a-paragraph-about-stem-splitting-39ac",
-      "https://dev.to/mu_yin_38013d1e1862383fb4/get-the-wav-of-this-song-not-a-paragraph-about-stem-splitting-39ac"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sachinkrgarg/run-your-apps-ai-calls-on-your-own-laptop-by-changing-one-baseurl-4k5f",
-      "https://dev.to/sachinkrgarg/run-your-apps-ai-calls-on-your-own-laptop-by-changing-one-baseurl-4k5f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/member_ecae9f8e/designing-an-idempotent-pay-as-you-go-generative-ai-rest-api-quote-reserve-poll-auto-refund-408i",
-      "https://dev.to/member_ecae9f8e/designing-an-idempotent-pay-as-you-go-generative-ai-rest-api-quote-reserve-poll-auto-refund-408i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@krumjahn/post/DgsEc17FXQc",
-      "https://threads.com/@krumjahn/post/DgsEc17FXQc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/testingcatalog/status/2130590215735525772",
-      "https://x.com/testingcatalog/status/2130590215735525772"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/meitenkun/i-built-a-router-that-turns-every-free-speech-to-text-tier-into-one-api-480-hoursmonth-for-0-cnl",
-      "https://dev.to/meitenkun/i-built-a-router-that-turns-every-free-speech-to-text-tier-into-one-api-480-hoursmonth-for-0-cnl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
-      "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.cloudflare.com/project-quantum-leap/",
       "https://blog.cloudflare.com/project-quantum-leap"
     ],
@@ -3510,6 +3433,84 @@
     "keys": [
       "hn:50932138",
       "https://news.ycombinator.com/item?id=50932138"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://prooria.com/articles/best-ai-coding-assistant-2026.html",
+      "https://prooria.com/articles/best-ai-coding-assistant-2026.html"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jwrkh0943ctrl/your-agent-is-calculating-etsy-fees-wrong-the-fee-base-problem-41eo",
+      "https://dev.to/jwrkh0943ctrl/your-agent-is-calculating-etsy-fees-wrong-the-fee-base-problem-41eo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hacksgr/dangerous-new-service-creates-fake-sexual-content-with-artificial-intelligence-2j74",
+      "https://dev.to/hacksgr/dangerous-new-service-creates-fake-sexual-content-with-artificial-intelligence-2j74"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65",
+      "https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/faizydroid/letting-anyone-try-an-ai-feature-without-an-account-and-without-a-bill-2a77",
+      "https://dev.to/faizydroid/letting-anyone-try-an-ai-feature-without-an-account-and-without-a-bill-2a77"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gladsign/what-i-learnt-building-an-ai-website-builder-for-small-businesses-in-india-45a1",
+      "https://dev.to/gladsign/what-i-learnt-building-an-ai-website-builder-for-small-businesses-in-india-45a1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/teqniaat/putting-a-free-ai-chat-on-a-blogger-page-with-an-apps-script-proxy-cg8",
+      "https://dev.to/teqniaat/putting-a-free-ai-chat-on-a-blogger-page-with-an-apps-script-proxy-cg8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saanchit_kannsra_bbc5b7df/semiconductor-and-ai-revolution-press-information-bureau-55n7",
+      "https://dev.to/saanchit_kannsra_bbc5b7df/semiconductor-and-ai-revolution-press-information-bureau-55n7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/989328",
+      "https://ozbargain.com.au/node/989328",
+      "https://hianna.ai/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip",
+      "https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675",
+      "https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675"
     ],
     "alerted": false
   }
