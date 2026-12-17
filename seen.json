@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-sayo-ai-for-beginners-free-guide-2026-4pc5",
-      "https://dev.to/aitoolsteps/how-to-use-sayo-ai-for-beginners-free-guide-2026-4pc5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fahadriazkiani/im-a-lab-scientist-not-a-developer-heres-how-i-built-a-bilingual-english-urdu-health-site-515d",
-      "https://dev.to/fahadriazkiani/im-a-lab-scientist-not-a-developer-heres-how-i-built-a-bilingual-english-urdu-health-site-515d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/viveksharma91/best-ai-health-agent-in-2027-21m5",
-      "https://dev.to/viveksharma91/best-ai-health-agent-in-2027-21m5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50825424",
-      "https://cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "https://vercel.com/blog/the-state-of-production-ai-in-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://pubblish.com/changelog",
-      "https://pubblish.com/changelog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://kolvant.com/tutorials",
-      "https://kolvant.com/tutorials"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://opentweet.io/blog",
-      "https://opentweet.io/blog"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/988193",
       "https://ozbargain.com.au/node/988193",
       "https://manus.im/app"
@@ -3511,6 +3455,62 @@
     "keys": [
       "hn:50936378",
       "https://news.ycombinator.com/item?id=50936378"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jaevisbuildlog/amazon-ergo-opens-its-weights-ibm-docling-v2-parses-pdfs-and-affrescoui-edits-live-apps-27d3",
+      "https://dev.to/jaevisbuildlog/amazon-ergo-opens-its-weights-ibm-docling-v2-parses-pdfs-and-affrescoui-edits-live-apps-27d3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50937514",
+      "https://stockgone.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vsynary/at-least-six-other-tools-use-the-crawlcheck-name-here-is-how-to-tell-which-one-you-have-354n",
+      "https://dev.to/vsynary/at-least-six-other-tools-use-the-crawlcheck-name-here-is-how-to-tell-which-one-you-have-354n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43",
+      "https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmed_c6cb6b2c93920ead7d6/what-really-happens-to-the-planet-when-you-chat-with-an-ai-4h3l",
+      "https://dev.to/ahmed_c6cb6b2c93920ead7d6/what-really-happens-to-the-planet-when-you-chat-with-an-ai-4h3l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/a95yman/can-you-really-build-software-for-a-business-without-knowing-how-to-code-38d8",
+      "https://dev.to/a95yman/can-you-really-build-software-for-a-business-without-knowing-how-to-code-38d8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ethanzhou/who-owns-the-quote-when-a-travel-agent-misstates-a-price-4jc5",
+      "https://dev.to/ethanzhou/who-owns-the-quote-when-a-travel-agent-misstates-a-price-4jc5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50936869",
+      "https://impulselabs.ai/"
     ],
     "alerted": false
   }
