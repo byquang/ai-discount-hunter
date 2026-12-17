@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3",
-      "https://dev.to/shakeelahmed/an-open-weight-model-just-matched-a-june-frontier-model-on-offensive-cyber-ranges-for-42-a-run-4kn3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/butterngo/the-harness-what-turns-a-model-into-an-agent-and-what-30-agents-on-one-system-need-j78",
-      "https://dev.to/butterngo/the-harness-what-turns-a-model-into-an-agent-and-what-30-agents-on-one-system-need-j78"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4",
       "https://dev.to/mihai_leanzero/qwen4-35b-a3b-benchmark-vs-minimax-m4-5hm4"
     ],
@@ -3510,6 +3496,20 @@
     "keys": [
       "community:https://dev.to/guiadeti/google-lanca-titanium-modelo-de-ia-dedicado-a-ciberseguranca-37a6",
       "https://dev.to/guiadeti/google-lanca-titanium-modelo-de-ia-dedicado-a-ciberseguranca-37a6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/KanikaBK/status/2132807162598678976",
+      "https://x.com/KanikaBK/status/2132807162598678976"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free",
+      "https://threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free"
     ],
     "alerted": false
   }
