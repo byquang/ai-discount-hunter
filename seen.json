@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6",
-      "https://dev.to/dragos_roua/how-i-recovered-zx-spectrum-software-from-a-40-year-old-tape-cassette-3ag6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/colleagueai/15-contract-notice-clause-test-cases-with-expected-answers-an-open-test-set-for-deadline-tools-3j97",
-      "https://dev.to/colleagueai/15-contract-notice-clause-test-cases-with-expected-answers-an-open-test-set-for-deadline-tools-3j97"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@thedominicvaleai/post/DgsQ66Rpf_f/not-yet-was-looking-at-open-ai-and-i-saw-for-their-plan-you-get-k-credits-month",
-      "https://threads.com/@thedominicvaleai/post/DgsQ66Rpf_f/not-yet-was-looking-at-open-ai-and-i-saw-for-their-plan-you-get-k-credits-month"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@itsmaplelife/post/DgswuEMFghu/open-ai-is-reportedly-offering-select-users-off-their-first-month-of-chat-gpt",
       "https://threads.com/@itsmaplelife/post/DgswuEMFghu/open-ai-is-reportedly-offering-select-users-off-their-first-month-of-chat-gpt"
     ],
@@ -3510,6 +3489,27 @@
     "keys": [
       "community:https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c",
       "https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@yamada03106/post/Dg-EJxTkXuK/swapping-of-chat-gpt-credit-for-claude-says-a-lot-about-where-your-usage",
+      "https://threads.com/@yamada03106/post/Dg-EJxTkXuK/swapping-of-chat-gpt-credit-for-claude-says-a-lot-about-where-your-usage"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/clickpe",
+      "https://producthunt.com/products/clickpe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50932138",
+      "https://news.ycombinator.com/item?id=50932138"
     ],
     "alerted": false
   }
