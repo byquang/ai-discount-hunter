@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37",
-      "https://dev.to/mikefluff/google-ships-nano-banana-3-image-model-with-editable-layers-5d37"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/988044",
-      "https://ozbargain.com.au/node/988044"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50815669",
-      "https://news.ycombinator.com/item?id=50815669"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/starter_story/status/2130399949309571291",
-      "https://x.com/starter_story/status/2130399949309571291"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/natbrunell/status/2130377483660767674",
-      "https://x.com/natbrunell/status/2130377483660767674"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Manu_Sisti/status/2130321485801910621",
-      "https://x.com/Manu_Sisti/status/2130321485801910621"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/DataChaz/status/2130012860755366107",
-      "https://x.com/DataChaz/status/2130012860755366107"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@johnsavage.ai/post/Dgp_-aADaaX/color-just-launched-for-everyone-%E2%80%8B-its-ai-assistant-can-flag-free-trials",
-      "https://threads.com/@johnsavage.ai/post/Dgp_-aADaaX/color-just-launched-for-everyone-%E2%80%8B-its-ai-assistant-can-flag-free-trials"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@grace_ashford_here/post/DgqHF3HkaF7/i-havent-seen-many-authors-looking-for-cover-designers-on-threads-lately-maybe",
       "https://threads.com/@grace_ashford_here/post/DgqHF3HkaF7/i-havent-seen-many-authors-looking-for-cover-designers-on-threads-lately-maybe"
     ],
@@ -3510,6 +3454,62 @@
     "keys": [
       "community:https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni",
       "https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/provider/scoutcode",
+      "https://aifree.dev/provider/scoutcode"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=rlglTx1Hnjs",
+      "https://youtube.com/watch?v=rlglTx1Hnjs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.aicredits.space/credits",
+      "https://aicredits.space/credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://mvalentsev.github.io/awesome-free-ai-coding",
+      "https://mvalentsev.github.io/awesome-free-ai-coding"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tony_78a87db85b6e172d/six-ways-to-get-a-daily-email-about-one-topic-2026-3kg4",
+      "https://dev.to/tony_78a87db85b6e172d/six-ways-to-get-a-daily-email-about-one-topic-2026-3kg4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kerry_dickens_462dfaf5280/seo-software-for-the-ai-era-meet-ai-word-of-mouth-mdo",
+      "https://dev.to/kerry_dickens_462dfaf5280/seo-software-for-the-ai-era-meet-ai-word-of-mouth-mdo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416",
+      "https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3",
+      "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3"
     ],
     "alerted": false
   }
