@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3",
-      "https://dev.to/fanzzzd/agent-screen-give-every-ai-agent-its-own-virtual-mac-display-3b3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50823711",
-      "https://news.ycombinator.com/item?id=50823711"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/ai-sdk-7-1",
-      "https://vercel.com/blog/ai-sdk-7-1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/kevinhall/job-search-with-claude-code-find-the-hiring-manager-then-email-them-nb8",
       "https://dev.to/kevinhall/job-search-with-claude-code-find-the-hiring-manager-then-email-them-nb8"
     ],
@@ -3511,6 +3490,27 @@
     "keys": [
       "community:https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9",
       "https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "https://blog.cloudflare.com/consent-aware-rum-zaraz"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/freedom-on-the-net/",
+      "https://blog.cloudflare.com/freedom-on-the-net"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50934456",
+      "https://parfumtracker.app/en"
     ],
     "alerted": false
   }
