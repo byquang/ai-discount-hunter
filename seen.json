@@ -1,35 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0",
-      "https://dev.to/cybermax/website-to-markdown-for-rag-clean-pages-heading-aware-chunks-and-llmstxt-1bc0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i",
-      "https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/szp2005/adding-background-removal-to-claude-desktop-cursor-and-n8n-via-mcp-remove-ac133-practical-3i7a",
-      "https://dev.to/szp2005/adding-background-removal-to-claude-desktop-cursor-and-n8n-via-mcp-remove-ac133-practical-3i7a",
-      "https://remove.ac/account"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
-      "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6",
       "https://dev.to/billionverify/is-claude-free-what-the-free-plan-includes-in-2026-29k6"
     ],
@@ -3510,6 +3481,34 @@
     "keys": [
       "community:https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2",
       "https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/orcdev/status/2133532199840518182",
+      "https://x.com/orcdev/status/2133532199840518182"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@imnunotavares/video/DhBhzBoMKbQ/video-free-git-hub-repos-taking-off-right-now-and-every-one-plugs-into-your-ai",
+      "https://threads.com/@imnunotavares/video/DhBhzBoMKbQ/video-free-git-hub-repos-taking-off-right-now-and-every-one-plugs-into-your-ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+      "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
     ],
     "alerted": false
   }
