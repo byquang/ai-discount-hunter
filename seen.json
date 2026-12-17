@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/texhnogatsby/status/2130273058837459368",
-      "https://x.com/texhnogatsby/status/2130273058837459368"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Jackmudr/status/2130227116100972821",
-      "https://x.com/Jackmudr/status/2130227116100972821"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/fanfankp/status/2130213275748991070",
       "https://x.com/fanfankp/status/2130213275748991070"
     ],
@@ -3510,6 +3496,20 @@
     "keys": [
       "hn:50938666",
       "https://staynearer.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50939828",
+      "https://github.com/niko3x/vdwt"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50939633",
+      "https://mothersnsisters.com/"
     ],
     "alerted": false
   }
