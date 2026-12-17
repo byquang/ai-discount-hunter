@@ -1,49 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j",
-      "https://dev.to/priceory/the-120mo-ai-dev-stack-trap-auditing-2026-coding-pr-review-scraper-api-tco-452j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/a-free-dated-json-of-ai-tool-prices-you-can-use-102-sourced-facts-on-40-tools-dec-2026-4g1i",
-      "https://dev.to/rankedbytask/a-free-dated-json-of-ai-tool-prices-you-can-use-102-sourced-facts-on-40-tools-dec-2026-4g1i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50831958",
-      "https://nixieterminal.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l",
-      "https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l",
-      "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/undefman/how-i-solved-windows-wasapi-loopback-silence-stalls-echo-bleed-to-build-a-zero-bot-offline-546f",
-      "https://dev.to/undefman/how-i-solved-windows-wasapi-loopback-silence-stalls-echo-bleed-to-build-a-zero-bot-offline-546f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50830951",
-      "https://github.com/sandover/plasmite"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/samsheffer/status/2130796033278087386",
       "https://x.com/samsheffer/status/2130796033278087386"
     ],
@@ -3509,6 +3466,48 @@
     "keys": [
       "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
       "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://darrelwilson.com/ai-tool-deals-free-credits",
+      "https://darrelwilson.com/ai-tool-deals-free-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/looplia/evaluating-ai-tools-by-bottleneck-instead-of-feature-lists-4pnb",
+      "https://dev.to/looplia/evaluating-ai-tools-by-bottleneck-instead-of-feature-lists-4pnb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob",
+      "https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h",
+      "https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9",
+      "https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g",
+      "https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g"
     ],
     "alerted": false
   }
