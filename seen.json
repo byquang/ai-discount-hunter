@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
-      "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
       "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868",
       "https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/qi9098/status/2133088583808659838",
+      "https://x.com/qi9098/status/2133088583808659838"
     ],
     "alerted": false
   }
