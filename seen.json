@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/gharachi/ussd-copilot-1loi",
-      "https://dev.to/gharachi/ussd-copilot-1loi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/trademavllc/mavdeck-ai-helpdesk-for-email-chat-whatsapp-flat-pricing-no-per-ticket-ai-fees-3o7d",
-      "https://dev.to/trademavllc/mavdeck-ai-helpdesk-for-email-chat-whatsapp-flat-pricing-no-per-ticket-ai-fees-3o7d"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882",
       "https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "official:https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
       "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50958480",
+      "https://telosplatforms.com/products/distribution-factory"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"
     ],
     "alerted": false
   }
