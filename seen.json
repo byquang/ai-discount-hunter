@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50838745",
-      "https://webrail.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05",
-      "https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/anypush/your-ai-agent-asks-your-tap-is-the-answer-13c3",
-      "https://dev.to/anypush/your-ai-agent-asks-your-tap-is-the-answer-13c3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-      "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50840728",
-      "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50838259",
       "https://apps.apple.com/us/app/telos-heads-up-display/id6821814757?mt=12"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "community:https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel",
       "https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/aakashgupta/status/2133788347109945384",
+      "https://x.com/aakashgupta/status/2133788347109945384"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/StudentOffersHQ/status/2133715179171115385",
+      "https://x.com/StudentOffersHQ/status/2133715179171115385"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/eddiejaoude/status/2133559685580288494",
+      "https://x.com/eddiejaoude/status/2133559685580288494"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@marc.kaz/post/DhDjFz1jJvG/video-stop-burning-hundreds-on-ai-video-credits-this-open-source-skill-turns-claude",
+      "https://threads.com/@marc.kaz/post/DhDjFz1jJvG/video-stop-burning-hundreds-on-ai-video-credits-this-open-source-skill-turns-claude"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.net/@satyamtechinsights",
+      "https://threads.net/@satyamtechinsights"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
     ],
     "alerted": false
   }
