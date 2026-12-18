@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882",
-      "https://dev.to/notarshzzz/setup-hell-ate-my-first-3-hours-so-i-gave-my-agent-a-checker-4882"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/zyphra-zaya15-8b-diffusion-611-on-swe-bench-with-13b-active-parameters-31ck",
-      "https://dev.to/paullovelace/zyphra-zaya15-8b-diffusion-611-on-swe-bench-with-13b-active-parameters-31ck"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50854691",
-      "https://aicredits.space/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50854008",
-      "https://thebugdojo.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/agentsearchhq/how-to-add-web-search-to-roo-code-and-kilo-code-with-mcp-50a3",
-      "https://dev.to/agentsearchhq/how-to-add-web-search-to-roo-code-and-kilo-code-with-mcp-50a3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/monktechnologies/how-to-learn-ai-from-scratch-complete-roadmap-for-beginners-2026-3pa9",
-      "https://dev.to/monktechnologies/how-to-learn-ai-from-scratch-complete-roadmap-for-beginners-2026-3pa9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb",
       "https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "official:https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
       "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/deiaynguyen/chatgpt-skydive-windows-voice-control-how-it-works-5dop",
+      "https://dev.to/deiaynguyen/chatgpt-skydive-windows-voice-control-how-it-works-5dop"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/como-iniciar-sesion-en-las-ia-dic-2026-3gap",
+      "https://dev.to/rankedbytask/como-iniciar-sesion-en-las-ia-dic-2026-3gap"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/how-can-you-sign-in-to-ai-tools-sign-in-options-for-15-tools-dec-2026-jnd",
+      "https://dev.to/rankedbytask/how-can-you-sign-in-to-ai-tools-sign-in-options-for-15-tools-dec-2026-jnd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sinalaberto/tripo-pro-e-max-em-reais-custo-por-modelo-3d-com-iof-3fad",
+      "https://dev.to/sinalaberto/tripo-pro-e-max-em-reais-custo-por-modelo-3d-com-iof-3fad"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/acedatacloud123_b5a181490/why-gemini-helium-and-mistral-5-just-changed-everyday-coding-economics-13fo",
+      "https://dev.to/acedatacloud123_b5a181490/why-gemini-helium-and-mistral-5-just-changed-everyday-coding-economics-13fo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7",
+      "https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7"
     ],
     "alerted": false
   }
