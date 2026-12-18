@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/988172",
       "https://ozbargain.com.au/node/988172"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll",
       "https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
     ],
     "alerted": false
   }
