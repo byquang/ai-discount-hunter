@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
-      "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dg_202/introducing-dg-notebook-45og",
-      "https://dev.to/dg_202/introducing-dg-notebook-45og"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08",
-      "https://dev.to/daniel_pertu/writing-a-quiz-with-ai-takes-three-minutes-in-a-300-second-route-so-the-credit-is-a-database-row-l08"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aadixc0de/ai-sdk-elements-is-deprecated-heres-what-that-means-for-your-ai-product-28k6",
-      "https://dev.to/aadixc0de/ai-sdk-elements-is-deprecated-heres-what-that-means-for-your-ai-product-28k6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969",
-      "https://dev.to/tyler007/if-your-agent-keeps-calling-the-wrong-tool-train-a-small-model-for-tool-routing-3969"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/finquest/an-mcp-server-that-answers-why-did-earnings-change-with-the-companys-own-filing-text-korean-322l",
-      "https://dev.to/finquest/an-mcp-server-that-answers-why-did-earnings-change-with-the-companys-own-filing-text-korean-322l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
       "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "web:https://x.com/qi9098/status/2133088583808659838",
       "https://x.com/qi9098/status/2133088583808659838"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/walse/mistral-5-flash-vs-claude-haiku-55-untuk-agen-coding-1100",
+      "https://dev.to/walse/mistral-5-flash-vs-claude-haiku-55-untuk-agen-coding-1100"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lucas_ferreira/mistral-5-flash-vs-claude-haiku-55-para-agentes-de-programacao-5hab",
+      "https://dev.to/lucas_ferreira/mistral-5-flash-vs-claude-haiku-55-para-agentes-de-programacao-5hab"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rihpig/koding-eijeonteureul-wihan-mistral-5-flash-vs-claude-haiku-55-bigyo-5bea",
+      "https://dev.to/rihpig/koding-eijeonteureul-wihan-mistral-5-flash-vs-claude-haiku-55-bigyo-5bea"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8",
+      "https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel",
+      "https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel"
     ],
     "alerted": false
   }
