@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial",
-      "https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/github-vs-google-antigravity",
-      "https://startupcredits.org/vs/github-vs-google-antigravity"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/agentrouter-vs-zed-dev",
-      "https://startupcredits.org/vs/agentrouter-vs-zed-dev"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/988430",
-      "https://ozbargain.com.au/node/988430"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50847903",
-      "https://modakmmo.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/teedubya/status/2131195828232671274",
-      "https://x.com/teedubya/status/2131195828232671274"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@abu_bakar_dev/post/Dgzimv8k5tD/anthropic-fears-astra-so-much-they-started-handing-out-credits",
-      "https://threads.com/@abu_bakar_dev/post/Dgzimv8k5tD/anthropic-fears-astra-so-much-they-started-handing-out-credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theaiimpact/post/DgyngLViDTi/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
-      "https://threads.com/@theaiimpact/post/DgyngLViDTi/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theaiimpact/post/Dgyn7bvCG6D/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
-      "https://threads.com/@theaiimpact/post/Dgyn7bvCG6D/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@techtiff.ai/post/DgzXW2OmCNe/i-gave-claude-duet-a-job-last-month-if-youre-just-getting-started-with-the-app",
-      "https://threads.com/@techtiff.ai/post/DgzXW2OmCNe/i-gave-claude-duet-a-job-last-month-if-youre-just-getting-started-with-the-app"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgyNWWdErIi/dont-screenshot-this-whole-thread-the-free-vault-has-prompts-sorted-by-category",
-      "https://threads.com/@agentprompts.ai/post/DgyNWWdErIi/dont-screenshot-this-whole-thread-the-free-vault-has-prompts-sorted-by-category"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets",
       "https://threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets"
     ],
@@ -3510,6 +3433,83 @@
     "keys": [
       "hn:50953720",
       "https://sapphire-lang.org/playground"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?refill=monthly",
+      "https://aifree.dev/offers?refill=monthly"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.anakin.ai/blog/best-free-ai-tools-2026",
+      "https://anakin.ai/blog/best-free-ai-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gregory_candela/send-me-your-failing-javascript-test-4a7c",
+      "https://dev.to/gregory_candela/send-me-your-failing-javascript-test-4a7c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/best-ai-social-media-scraper-for-lead-generation-what-apify-actors-really-cost-per-1000-leads-37aj",
+      "https://dev.to/paullovelace/best-ai-social-media-scraper-for-lead-generation-what-apify-actors-really-cost-per-1000-leads-37aj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/paa-video-full-release-people-also-ask-questions-become-answer-videos-with-saved-avatars-and-376a",
+      "https://dev.to/paullovelace/paa-video-full-release-people-also-ask-questions-become-answer-videos-with-saved-avatars-and-376a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd",
+      "https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0",
+      "https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/furkangozukara/runpod-vs-massed-compute-vs-simplepod-for-ai-compared-4jg7",
+      "https://dev.to/furkangozukara/runpod-vs-massed-compute-vs-simplepod-for-ai-compared-4jg7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/duobay/cellular-wi-fi-or-phone-tether-connectivity-for-a-voice-llm-device-4apc",
+      "https://dev.to/duobay/cellular-wi-fi-or-phone-tether-connectivity-for-a-voice-llm-device-4apc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/guiadeti/openai-lanca-gpt-live-12-com-video-ao-vivo-e-compartilhamento-de-tela-43fm",
+      "https://dev.to/guiadeti/openai-lanca-gpt-live-12-com-video-ao-vivo-e-compartilhamento-de-tela-43fm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b",
+      "https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b"
     ],
     "alerted": false
   }
