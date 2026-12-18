@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "hn:50838259",
-      "https://apps.apple.com/us/app/telos-heads-up-display/id6821814757?mt=12"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50837918",
-      "https://caviar-app.com/en"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50837451",
-      "https://news.ycombinator.com/item?id=50837451"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yopu/the-boundary-tests-that-outlive-your-code-9i",
-      "https://dev.to/yopu/the-boundary-tests-that-outlive-your-code-9i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yuu1ch13/running-qwen4-35b-a3b-on-an-m1-pro-32gb-macbook-pro-building-and-optimizing-phollama-beyond-strata-5hdd",
-      "https://dev.to/yuu1ch13/running-qwen4-35b-a3b-on-an-m1-pro-32gb-macbook-pro-building-and-optimizing-phollama-beyond-strata-5hdd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50840649",
-      "https://baudwell.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/camelai",
-      "https://producthunt.com/products/camelai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"
     ],
@@ -3509,6 +3460,55 @@
     "keys": [
       "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/shorts/wRCTdvYpBMM",
+      "https://youtube.com/shorts/wRCTdvYpBMM"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freebuff.com/blog/free-ai-coding-agents-with-no-billing-setup-or-credit-card-2026",
+      "https://freebuff.com/blog/free-ai-coding-agents-with-no-billing-setup-or-credit-card-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.powerfulai.tools/blog/best-ai-for-coding",
+      "https://powerfulai.tools/blog/best-ai-for-coding"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.cryptopolitan.com/best-ai-coding-assistants-2026-compared",
+      "https://cryptopolitan.com/best-ai-coding-assistants-2026-compared"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yuyang_zhang_88/prompt-caching-is-a-prefix-match-not-a-discount-switch-57c2",
+      "https://dev.to/yuyang_zhang_88/prompt-caching-is-a-prefix-match-not-a-discount-switch-57c2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp",
+      "https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll",
+      "https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll"
     ],
     "alerted": false
   }
