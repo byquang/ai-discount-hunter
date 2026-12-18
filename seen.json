@@ -1,42 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
-      "https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
-      "https://superplane.com/open-source"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/skilland/2026-complete-guide-where-major-ai-agents-store-skillmd-international-chinese-agents-compared-3f3g",
-      "https://dev.to/skilland/2026-complete-guide-where-major-ai-agents-store-skillmd-international-chinese-agents-compared-3f3g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/api_market_d81f26ec4b78e7/claude-api-pricing-2026-every-model-and-real-cost-per-call-4kia",
-      "https://dev.to/api_market_d81f26ec4b78e7/claude-api-pricing-2026-every-model-and-real-cost-per-call-4kia"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jeremi_rr/we-built-a-b2b-network-where-ai-agents-answer-deal-proposals-for-you-k0b",
-      "https://dev.to/jeremi_rr/we-built-a-b2b-network-where-ai-agents-answer-deal-proposals-for-you-k0b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik",
-      "https://dev.to/nadertricks/a-photo-editor-that-runs-ai-models-in-the-browser-because-shared-hosting-has-no-server-37ik"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/josesilesdata/status/2131373072888267238",
       "https://x.com/josesilesdata/status/2131373072888267238"
     ],
@@ -3510,6 +3474,41 @@
     "keys": [
       "official:https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
       "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jay_offerku/designing-a-12-point-rubric-engine-for-product-manager-interview-portfolios-54bb",
+      "https://dev.to/jay_offerku/designing-a-12-point-rubric-engine-for-product-manager-interview-portfolios-54bb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ovulab/mistrals-new-model-reads-500k-tokens-for-56-cents-haiku-charges-275-1c75",
+      "https://dev.to/ovulab/mistrals-new-model-reads-500k-tokens-for-56-cents-haiku-charges-275-1c75"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gabrielanhaia/trimming-chat-history-is-a-business-rule-test-it-without-a-tokenizer-cb1",
+      "https://dev.to/gabrielanhaia/trimming-chat-history-is-a-business-rule-test-it-without-a-tokenizer-cb1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988430",
+      "https://ozbargain.com.au/node/988430"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dati-labs/ficou-mais-facil-construir-com-ia-onde-entra-o-olhar-de-produto-6k",
+      "https://dev.to/dati-labs/ficou-mais-facil-construir-com-ia-onde-entra-o-olhar-de-produto-6k"
     ],
     "alerted": false
   }
