@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "official:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb",
       "https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/988571",
       "https://ozbargain.com.au/node/988571"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
     ],
     "alerted": false
   }
