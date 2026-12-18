@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/DevinsBookie/status/2131136738781479083",
-      "https://x.com/DevinsBookie/status/2131136738781479083"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/DgwuKmqCLtK/thats-the-claude-pro-new-user-off-in-the-screenshot-its-discount-total-how-to",
-      "https://threads.com/@meta.ai/post/DgwuKmqCLtK/thats-the-claude-pro-new-user-off-in-the-screenshot-its-discount-total-how-to"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/rubenhassid/status/2131283644643987963",
       "https://x.com/rubenhassid/status/2131283644643987963"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "community:https://dev.to/shakechandev/seedance-26-pixverse-v7-api-integration-notes-breaking-changes-from-25-60s-2k-credit-math-4d58",
       "https://dev.to/shakechandev/seedance-26-pixverse-v7-api-integration-notes-breaking-changes-from-25-60s-2k-credit-math-4d58"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lilcaps2/ai-npc-voice-generator-commercial-license-under-20-a-month-elevenlabs-vs-synthesia-guide-35c",
+      "https://dev.to/lilcaps2/ai-npc-voice-generator-commercial-license-under-20-a-month-elevenlabs-vs-synthesia-guide-35c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16",
+      "https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16"
     ],
     "alerted": false
   }
