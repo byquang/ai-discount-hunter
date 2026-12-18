@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg",
-      "https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/claudecraftai/salesforce-ai-agent-architecture-alto-breakdown-enterprise-patterns-1eh7",
-      "https://dev.to/claudecraftai/salesforce-ai-agent-architecture-alto-breakdown-enterprise-patterns-1eh7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49",
-      "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-11-2026-claude-duet-goes-global-google-voice-ships-grafana-opens-agent-4d49"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/seaart-ai-vs-coderabbit",
-      "https://startupcredits.org/vs/seaart-ai-vs-coderabbit"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredit.ai/vs/google-antigravity-vs-jetbrains",
       "https://startupcredit.ai/vs/google-antigravity-vs-jetbrains"
     ],
@@ -3510,6 +3482,34 @@
     "keys": [
       "community:https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h",
       "https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shovelssignals/openai-charges-100month-for-skydive-and-wont-sell-it-in-europe-of-course-github-cloned-it-19i2",
+      "https://dev.to/shovelssignals/openai-charges-100month-for-skydive-and-wont-sell-it-in-europe-of-course-github-cloned-it-19i2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jonathan_ivy/pause-is-a-protocol-not-a-button-modeling-an-ai-run-in-react-1mdo",
+      "https://dev.to/jonathan_ivy/pause-is-a-protocol-not-a-button-modeling-an-ai-run-in-react-1mdo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/frankchu/95b-on-1-gpu-mistral-5-nanos-math-checked-3664",
+      "https://dev.to/frankchu/95b-on-1-gpu-mistral-5-nanos-math-checked-3664"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8",
+      "https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8"
     ],
     "alerted": false
   }
