@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets",
-      "https://threads.com/@mattnavarra/post/DgyGYisCro4/good-spot-the-price-is-now-official-too-id-see-how-far-the-gb-free-tier-gets"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
       "https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
       "https://superplane.com/open-source"
@@ -3510,6 +3503,13 @@
     "keys": [
       "community:https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b",
       "https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
     ],
     "alerted": false
   }
