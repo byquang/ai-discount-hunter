@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/wren_35l/i-traced-124-days-of-my-own-agent-cost-tracked-breadth-not-time-4hbl",
-      "https://dev.to/wren_35l/i-traced-124-days-of-my-own-agent-cost-tracked-breadth-not-time-4hbl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k",
-      "https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9",
-      "https://dev.to/pandawm/cross-time-zone-sales-follow-up-for-language-learning-apps-in-saudi-arabia-14g9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Just_sharon7/status/2130970988611281383",
-      "https://x.com/Just_sharon7/status/2130970988611281383"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/carverfomo/status/2130672309648146611",
-      "https://x.com/carverfomo/status/2130672309648146611"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can",
       "https://threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can"
     ],
@@ -3510,6 +3475,41 @@
     "keys": [
       "hn:50949810",
       "https://snewpapers.com/connect"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7",
+      "https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hisashispace/i-built-a-video-clipper-with-claude-code-heres-how-1gbp",
+      "https://dev.to/hisashispace/i-built-a-video-clipper-with-claude-code-heres-how-1gbp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alwyabdullah/my-recommender-got-stuck-on-the-same-5-items-a-little-randomness-fixed-most-of-it-47l0",
+      "https://dev.to/alwyabdullah/my-recommender-got-stuck-on-the-same-5-items-a-little-randomness-fixed-most-of-it-47l0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tooljet/self-host-tooljet-for-enterprise-applications-77i",
+      "https://dev.to/tooljet/self-host-tooljet-for-enterprise-applications-77i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988172",
+      "https://ozbargain.com.au/node/988172"
     ],
     "alerted": false
   }
