@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/jamos_parsa/broadcoms-ai-revenue-is-surging-but-cash-conversion-is-the-next-test-26fn",
-      "https://dev.to/jamos_parsa/broadcoms-ai-revenue-is-surging-but-cash-conversion-is-the-next-test-26fn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/oliveiratc/migrating-from-bcb-sgs-soap-to-rest-odata-and-mcp-before-jan-15-2027-19l1",
-      "https://dev.to/oliveiratc/migrating-from-bcb-sgs-soap-to-rest-odata-and-mcp-before-jan-15-2027-19l1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/systemandsecurity/fake-job-offers-the-three-shapes-and-the-five-minute-check-2ij9",
-      "https://dev.to/systemandsecurity/fake-job-offers-the-three-shapes-and-the-five-minute-check-2ij9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50834768",
-      "https://doppelai.co/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     ],
@@ -3509,6 +3474,41 @@
     "keys": [
       "official:https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
       "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594",
+      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dikzma/gpt-63-astra-it-hears-audio-watches-video-and-works-for-a-day-3o3j",
+      "https://dev.to/dikzma/gpt-63-astra-it-hears-audio-watches-video-and-works-for-a-day-3o3j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-54-hybrid-search-and-rank-fusion-2801",
+      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-54-hybrid-search-and-rank-fusion-2801"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-53-keyword-search-and-bm25-3ic",
+      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-53-keyword-search-and-bm25-3ic"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988571",
+      "https://ozbargain.com.au/node/988571"
     ],
     "alerted": false
   }
