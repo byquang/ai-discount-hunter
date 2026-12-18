@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb",
-      "https://dev.to/aiskillsteam/five-ways-a-system-prompt-leaks-and-what-actually-protects-it-lfb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@0xsojalsec/post/Dguj1WCD4UC/one-gateway-for-hundreds-of-ai-providers-free-tiers-included-omni-route-puts",
-      "https://threads.com/@0xsojalsec/post/Dguj1WCD4UC/one-gateway-for-hundreds-of-ai-providers-free-tiers-included-omni-route-puts"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/DgusXGZlp6r/the-carousel-writer-act-as-an-instagram-carousel-copywriter-turn-my-best-idea",
-      "https://threads.com/@agentprompts.ai/post/DgusXGZlp6r/the-carousel-writer-act-as-an-instagram-carousel-copywriter-turn-my-best-idea"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alessandro_santos_c4bc452/summarize-a-100-page-pdf-in-5-minutes-with-chatgpt-exact-prompt-inside-58na",
-      "https://dev.to/alessandro_santos_c4bc452/summarize-a-100-page-pdf-in-5-minutes-with-chatgpt-exact-prompt-inside-58na"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
     ],
@@ -3509,6 +3481,34 @@
     "keys": [
       "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
       "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ebrahemhany/how-to-build-a-full-website-with-an-ai-assistant-from-your-phone-c58",
+      "https://dev.to/ebrahemhany/how-to-build-a-full-website-with-an-ai-assistant-from-your-phone-c58"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tunapayresearch/consent-becomes-a-budget-four-delegation-problems-even-a-flawless-ai-model-cannot-fix-52m8",
+      "https://dev.to/tunapayresearch/consent-becomes-a-budget-four-delegation-problems-even-a-flawless-ai-model-cannot-fix-52m8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sandi_rumput/my-bounty-agent-burned-706489-input-tokens-on-one-run-sentry-agent-tracing-showed-me-the-tool-was-4dgh",
+      "https://dev.to/sandi_rumput/my-bounty-agent-burned-706489-input-tokens-on-one-run-sentry-agent-tracing-showed-me-the-tool-was-4dgh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868",
+      "https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868"
     ],
     "alerted": false
   }
