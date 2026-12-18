@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/Anewczs/status/2130432986906845464",
-      "https://x.com/Anewczs/status/2130432986906845464"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/0xdierich/status/2130357857942163673",
-      "https://x.com/0xdierich/status/2130357857942163673"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/upon258/status/2130326849599451336",
-      "https://x.com/upon258/status/2130326849599451336"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/KOF97AI/status/2130265082571698328",
-      "https://x.com/KOF97AI/status/2130265082571698328"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs",
       "https://threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "community:https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk",
       "https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Manu_Sisti/status/2133683727700246705",
+      "https://x.com/Manu_Sisti/status/2133683727700246705"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/itsolelehmann/status/2133553095187603807",
+      "https://x.com/itsolelehmann/status/2133553095187603807"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@trendspider/post/DhEQWA5HGaj/nasdaq-qqq-free-trials-are-back-todays-a-good-day-trendspider-cc-happy-holidays",
+      "https://threads.com/@trendspider/post/DhEQWA5HGaj/nasdaq-qqq-free-trials-are-back-todays-a-good-day-trendspider-cc-happy-holidays"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
     ],
     "alerted": false
   }
