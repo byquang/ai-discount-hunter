@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs",
-      "https://threads.com/@jakeflavin/post/DgtS8i9lvxS/i-started-with-cursor-because-i-already-lived-in-vs-code-and-cursor-is-a-vs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/nicekate8888/status/2130234200171426266",
-      "https://x.com/nicekate8888/status/2130234200171426266"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/umair_ali_8355d64ca606b82/10-free-ai-tools-that-work-without-a-sign-up-and-what-they-cost-you-instead-2ef9",
-      "https://dev.to/umair_ali_8355d64ca606b82/10-free-ai-tools-that-work-without-a-sign-up-and-what-they-cost-you-instead-2ef9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd",
-      "https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bgtpltdcyber/meta-muse-ember-11-what-it-is-how-to-try-it-and-what-to-check-first-3ccc",
-      "https://dev.to/bgtpltdcyber/meta-muse-ember-11-what-it-is-how-to-try-it-and-what-to-check-first-3ccc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/musecodehub1/muse-invite-code-lypm1q-1-billion-tokens-for-both-of-us-redeem-within-48-hours-25jd",
-      "https://dev.to/musecodehub1/muse-invite-code-lypm1q-1-billion-tokens-for-both-of-us-redeem-within-48-hours-25jd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/max_quimby/the-agent-architecture-war-is-here-3dod",
-      "https://dev.to/max_quimby/the-agent-architecture-war-is-here-3dod"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/BretKerr/status/2130678211025527276",
-      "https://x.com/BretKerr/status/2130678211025527276"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/natlungfy/status/2130657408162660525/photo/1",
       "https://x.com/natlungfy/status/2130657408162660525/photo/1"
     ],
@@ -3508,6 +3452,63 @@
     "keys": [
       "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
       "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offer/github-copilot-free",
+      "https://aifree.dev/offer/github-copilot-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ajirichest/150-prompts-taught-me-the-folder-was-the-problem-4c78",
+      "https://dev.to/ajirichest/150-prompts-taught-me-the-folder-was-the-problem-4c78"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/juniorsir/your-coding-agent-does-not-need-to-see-your-actual-api-key-2k40",
+      "https://dev.to/juniorsir/your-coding-agent-does-not-need-to-see-your-actual-api-key-2k40"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zibo_836062585e4e9cfcee32/how-to-migrate-your-chatgpt-projects-context-to-claude-or-gemini-100-local-no-coding-3743",
+      "https://dev.to/zibo_836062585e4e9cfcee32/how-to-migrate-your-chatgpt-projects-context-to-claude-or-gemini-100-local-no-coding-3743",
+      "https://zibotastic.gumroad.com/l/contextrelay-lifetime/LAUNCH50"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/so_mo_912916eaad5389ead0a/hire-base44-developers-2026-hourly-rates-github-export-rescue-3be2",
+      "https://dev.to/so_mo_912916eaad5389ead0a/hire-base44-developers-2026-hourly-rates-github-export-rescue-3be2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sarantoon/gemini-titanium-google-epidomedlpngkanaichebrthiiecchbak-chrome-140-cchud-309b",
+      "https://dev.to/sarantoon/gemini-titanium-google-epidomedlpngkanaichebrthiiecchbak-chrome-140-cchud-309b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627",
+      "https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3",
+      "https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3"
     ],
     "alerted": false
   }
