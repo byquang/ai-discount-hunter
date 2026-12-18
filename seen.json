@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredit.ai/vs/google-antigravity-vs-jetbrains",
-      "https://startupcredit.ai/vs/google-antigravity-vs-jetbrains"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial",
       "https://startupcredits.org/vs/agentrouter-vs-grok-bot-free-trial"
     ],
@@ -3510,6 +3503,13 @@
     "keys": [
       "community:https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8",
       "https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50953720",
+      "https://sapphire-lang.org/playground"
     ],
     "alerted": false
   }
