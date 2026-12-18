@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can",
-      "https://threads.com/@haoyi.im/post/DgwTOdEkdvx/firecrawl-local-now-includes-free-web-search-no-api-key-required-your-agent-can"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nenhibi/darijatranslator-building-an-ai-powered-moroccan-darija-translation-system-5bi7",
-      "https://dev.to/nenhibi/darijatranslator-building-an-ai-powered-moroccan-darija-translation-system-5bi7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gautammanak1/coreweave-deep-dive-16mn",
-      "https://dev.to/gautammanak1/coreweave-deep-dive-16mn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/ai-subscriptions-wrapped-2026-add-up-what-you-really-pay-for-chatgpt-claude-midjourney-and-more-40di",
-      "https://dev.to/rankedbytask/ai-subscriptions-wrapped-2026-add-up-what-you-really-pay-for-chatgpt-claude-midjourney-and-more-40di"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg",
       "https://dev.to/workcheatkeyai/six-ai-subscriptions-cost-12999-a-month-deduping-saves-59988-a-year-the-api-saves-8160-35pg"
     ],
@@ -3510,6 +3482,34 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/988172",
       "https://ozbargain.com.au/node/988172"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kentaro_kamiya/claude-code-compact-vs-clear-vs-a-new-session-what-each-keeps-and-how-to-hand-off-7be",
+      "https://dev.to/kentaro_kamiya/claude-code-compact-vs-clear-vs-a-new-session-what-each-keeps-and-how-to-hand-off-7be"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/apificialcom/gala-is-the-name-6n3",
+      "https://dev.to/apificialcom/gala-is-the-name-6n3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/melissadissouza/from-figma-frames-to-production-ui-a-deterministic-engineering-guide-174p",
+      "https://dev.to/melissadissouza/from-figma-frames-to-production-ui-a-deterministic-engineering-guide-174p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h",
+      "https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h"
     ],
     "alerted": false
   }
