@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/rubenhassid/status/2131283644643987963",
-      "https://x.com/rubenhassid/status/2131283644643987963"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ccarter01011/how-many-ai-agents-does-your-company-run-the-5-questions-every-engineering-lead-gets-asked-3gf4",
-      "https://dev.to/ccarter01011/how-many-ai-agents-does-your-company-run-the-5-questions-every-engineering-lead-gets-asked-3gf4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/gharachi/ussd-copilot-1loi",
       "https://dev.to/gharachi/ussd-copilot-1loi"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "community:https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16",
       "https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
     ],
     "alerted": false
   }
