@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/natlungfy/status/2130657408162660525/photo/1",
-      "https://x.com/natlungfy/status/2130657408162660525/photo/1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@sifuwann/post/DgtJY6yIBhV/i-build-websites-and-systems-with-claude-and-you-can-start-vibe-coding-free",
-      "https://threads.com/@sifuwann/post/DgtJY6yIBhV/i-build-websites-and-systems-with-claude-and-you-can-start-vibe-coding-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/jamos_parsa/broadcoms-ai-revenue-is-surging-but-cash-conversion-is-the-next-test-26fn",
       "https://dev.to/jamos_parsa/broadcoms-ai-revenue-is-surging-but-cash-conversion-is-the-next-test-26fn"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "community:https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3",
       "https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50945633",
+      "https://squarespace.com/forma"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
     ],
     "alerted": false
   }
