@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
-      "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/nikhilbhagat05/videos/%E0%A4%85%E0%A4%AC-webdeveloper-%E0%A4%95%E0%A5%80-%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8-%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%AE-asked-a-developer-to-build-a-website-got-a-timelin/29935969419340797",
-      "https://facebook.com/nikhilbhagat05/videos/%E0%A4%85%E0%A4%AC-webdeveloper-%E0%A4%95%E0%A5%80-%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8-%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%AE-asked-a-developer-to-build-a-website-got-a-timelin/29935969419340797"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50867179",
-      "https://github.com/abird-ai/zerogravity"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-13122026-7ee",
-      "https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-13122026-7ee"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-13-december-2026-9d6",
-      "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-13-december-2026-9d6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lovedata_789f5fe918475b83/how-current-is-traffic-data-real-time-historical-and-road-data-freshness-explained-3hk8",
-      "https://dev.to/lovedata_789f5fe918475b83/how-current-is-traffic-data-real-time-historical-and-road-data-freshness-explained-3hk8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o",
       "https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "community:https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4",
       "https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yousif_alias_c623bba6573f/ai-first-buyers-pick-on-price-far-less-clutch-survey-finds-1o87",
+      "https://dev.to/yousif_alias_c623bba6573f/ai-first-buyers-pick-on-price-far-less-clutch-survey-finds-1o87"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/titanguard132/venice-ai-vs-openrouter-together-ai-2026-2027-zero-data-retention-api-pricing-uncensored-3fgn",
+      "https://dev.to/titanguard132/venice-ai-vs-openrouter-together-ai-2026-2027-zero-data-retention-api-pricing-uncensored-3fgn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/titanguard132/connect-the-official-venice-ai-mcp-server-veniceaimcp-server-to-claude-desktop-cursor-cline-4chl",
+      "https://dev.to/titanguard132/connect-the-official-venice-ai-mcp-server-veniceaimcp-server-to-claude-desktop-cursor-cline-4chl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xodiaai/how-to-build-a-website-with-claude-over-mcp-382m",
+      "https://dev.to/xodiaai/how-to-build-a-website-with-claude-over-mcp-382m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78",
+      "https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o",
+      "https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o"
     ],
     "alerted": false
   }
