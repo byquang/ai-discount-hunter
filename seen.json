@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/IntuitMachine/status/2131065017411699179",
-      "https://x.com/IntuitMachine/status/2131065017411699179"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@creators/post/DgxioXqm_QJ/starting-today-edits-cloud-is-rolling-out-to-more-creators-giving-your-projects",
-      "https://threads.com/@creators/post/DgxioXqm_QJ/starting-today-edits-cloud-is-rolling-out-to-more-creators-giving-your-projects"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/clay_site/how-to-put-an-html-file-online-for-free-49al",
-      "https://dev.to/clay_site/how-to-put-an-html-file-online-for-free-49al"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/frankchu/1-token-238-gpt-63-astras-272k-price-cliff-i86",
-      "https://dev.to/frankchu/1-token-238-gpt-63-astras-272k-price-cliff-i86"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9",
-      "https://dev.to/malo_pastor/why-chatgpt-knows-your-competitor-but-not-you-1af9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/the-one-page-ai-tool-cheat-sheet-the-1-pick-per-job-and-what-it-costs-dec-2026-37b6",
-      "https://dev.to/rankedbytask/the-one-page-ai-tool-cheat-sheet-the-1-pick-per-job-and-what-it-costs-dec-2026-37b6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@gridirondad_/post/DgxUlkmzaui/video-what-is-t-code-not-an-ai-but-a-free-open-source-control-tower-for-the-coding",
-      "https://threads.com/@gridirondad_/post/DgxUlkmzaui/video-what-is-t-code-not-an-ai-but-a-free-open-source-control-tower-for-the-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/skillwrightlabs/a-free-claude-code-hook-that-blocks-rm-rf-force-pushes-and-curl-sh-1ca7",
-      "https://dev.to/skillwrightlabs/a-free-claude-code-hook-that-blocks-rm-rf-force-pushes-and-curl-sh-1ca7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/peppercorn_llm/day-21-what-20-days-with-a-dgx-spark-taught-me-about-local-ai-22bi",
-      "https://dev.to/peppercorn_llm/day-21-what-20-days-with-a-dgx-spark-taught-me-about-local-ai-22bi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50862499",
       "https://aiocalendar.com/"
     ],
@@ -3509,6 +3446,69 @@
     "keys": [
       "official:https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
       "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j",
+      "https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/navedaicreate/claude-code-pricing-simplified-start-small-upgrade-when-limits-bite-1m12",
+      "https://dev.to/navedaicreate/claude-code-pricing-simplified-start-small-upgrade-when-limits-bite-1m12"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/learningtech_xm_fe5358192/turning-a-prompt-into-speech-music-and-sound-effects-with-seed-audio-41c0",
+      "https://dev.to/learningtech_xm_fe5358192/turning-a-prompt-into-speech-music-and-sound-effects-with-seed-audio-41c0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/suberisdiash/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-3ikc",
+      "https://dev.to/suberisdiash/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-3ikc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hunzilanisar/the-repetitive-work-ai-should-be-doing-for-small-businesses-1l66",
+      "https://dev.to/hunzilanisar/the-repetitive-work-ai-should-be-doing-for-small-businesses-1l66"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/solobiztools/four-rules-and-twelve-workflows-as-javascript-a-done-spec-prompt-builder-a-meeting-notes-parser-552i",
+      "https://dev.to/solobiztools/four-rules-and-twelve-workflows-as-javascript-a-done-spec-prompt-builder-a-meeting-notes-parser-552i"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/code_2/why-rust-is-the-heartbeat-of-any-developer-who-wants-to-win-in-the-ai-era-2027-3f9l",
+      "https://dev.to/code_2/why-rust-is-the-heartbeat-of-any-developer-who-wants-to-win-in-the-ai-era-2027-3f9l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50961785",
+      "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb",
+      "https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb"
     ],
     "alerted": false
   }
