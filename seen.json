@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "official:https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
-      "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Voxyz_ai/status/2131433836198219949",
-      "https://x.com/Voxyz_ai/status/2131433836198219949"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@keshavkewlani/post/Dgz6YQ0kVQo/if-you-want-to-try-it-away-from-home-is-free-on-every-plan-just-needs-the",
-      "https://threads.com/@keshavkewlani/post/Dgz6YQ0kVQo/if-you-want-to-try-it-away-from-home-is-free-on-every-plan-just-needs-the"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@cyberstructor/post/Dg0JllmkseC/instagram-edits-gets-free-cloud-storage-edits-cloud-offers-gb-free-storage-for",
-      "https://threads.com/@cyberstructor/post/Dg0JllmkseC/instagram-edits-gets-free-cloud-storage-edits-cloud-offers-gb-free-storage-for"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/magickingdom33/i-verify-whether-agent-bounties-are-actually-funded-heres-the-data-from-40-boards-48o5",
       "https://dev.to/magickingdom33/i-verify-whether-agent-bounties-are-actually-funded-heres-the-data-from-40-boards-48o5"
     ],
@@ -3509,6 +3481,34 @@
     "keys": [
       "official:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
       "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://claw.mobile/tools?vs=replit-vs-vercel",
+      "https://claw.mobile/tools?vs=replit-vs-vercel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.designwithfocus.com/blog/jetbrains-ai-tools",
+      "https://designwithfocus.com/blog/jetbrains-ai-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/offhandapp/how-to-connect-meta-muse-to-chatgpt-dot-via-mcp-4e36",
+      "https://dev.to/offhandapp/how-to-connect-meta-muse-to-chatgpt-dot-via-mcp-4e36"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2",
+      "https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2"
     ],
     "alerted": false
   }
