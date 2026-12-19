@@ -1,50 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/987792",
-      "https://ozbargain.com.au/node/987792",
-      "https://one.google.com/about/google-ai-plans"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/987714",
-      "https://ozbargain.com.au/node/987714",
-      "https://apps.apple.com/redeem?code=OZBARGAIN1YR&ctx=offercodes&id=6808637997"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=XDEH0IDiqCk",
-      "https://youtube.com/watch?v=XDEH0IDiqCk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aioffers.net/en/free-ai-credits",
-      "https://aioffers.net/en/free-ai-credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.tiktok.com/discover/jft-research-labs",
-      "https://tiktok.com/discover/jft-research-labs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.sktthemes.org/wordpress/big-savings-black-friday-cyber-monday-wordpress-deals",
-      "https://sktthemes.org/wordpress/big-savings-black-friday-cyber-monday-wordpress-deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.advance-africa.com/Career-Point-Kenya.html",
       "https://advance-africa.com/Career-Point-Kenya.html"
     ],
@@ -3510,6 +3466,48 @@
     "keys": [
       "community:https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7",
       "https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/grok-47-and-the-grok-5-question-xais-coding-push-48b4",
+      "https://dev.to/louhmi_was_lost/grok-47-and-the-grok-5-question-xais-coding-push-48b4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd",
+      "https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/openai-vs-apple-nvidia-vs-washington-and-a-16-line-research-agent-3dfo",
+      "https://dev.to/louhmi_was_lost/openai-vs-apple-nvidia-vs-washington-and-a-16-line-research-agent-3dfo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/gemini-4-argon-and-38-flash-google-splits-its-frontier-in-two-12h",
+      "https://dev.to/louhmi_was_lost/gemini-4-argon-and-38-flash-google-splits-its-frontier-in-two-12h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/deepseek-r2-and-v4-reasoning-leaps-at-deepseek-prices-1bmn",
+      "https://dev.to/louhmi_was_lost/deepseek-r2-and-v4-reasoning-leaps-at-deepseek-prices-1bmn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l",
+      "https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l"
     ],
     "alerted": false
   }
