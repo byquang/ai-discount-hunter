@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@nextforai/post/Dg0YcIqDXcf/most-people-pay-every-month-for-a-camera-they-already-own-few-people-know",
-      "https://threads.com/@nextforai/post/Dg0YcIqDXcf/most-people-pay-every-month-for-a-camera-they-already-own-few-people-know"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@danyelletheauthor/post/DgyTckBk6-1/hey-love-you-can-actually-self-publish-through-amazon-kdp-for-free-ingram-spark",
-      "https://threads.com/@danyelletheauthor/post/DgyTckBk6-1/hey-love-you-can-actually-self-publish-through-amazon-kdp-for-free-ingram-spark"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chet103cc/seedance-25-now-does-4k-what-43-credits-a-second-buys-59d",
-      "https://dev.to/chet103cc/seedance-25-now-does-4k-what-43-credits-a-second-buys-59d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chet103cc/seedance-prices-just-dropped-again-the-new-per-second-table-56fe",
-      "https://dev.to/chet103cc/seedance-prices-just-dropped-again-the-new-per-second-table-56fe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chet103cc/is-your-ai-video-api-running-the-official-seedance-model-hi",
-      "https://dev.to/chet103cc/is-your-ai-video-api-running-the-official-seedance-model-hi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/chet103cc/seedance-25-flash-the-cheapest-way-to-run-the-25-family-433b",
-      "https://dev.to/chet103cc/seedance-25-flash-the-cheapest-way-to-run-the-25-family-433b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h",
       "https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "community:https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o",
       "https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/naengsustudio/how-i-organized-my-entire-2027-workflow-5-free-ai-prompts-10kd",
+      "https://dev.to/naengsustudio/how-i-organized-my-entire-2027-workflow-5-free-ai-prompts-10kd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alpstar/get-notified-when-claude-code-finishes-on-your-mac-2291",
+      "https://dev.to/alpstar/get-notified-when-claude-code-finishes-on-your-mac-2291"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xy_j_8f5ba2d1c734383b5ad7/muse-invite-codes-b8wbbi-15jans-1-billion-tokens-for-both-sides-dec-2026-3j88",
+      "https://dev.to/xy_j_8f5ba2d1c734383b5ad7/muse-invite-codes-b8wbbi-15jans-1-billion-tokens-for-both-sides-dec-2026-3j88"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolssimplified/i-stopped-trusting-ai-answers-at-face-value-heres-my-2-minute-verification-routine-5ejc",
+      "https://dev.to/aitoolssimplified/i-stopped-trusting-ai-answers-at-face-value-heres-my-2-minute-verification-routine-5ejc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc",
+      "https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b",
+      "https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b"
     ],
     "alerted": false
   }
