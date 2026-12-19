@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h",
-      "https://dev.to/zee_27cc3d0ed761/my-ai-credits-ran-out-so-i-built-this-530h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50865741",
-      "https://kado.so/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dbalodia/rag-or-fine-tuning-they-solve-different-problems-4ecc",
-      "https://dev.to/dbalodia/rag-or-fine-tuning-they-solve-different-problems-4ecc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dbalodia/what-mcp-actually-does-in-plain-words-31h1",
-      "https://dev.to/dbalodia/what-mcp-actually-does-in-plain-words-31h1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae",
-      "https://dev.to/mikao_zhao_8253a39fc2a76c/benchmark-zum-token-verbrauch-von-50-mcp-servern-2453-tools-1070315-roh-tokensrunde-und-6-3nae"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=wROvI87i7Xs",
-      "https://youtube.com/watch?v=wROvI87i7Xs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://learn.g2.com/best-ai-agent-integration-platforms",
-      "https://learn.g2.com/best-ai-agent-integration-platforms"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://spiritt.ai/resources/guides/qwen-pricing",
-      "https://spiritt.ai/resources/guides/qwen-pricing"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/AIAutomationexp/videos/build-your-first-two-ai-agents-free-for-your-business-no-api-key-no-coding-about/1473857294278907",
-      "https://facebook.com/AIAutomationexp/videos/build-your-first-two-ai-agents-free-for-your-business-no-api-key-no-coding-about/1473857294278907"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
       "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books"
     ],
@@ -3509,6 +3446,69 @@
     "keys": [
       "community:https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b",
       "https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ganesh_sivakumar_359edfcd/more-ai-generated-ads-do-not-mean-more-evidence-1ikl",
+      "https://dev.to/ganesh_sivakumar_359edfcd/more-ai-generated-ads-do-not-mean-more-evidence-1ikl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/que-ia-publican-un-descuento-anual-dic-2026-104a",
+      "https://dev.to/rankedbytask/que-ia-publican-un-descuento-anual-dic-2026-104a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ilhamzjr/hackathon-scout-for-openclaw-a-0-weekly-digest-that-finds-hackathons-you-can-actually-enter-286m",
+      "https://dev.to/ilhamzjr/hackathon-scout-for-openclaw-a-0-weekly-digest-that-finds-hackathons-you-can-actually-enter-286m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wlsdks/i-let-coding-agents-talk-to-each-other-directly-it-worked-and-it-was-expensive-2a41",
+      "https://dev.to/wlsdks/i-let-coding-agents-talk-to-each-other-directly-it-worked-and-it-was-expensive-2a41"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/which-ai-tools-publish-an-annual-discount-dec-2026-1973",
+      "https://dev.to/rankedbytask/which-ai-tools-publish-an-annual-discount-dec-2026-1973"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ronnie_hey/byok-bring-your-own-api-key-vs-flat-rate-ai-apps-do-you-actually-use-byok-tools-or-is-pasting-cb0",
+      "https://dev.to/ronnie_hey/byok-bring-your-own-api-key-vs-flat-rate-ai-apps-do-you-actually-use-byok-tools-or-is-pasting-cb0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zhuanxyz/free-credits-are-easy-trust-is-the-signup-page-143",
+      "https://dev.to/zhuanxyz/free-credits-are-easy-trust-is-the-signup-page-143"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg",
+      "https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4",
+      "https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4"
     ],
     "alerted": false
   }
