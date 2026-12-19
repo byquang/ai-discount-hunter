@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb",
-      "https://dev.to/muthasif_khan_76c5a316563/10-free-ai-note-takers-for-meetings-2026-what-free-really-includes-1eeb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8",
       "https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7",
       "https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50959200",
+      "https://news.ycombinator.com/item?id=50959200"
     ],
     "alerted": false
   }
