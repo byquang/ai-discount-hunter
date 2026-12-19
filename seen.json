@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh",
-      "https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i",
       "https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "hn:50966447",
       "https://myenhancer.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50966836",
+      "https://github.com/pieria-art/Pieria"
     ],
     "alerted": false
   }
