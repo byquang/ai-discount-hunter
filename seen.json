@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9",
-      "https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
       "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
     ],
@@ -3510,6 +3503,13 @@
     "keys": [
       "community:https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3",
       "https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50970619",
+      "https://linjal.app/template/spectrum"
     ],
     "alerted": false
   }
