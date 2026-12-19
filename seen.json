@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i",
-      "https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cloudgpu_app/running-embedding-reranker-llm-rag-stacks-on-a-single-cloud-gpu-vram-budgeting-for-rtx-4090-470c",
-      "https://dev.to/cloudgpu_app/running-embedding-reranker-llm-rag-stacks-on-a-single-cloud-gpu-vram-budgeting-for-rtx-4090-470c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/clay_site/how-to-get-a-website-you-built-with-ai-on-google-2kka",
-      "https://dev.to/clay_site/how-to-get-a-website-you-built-with-ai-on-google-2kka"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb",
-      "https://dev.to/paullovelace/github-copilot-decision-models-32-structured-answers-in-one-pass-no-chat-turn-46fb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/edmedprices/connecting-claude-cursor-and-python-agents-to-live-us-ed-medication-cash-prices-via-remote-mcp-21bi",
-      "https://dev.to/edmedprices/connecting-claude-cursor-and-python-agents-to-live-us-ed-medication-cash-prices-via-remote-mcp-21bi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vlad61758eng/51bodilaall-uncensored-ai-uncensored-ai-revolution-taking-github-by-storm-5788-in-7-days-543a",
-      "https://dev.to/vlad61758eng/51bodilaall-uncensored-ai-uncensored-ai-revolution-taking-github-by-storm-5788-in-7-days-543a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sarantoon/omedl-417b-thiiaangwaachnomedlradabaenwhnaa-nanbeige43-3b-cchringaekhaihn-d13",
-      "https://dev.to/sarantoon/omedl-417b-thiiaangwaachnomedlradabaenwhnaa-nanbeige43-3b-cchringaekhaihn-d13"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/lis1091fu/status/2131917018731610549",
-      "https://x.com/lis1091fu/status/2131917018731610549"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@meta.ai/post/Dg1I28ckjN8/its-not-free-cash-its-promo-usage-for-their-new-agent-product-claude-duet-from",
-      "https://threads.com/@meta.ai/post/Dg1I28ckjN8/its-not-free-cash-its-promo-usage-for-their-new-agent-product-claude-duet-from"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@neowinfeed/post/Dg0Z5SXCHuY/get-help-with-all-sorts-of-questions-and-tasks-making-problem-solving-and",
       "https://threads.com/@neowinfeed/post/Dg0Z5SXCHuY/get-help-with-all-sorts-of-questions-and-tasks-making-problem-solving-and"
     ],
@@ -3509,6 +3446,69 @@
     "keys": [
       "hn:50966836",
       "https://github.com/pieria-art/Pieria"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://resourify.com/topics/ai-coding-agents",
+      "https://resourify.com/topics/ai-coding-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier",
+      "https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ribbonpost.com/free/developer-tools",
+      "https://ribbonpost.com/free/developer-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rick-orphen/what-a-green-build-cant-tell-your-coding-agent-1oel",
+      "https://dev.to/rick-orphen/what-a-green-build-cant-tell-your-coding-agent-1oel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/koansak/how-to-make-claude-code-and-codex-review-each-others-code-5gf4",
+      "https://dev.to/koansak/how-to-make-claude-code-and-codex-review-each-others-code-5gf4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/im_ad/hugging-face-for-normal-developers-what-it-is-and-how-i-plug-it-into-projects-1ohf",
+      "https://dev.to/im_ad/hugging-face-for-normal-developers-what-it-is-and-how-i-plug-it-into-projects-1ohf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/furkangozukara/how-to-train-a-lora-on-a-low-vram-gpu-6-gb-and-8-gb-13g5",
+      "https://dev.to/furkangozukara/how-to-train-a-lora-on-a-low-vram-gpu-6-gb-and-8-gb-13g5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/how-to-optimize-voice-ai-costs-in-production-5am3",
+      "https://dev.to/voice_developer/how-to-optimize-voice-ai-costs-in-production-5am3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jahnavi_konanki/feedback-iq-building-a-user-feedback-synthesizer-with-long-term-agent-memory-3bfk",
+      "https://dev.to/jahnavi_konanki/feedback-iq-building-a-user-feedback-synthesizer-with-long-term-agent-memory-3bfk"
     ],
     "alerted": false
   }
