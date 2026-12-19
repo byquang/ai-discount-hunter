@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe",
-      "https://dev.to/thewizardaaps/elio-ai-vs-chatgpt-plus-vs-runway-vs-suno-2026-all-in-one-ai-workspace-guide-5cbe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/agentrouter-vs-codex",
-      "https://startupcredits.org/vs/agentrouter-vs-codex"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/runable-vs-hashicorp",
-      "https://startupcredit.ai/vs/runable-vs-hashicorp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50865302",
-      "https://notesplus.io/linux-versions"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/unshuckled/status/2131650042809196929",
       "https://x.com/unshuckled/status/2131650042809196929"
     ],
@@ -3509,6 +3481,34 @@
     "keys": [
       "community:https://dev.to/woojinlim530/rtx-5090-vs-dual-rtx-3090-vs-mac-studio-m4-max-vs-dgx-spark-gb10-best-local-ai-rig-in-2026-897",
       "https://dev.to/woojinlim530/rtx-5090-vs-dual-rtx-3090-vs-mac-studio-m4-max-vs-dgx-spark-gb10-best-local-ai-rig-in-2026-897"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/book0feli/what-are-atomic-units-usdc-amounts-728",
+      "https://dev.to/book0feli/what-are-atomic-units-usdc-amounts-728"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fastgpu/how-much-vram-and-cloud-gpu-budget-do-this-weeks-trending-open-models-need-q1-2027-benchmark-24o6",
+      "https://dev.to/fastgpu/how-much-vram-and-cloud-gpu-budget-do-this-weeks-trending-open-models-need-q1-2027-benchmark-24o6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ai-ksk/pi-h3-15-in-comfyui-two-step-and-four-step-video-dwd-decoding-and-sparse-attention-1ci6",
+      "https://dev.to/ai-ksk/pi-h3-15-in-comfyui-two-step-and-four-step-video-dwd-decoding-and-sparse-attention-1ci6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768",
+      "https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768"
     ],
     "alerted": false
   }
