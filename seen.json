@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8",
-      "https://dev.to/damogallagher/ses-autonomous-replies-ai-email-conversations-safeguards-limits-cost-50c8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vectle/cant-connect-through-this-proxy-is-the-best-failure-your-agent-stack-has-fail-at-launch-3m01",
-      "https://dev.to/vectle/cant-connect-through-this-proxy-is-the-best-failure-your-agent-stack-has-fail-at-launch-3m01"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/taskade/why-ai-agents-need-an-ontology-the-write-path-nobody-talks-about-2026-3f2i",
-      "https://dev.to/taskade/why-ai-agents-need-an-ontology-the-write-path-nobody-talks-about-2026-3f2i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50853168",
-      "https://miskibin.github.io/synkopa"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50857172",
-      "https://headstart.decoupled.cam/announcement"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50857068",
-      "https://apps.apple.com/us/app/facer-desktop-clock/id6788139573?mt=12"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50856815",
-      "https://github.com/BrianWeiHaoMa/ImageStash"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
       "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding"
     ],
@@ -3509,6 +3453,62 @@
     "keys": [
       "hn:50959200",
       "https://news.ycombinator.com/item?id=50959200"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2",
+      "https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5",
+      "https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/las-ia-recuerdan-tus-chats-pasados-dic-2026-m6e",
+      "https://dev.to/rankedbytask/las-ia-recuerdan-tus-chats-pasados-dic-2026-m6e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rankedbytask/do-ai-tools-remember-your-past-chats-memory-statements-for-11-tools-dec-2026-2he1",
+      "https://dev.to/rankedbytask/do-ai-tools-remember-your-past-chats-memory-statements-for-11-tools-dec-2026-2he1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aidata_broker/auditing-private-codebases-slack-and-support-tickets-before-licensing-to-ai-labs-with-runnable-380o",
+      "https://dev.to/aidata_broker/auditing-private-codebases-slack-and-support-tickets-before-licensing-to-ai-labs-with-runnable-380o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p",
+      "https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot"
     ],
     "alerted": false
   }
