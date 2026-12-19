@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o",
-      "https://dev.to/voygr/how-to-build-a-local-business-lead-list-in-chatgpt-with-owner-emails-367o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolsteps/how-to-use-nico-ai-for-beginners-free-ai-desktop-buddy-guide-2b11",
-      "https://dev.to/aitoolsteps/how-to-use-nico-ai-for-beginners-free-ai-desktop-buddy-guide-2b11"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc",
-      "https://dev.to/talkernow/how-a-wordpress-plugin-can-read-a-site-and-write-its-own-conversation-prompt-5bbc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://resourify.com/category/trials",
-      "https://resourify.com/category/trials"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/Dg18NTEt7Fs",
-      "https://instagram.com/reel/Dg18NTEt7Fs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://mashable.com/roundup/best-free-dating-sites-apps-2026-tested-reviewed",
-      "https://mashable.com/roundup/best-free-dating-sites-apps-2026-tested-reviewed"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu",
-      "https://qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50869183",
       "https://hubris.live/"
     ],
@@ -3509,6 +3460,55 @@
     "keys": [
       "community:https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o",
       "https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl",
+      "https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dsg319/chatgpt-live-video-what-it-does-and-how-to-use-it-safely-223l",
+      "https://dev.to/dsg319/chatgpt-live-video-what-it-does-and-how-to-use-it-safely-223l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/amir_ali/before-you-index-a-pdf-extract-and-clean-its-text-42fj",
+      "https://dev.to/amir_ali/before-you-index-a-pdf-extract-and-clean-its-text-42fj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/haroonch_rashid_72f1d7e31/codetovideo-free-guide-turn-your-web-app-into-a-demo-video-with-a-local-ai-in-2027-1307",
+      "https://dev.to/haroonch_rashid_72f1d7e31/codetovideo-free-guide-turn-your-web-app-into-a-demo-video-with-a-local-ai-in-2027-1307"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50965904",
+      "https://aurumapp.org/payday-calculator"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/a-million-visitors-in-30-days-and-they-came-to-verify-first-2316",
+      "https://dev.to/rambozambo/a-million-visitors-in-30-days-and-they-came-to-verify-first-2316"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl",
+      "https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl"
     ],
     "alerted": false
   }
