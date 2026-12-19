@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/nestdaddy/ai-memory-explained-what-it-is-how-it-works-and-how-to-give-every-ai-one-cai",
-      "https://dev.to/nestdaddy/ai-memory-explained-what-it-is-how-it-works-and-how-to-give-every-ai-one-cai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp",
       "https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "hn:50960198",
       "https://news.ycombinator.com/item?id=50960198"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
     ],
     "alerted": false
   }
