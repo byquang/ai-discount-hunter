@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/magickingdom33/i-verify-whether-agent-bounties-are-actually-funded-heres-the-data-from-40-boards-48o5",
-      "https://dev.to/magickingdom33/i-verify-whether-agent-bounties-are-actually-funded-heres-the-data-from-40-boards-48o5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shakilshazal/ai-will-not-take-your-job-the-engineer-who-uses-ai-better-will-4ggd",
-      "https://dev.to/shakilshazal/ai-will-not-take-your-job-the-engineer-who-uses-ai-better-will-4ggd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nestdaddy/ai-long-term-memory-how-to-give-any-ai-a-memory-that-lasts-months-not-minutes-3m30",
-      "https://dev.to/nestdaddy/ai-long-term-memory-how-to-give-any-ai-a-memory-that-lasts-months-not-minutes-3m30"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/gpt-63-astra-is-here-native-audio-and-video-24-hour-persistent-mode-same-840-price-pf8",
-      "https://dev.to/paullovelace/gpt-63-astra-is-here-native-audio-and-video-24-hour-persistent-mode-same-840-price-pf8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nestdaddy/ai-memory-explained-what-it-is-how-it-works-and-how-to-give-every-ai-one-cai",
       "https://dev.to/nestdaddy/ai-memory-explained-what-it-is-how-it-works-and-how-to-give-every-ai-one-cai"
     ],
@@ -3509,6 +3474,41 @@
     "keys": [
       "community:https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2",
       "https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j",
+      "https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk",
+      "https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/luka_3f773b010e03a19a242a/cutting-sillytavern-lorebook-character-card-api-costs-by-90-with-openai-compatible-prompt-caching-2bab",
+      "https://dev.to/luka_3f773b010e03a19a242a/cutting-sillytavern-lorebook-character-card-api-costs-by-90-with-openai-compatible-prompt-caching-2bab"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50960198",
+      "https://news.ycombinator.com/item?id=50960198"
     ],
     "alerted": false
   }
