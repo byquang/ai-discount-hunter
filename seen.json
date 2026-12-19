@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@agentprompts.ai/post/Dg1HBUBlny5/settings-done-your-phones-ai-side-lives-in-one-free-vault-prompts-link-in-bio",
-      "https://threads.com/@agentprompts.ai/post/Dg1HBUBlny5/settings-done-your-phones-ai-side-lives-in-one-free-vault-prompts-link-in-bio"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/VaibhavSisinty/status/2131766290637611362",
-      "https://x.com/VaibhavSisinty/status/2131766290637611362"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sunsiyuan/add-deepseek-v4-to-opencode-1h2i",
-      "https://dev.to/sunsiyuan/add-deepseek-v4-to-opencode-1h2i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/toai/implementing-automatic-secret-masking-in-python-structured-logs-1b9b",
-      "https://dev.to/toai/implementing-automatic-secret-masking-in-python-structured-logs-1b9b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jakeserota/what-googles-ai-cites-in-10-creator-niches-em6",
-      "https://dev.to/jakeserota/what-googles-ai-cites-in-10-creator-niches-em6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@liz.on.the.web/post/Dg20TCmiGqx/the-month-ai-opportunity-starts-with-a-useful-skill-open-works-pays-up-to-month",
-      "https://threads.com/@liz.on.the.web/post/Dg20TCmiGqx/the-month-ai-opportunity-starts-with-a-useful-skill-open-works-pays-up-to-month"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/thienng65/ferry-a-windows-ssh-and-sftp-client-46c0",
-      "https://dev.to/thienng65/ferry-a-windows-ssh-and-sftp-client-46c0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/feedmcp/how-to-build-an-ai-competitor-ad-intelligence-agent-across-reddit-x-youtube-tiktok-4-ad-dmb",
-      "https://dev.to/feedmcp/how-to-build-an-ai-competitor-ad-intelligence-agent-across-reddit-x-youtube-tiktok-4-ad-dmb"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/appjs_7055/one-cell-should-change-a-pairing-exercise-for-selection-scoped-ai-edits-1mci",
-      "https://dev.to/appjs_7055/one-cell-should-change-a-pairing-exercise-for-selection-scoped-ai-edits-1mci"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/deiaynguyen/openai-vs-anthropic-math-debates-how-ai-proof-benchmarks-work-132m",
-      "https://dev.to/deiaynguyen/openai-vs-anthropic-math-debates-how-ai-proof-benchmarks-work-132m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj",
       "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj"
     ],
@@ -3509,6 +3439,77 @@
     "keys": [
       "hn:50968272",
       "https://github.com/Flux159/nebula"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jenniferevangelistade/my-income-agent-counted-a-cleaners-pix-twice-sentry-traces-showed-me-where-and-why-it-then-got-4hkl",
+      "https://dev.to/jenniferevangelistade/my-income-agent-counted-a-cleaners-pix-twice-sentry-traces-showed-me-where-and-why-it-then-got-4hkl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bestpickjournal/the-unlimited-ai-plan-is-a-rate-limit-with-a-marketing-budget-four-caps-to-check-before-you-4fpb",
+      "https://dev.to/bestpickjournal/the-unlimited-ai-plan-is-a-rate-limit-with-a-marketing-budget-four-caps-to-check-before-you-4fpb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dzentota/my-agent-emailed-a-creator-his-agent-replied-3c9o",
+      "https://dev.to/dzentota/my-agent-emailed-a-creator-his-agent-replied-3c9o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zhangyan88073rock/muse-invite-code-03n03x-1-billion-tokens-for-both-of-us-30-spots-left-2g11",
+      "https://dev.to/zhangyan88073rock/muse-invite-code-03n03x-1-billion-tokens-for-both-of-us-30-spots-left-2g11",
+      "https://muse.ai/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j",
+      "https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp",
+      "https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/henryzhang/shipping-seedance-26-720p-4k-and-a-zero-prompt-ai-video-director-on-cloudflare-workers-token-f90",
+      "https://dev.to/henryzhang/shipping-seedance-26-720p-4k-and-a-zero-prompt-ai-video-director-on-cloudflare-workers-token-f90"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50968901",
+      "https://news.ycombinator.com/item?id=50968901"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/moshiurrahmandeap/a-3-hour-bug-taught-me-why-i-built-whybase-how-to-map-which-file-holds-which-logic-1kn3",
+      "https://dev.to/moshiurrahmandeap/a-3-hour-bug-taught-me-why-i-built-whybase-how-to-map-which-file-holds-which-logic-1kn3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6",
+      "https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6"
     ],
     "alerted": false
   }
