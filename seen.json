@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp",
-      "https://dev.to/neural_ethos/the-family-dog-as-a-superhero-the-water-cycle-as-a-worksheet-writing-prompts-for-kids-coloring-1pjp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/KicksDeals/status/2131241313114996915",
-      "https://x.com/KicksDeals/status/2131241313114996915"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tayyabvirk/how-to-pick-the-right-ai-tools-for-your-workflow-in-2026-without-wasting-money-1ip2",
-      "https://dev.to/tayyabvirk/how-to-pick-the-right-ai-tools-for-your-workflow-in-2026-without-wasting-money-1ip2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
-      "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/geopulse_research/otterly-vs-workagent-geo-a-2026-alternative-buyers-guide-1mah",
-      "https://dev.to/geopulse_research/otterly-vs-workagent-geo-a-2026-alternative-buyers-guide-1mah"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50859500",
       "https://news.ycombinator.com/item?id=50859500"
     ],
@@ -3509,6 +3474,41 @@
     "keys": [
       "official:https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
       "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/venturepitchonline/free-online-pitch-6-japanese-ai-biotech-saas-startups-at-venture-pitch-online-vol127-2n5k",
+      "https://dev.to/venturepitchonline/free-online-pitch-6-japanese-ai-biotech-saas-startups-at-venture-pitch-online-vol127-2n5k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rel8ble/turning-a-whole-docs-site-into-llm-ready-markdown-for-rag-with-python-17-pages-in-27-seconds-no-2h28",
+      "https://dev.to/rel8ble/turning-a-whole-docs-site-into-llm-ready-markdown-for-rag-with-python-17-pages-in-27-seconds-no-2h28"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj",
+      "https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jarbirdrouterops/cutting-cline-roo-code-claude-opus-55-bills-with-a-1-line-base-url-swap-live-spreads-1f3e",
+      "https://dev.to/jarbirdrouterops/cutting-cline-roo-code-claude-opus-55-bills-with-a-1-line-base-url-swap-live-spreads-1f3e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848",
+      "https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848"
     ],
     "alerted": false
   }
