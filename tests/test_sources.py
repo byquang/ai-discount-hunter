@@ -34,6 +34,12 @@ RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
 <description><![CDATA[Claim by November 24 at <a href="https://vendor.example/claim">the offer page</a>.]]></description></item>
 <item><title>Old promo</title><link>https://vendor.example/old</link><pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate></item>
 </channel></rss>"""
+GITHUB_CHANGELOG_RSS = b"""<rss version="2.0"><channel>
+<item><title>Copilot adds a new model</title><link>https://blog.github.com/changelog/copilot-new-model/</link>
+<pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate><category>Release</category><category>Copilot</category></item>
+<item><title>GitHub Actions update</title><link>https://blog.github.com/changelog/actions-update/</link>
+<pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate><category>Release</category><category>Actions</category></item>
+</channel></rss>"""
 ATOM = b"""<feed xmlns="http://www.w3.org/2005/Atom">
 <entry><title>Free credits this week</title>
 <link rel="self" href="https://vendor.example/feed-entry"/>
@@ -119,6 +125,9 @@ class SourceTests(unittest.TestCase):
                 return hn
             if url in DEAL_FEEDS.values():
                 return rss_response(OZB_RSS)
+            if url == "https://blog.github.com/changelog/feed/":
+                self.assertFalse(kwargs["allow_redirects"])
+                return rss_response(GITHUB_CHANGELOG_RSS)
             if url == "https://www.anthropic.com/news":
                 return rss_response(ANTHROPIC_HTML)
             if url == "https://platform.claude.com/docs/en/release-notes/overview.md":
@@ -133,6 +142,8 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(len(official), len(OFFICIAL_FEEDS) + 3)
         self.assertEqual(official[0].published, datetime(2026, 11, 17, 16, tzinfo=timezone.utc))
         self.assertEqual(official[0].links, ("https://vendor.example/claim",))
+        self.assertIn("Copilot adds a new model", [post.title for post in official])
+        self.assertNotIn("GitHub Actions update", [post.title for post in posts])
         deals = [post for post in posts if post.source_id.startswith("community:")]
         self.assertEqual(len(deals), len(COMMUNITY_FEEDS) + len(DEAL_FEEDS))
         self.assertEqual(deals[0].published, datetime(2026, 11, 20, 16, tzinfo=timezone.utc))
@@ -328,6 +339,20 @@ class SourceTests(unittest.TestCase):
             feed_posts(b"<!DOCTYPE rss><rss><channel/></rss>", SINCE, NOW, "official")
         with self.assertRaisesRegex(ValueError, "Unexpected document type"):
             feed_posts(b"<!DOCTYPE feed>" + ATOM, SINCE, NOW, "official")
+
+    def test_feed_redirect_warning_reports_only_http_status(self):
+        session = Mock()
+        redirect = rss_response(b"")
+        redirect.status_code = 301
+        redirect.headers["Location"] = "https://example.com/?secret=do-not-log"
+        hn = Mock()
+        hn.json.return_value = {"hits": []}
+        session.get.side_effect = lambda url, **kwargs: hn if url == HN_URL else redirect
+        with self.assertLogs("promo_hunter.sources", level="WARNING") as logs:
+            result = discover(session, NOW)
+        self.assertTrue(result.partial)
+        self.assertIn("WARNING:promo_hunter.sources:GitHub Copilot feed returned HTTP 301", logs.output)
+        self.assertNotIn("do-not-log", "\n".join(logs.output))
 
     def test_scheduled_scopes_stay_within_the_free_search_budget(self):
         with tempfile.TemporaryDirectory() as folder:

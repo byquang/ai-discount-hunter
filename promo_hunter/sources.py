@@ -4,6 +4,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from functools import partial as bind
 from html.parser import HTMLParser
 from typing import Literal
 from urllib.parse import urljoin, urlsplit
@@ -26,7 +27,7 @@ OPEN_WEB_TERMS = (
 OFFICIAL_FEEDS = {
     "OpenAI": "https://openai.com/news/rss.xml",
     "Cursor": "https://cursor.com/changelog/rss.xml",
-    "GitHub Copilot": "https://github.blog/ai-and-ml/github-copilot/feed/",
+    "GitHub Copilot": "https://blog.github.com/changelog/feed/",
     "Google AI": "https://blog.google/innovation-and-ai/technology/ai/rss/",
     "Replit": "https://replit.com/blog/feed.xml",
     "Claude": "https://claude.com/resources/articles/rss.xml",
@@ -151,7 +152,9 @@ def atom_posts(root: ElementTree.Element, since: datetime, now: datetime, prefix
     return posts
 
 
-def feed_posts(raw: bytes, since: datetime, now: datetime, prefix: str) -> list[Candidate]:
+def feed_posts(
+    raw: bytes, since: datetime, now: datetime, prefix: str, *, rss_category: str | None = None
+) -> list[Candidate]:
     try:
         parser = ElementTree.XMLParser(target=FeedBuilder())
         root = ElementTree.fromstring(raw, parser=parser)
@@ -164,6 +167,8 @@ def feed_posts(raw: bytes, since: datetime, now: datetime, prefix: str) -> list[
         raise ValueError("Missing RSS channel")
     posts = []
     for item in channel.iterfind("item"):
+        if rss_category is not None and not any(tag.text == rss_category for tag in item.iterfind("category")):
+            continue
         url, title = web_url(item.findtext("link")), item.findtext("title")
         if not url or not title:
             continue
@@ -196,7 +201,7 @@ def fetch_source(session: requests.Session, url: str) -> bytes:
     with session.get(url, stream=True, timeout=FEED_TIMEOUT, allow_redirects=False) as response:
         response.raise_for_status()
         if response.status_code != 200:
-            raise ValueError("Unexpected feed response")
+            raise requests.HTTPError(response=response)
         payload = bytearray()
         for chunk in response.iter_content(65536):
             payload.extend(chunk)
@@ -206,9 +211,9 @@ def fetch_source(session: requests.Session, url: str) -> bytes:
 
 
 def fetch_feed(
-    session: requests.Session, url: str, since: datetime, now: datetime, prefix: str
+    session: requests.Session, url: str, since: datetime, now: datetime, prefix: str, *, rss_category: str | None = None
 ) -> list[Candidate]:
-    return feed_posts(fetch_source(session, url), since, now, prefix)
+    return feed_posts(fetch_source(session, url), since, now, prefix, rss_category=rss_category)
 
 
 class AnthropicNews(HTMLParser):
@@ -456,7 +461,11 @@ def discover(
 
     if feeds != "none":
         feeds_to_check = [
-            (f"{label} feed", cutoff, fetch_feed, (session, url, cutoff, now, prefix))
+            (
+                f"{label} feed", cutoff,
+                bind(fetch_feed, rss_category="Copilot") if label == "GitHub Copilot" else fetch_feed,
+                (session, url, cutoff, now, prefix),
+            )
             for prefix, group, cutoff in (
                 ("official", OFFICIAL_FEEDS, promo_since),
                 ("community", COMMUNITY_FEEDS, community_since),
