@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
-      "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cuebor/cuebor-vs-notion-ai-what-an-agency-gets-from-each-14n2",
-      "https://dev.to/cuebor/cuebor-vs-notion-ai-what-an-agency-gets-from-each-14n2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/barcuchj/building-clean-rag-ai-research-corpora-from-hugging-face-reddit-and-any-webpage-18dp",
-      "https://dev.to/barcuchj/building-clean-rag-ai-research-corpora-from-hugging-face-reddit-and-any-webpage-18dp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/987792",
       "https://ozbargain.com.au/node/987792",
       "https://one.google.com/about/google-ai-plans"
@@ -3510,6 +3489,27 @@
     "keys": [
       "hn:50970619",
       "https://linjal.app/template/spectrum"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p",
+      "https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolssimplified/gemini-computer-use-on-macos-a-practical-guide-to-the-free-rollout-3n2l",
+      "https://dev.to/aitoolssimplified/gemini-computer-use-on-macos-a-practical-guide-to-the-free-rollout-3n2l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7",
+      "https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7"
     ],
     "alerted": false
   }
