@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "hn:50859500",
-      "https://news.ycombinator.com/item?id=50859500"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/IntuitMachine/status/2131065017411699179",
       "https://x.com/IntuitMachine/status/2131065017411699179"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848",
       "https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
     ],
     "alerted": false
   }
