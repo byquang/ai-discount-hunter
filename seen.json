@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj",
-      "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-account-deletion-and-data-retention-grace-periods-cascades-and-backups-9lj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h",
-      "https://dev.to/ibrahim_elghazaly_ai/gcc-egypt-executive-ai-roi-sovereign-rag-engineering-guide-qatar-qdppl-uae-difcpdpl-saudi-2h5h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/github-vs-notion-startup-program",
-      "https://startupcredit.ai/vs/github-vs-notion-startup-program"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/microsoft-for-startups-program-vs-agentrouter",
-      "https://startupcredits.org/vs/microsoft-for-startups-program-vs-agentrouter"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredits.org/vs/pixverse-ai-vs-coderabbit",
       "https://startupcredits.org/vs/pixverse-ai-vs-coderabbit"
     ],
@@ -3510,6 +3482,34 @@
     "keys": [
       "community:https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6",
       "https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18",
+      "https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce",
+      "https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/interiorfieldnotes/the-last-mile-is-made-of-credentials-37j3",
+      "https://dev.to/interiorfieldnotes/the-last-mile-is-made-of-credentials-37j3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc",
+      "https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc"
     ],
     "alerted": false
   }
