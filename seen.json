@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "hn:50869183",
-      "https://hubris.live/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/skillwrightlabs/how-to-write-a-claude-code-skill-that-actually-triggers-lessons-from-writing-245-of-them-55o2",
-      "https://dev.to/skillwrightlabs/how-to-write-a-claude-code-skill-that-actually-triggers-lessons-from-writing-245-of-them-55o2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g",
-      "https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh",
       "https://dev.to/rankedbytask/ia-para-tus-propositos-de-ano-nuevo-2027-la-herramienta-no-1-para-cada-meta-2kkh"
     ],
@@ -3509,6 +3488,27 @@
     "keys": [
       "community:https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl",
       "https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/GateTiou/status/2133704045802008615",
+      "https://x.com/GateTiou/status/2133704045802008615"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/qi9098/status/2133803810099466629",
+      "https://x.com/qi9098/status/2133803810099466629"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50966447",
+      "https://myenhancer.com/"
     ],
     "alerted": false
   }
