@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/unshuckled/status/2131650042809196929",
-      "https://x.com/unshuckled/status/2131650042809196929"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/StatsWire/status/2131547078921003090",
       "https://x.com/StatsWire/status/2131547078921003090"
     ],
@@ -3509,6 +3502,13 @@
     "keys": [
       "community:https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768",
       "https://dev.to/pcplace/claude-code-remote-control-on-a-server-that-never-sleeps-1768"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50963547",
+      "https://news.ycombinator.com/item?id=50963547"
     ],
     "alerted": false
   }
