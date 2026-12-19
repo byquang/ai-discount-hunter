@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredits.org/vs/pixverse-ai-vs-coderabbit",
-      "https://startupcredits.org/vs/pixverse-ai-vs-coderabbit"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/free-ai-mastering",
-      "https://producthunt.com/products/free-ai-mastering"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/DataChaz/status/2132017592613343260",
-      "https://x.com/DataChaz/status/2132017592613343260"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@theaiimpact/post/Dg0fBXEkhbf/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books",
-      "https://threads.com/@theaiimpact/post/Dg0fBXEkhbf/hey-as-promised-heres-the-free-library-of-ai-skills-based-on-bestselling-books"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9",
       "https://dev.to/alkeke45cpu/one-wallet-36-tools-an-mcp-server-your-agent-pays-per-call-in-usdc-x402-no-api-keys-4bj9"
     ],
@@ -3510,6 +3482,34 @@
     "keys": [
       "community:https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc",
       "https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ooyu_a97cfac41c3/how-solo-devs-quietly-drifted-to-250mo-in-ai-subscriptions-and-the-42mo-byok-reset-4ola",
+      "https://dev.to/ooyu_a97cfac41c3/how-solo-devs-quietly-drifted-to-250mo-in-ai-subscriptions-and-the-42mo-byok-reset-4ola"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lilcaps2/runpod-pod-vs-digitalocean-l40s-droplet-break-even-calculator-elevenlabs-vs-synthesia-guide-5ekh",
+      "https://dev.to/lilcaps2/runpod-pod-vs-digitalocean-l40s-droplet-break-even-calculator-elevenlabs-vs-synthesia-guide-5ekh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/govind_yadav/i-built-codez-an-open-source-ai-coding-agent-in-rust-that-saves-85-on-every-task-39l",
+      "https://dev.to/govind_yadav/i-built-codez-an-open-source-ai-coding-agent-in-rust-that-saves-85-on-every-task-39l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3",
+      "https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3"
     ],
     "alerted": false
   }
