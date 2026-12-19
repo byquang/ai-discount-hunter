@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@div__pradeep/post/Dg2Bax4m-zV/google-just-made-geminis-ai-agent-free-it-used-to-cost-a-month-you-give-it-a",
-      "https://threads.com/@div__pradeep/post/Dg2Bax4m-zV/google-just-made-geminis-ai-agent-free-it-used-to-cost-a-month-you-give-it-a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@liz.on.the.web/post/Dg0Pe_CCCek/openworks-pays-up-to-a-month-a-useful-ai-tool-can-be-a-simple-table-my-free",
-      "https://threads.com/@liz.on.the.web/post/Dg0Pe_CCCek/openworks-pays-up-to-a-month-a-useful-ai-tool-can-be-a-simple-table-my-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@agentprompts.ai/post/Dg1HBUBlny5/settings-done-your-phones-ai-side-lives-in-one-free-vault-prompts-link-in-bio",
       "https://threads.com/@agentprompts.ai/post/Dg1HBUBlny5/settings-done-your-phones-ai-side-lives-in-one-free-vault-prompts-link-in-bio"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "hn:50967906",
       "https://pebblestonecms.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50968353",
+      "https://news.ycombinator.com/item?id=50968353"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50968272",
+      "https://github.com/Flux159/nebula"
     ],
     "alerted": false
   }
