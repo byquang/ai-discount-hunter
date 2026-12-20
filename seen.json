@@ -1,63 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/beatapi_io/running-24-hour-gpt-63-astra-persistent-agents-without-paying-840-or-500mo-exact-token-math-5gi5",
-      "https://dev.to/beatapi_io/running-24-hour-gpt-63-astra-persistent-agents-without-paying-840-or-500mo-exact-token-math-5gi5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/wakthi_anam_53e2b233ccdd9/introducing-ai-life-rescue-your-personal-ai-operating-system-beta-2l3b",
-      "https://dev.to/wakthi_anam_53e2b233ccdd9/introducing-ai-life-rescue-your-personal-ai-operating-system-beta-2l3b",
-      "https://ai-life-rescue.pages.dev/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paxtechnologyservices/gpt-63-astra-can-work-for-a-day-who-checks-what-it-did-at-hour-14-1g11",
-      "https://dev.to/paxtechnologyservices/gpt-63-astra-can-work-for-a-day-who-checks-what-it-did-at-hour-14-1g11"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk",
-      "https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xirgabby/my-ai-agent-built-a-tank-bot-iterated-it-seven-times-and-cleared-100-ranked-sets-3cl",
-      "https://dev.to/xirgabby/my-ai-agent-built-a-tank-bot-iterated-it-seven-times-and-cleared-100-ranked-sets-3cl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64",
-      "https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lalitha31/build-vs-buy-how-to-evaluate-the-engineering-cost-of-a-loan-origination-system-233p",
-      "https://dev.to/lalitha31/build-vs-buy-how-to-evaluate-the-engineering-cost-of-a-loan-origination-system-233p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/beatapi_io/seedance-30-pre-release-roadmap-prompt-architecture-vs-live-seedance-25-api-16an",
-      "https://dev.to/beatapi_io/seedance-30-pre-release-roadmap-prompt-architecture-vs-live-seedance-25-api-16an"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
       "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
     ],
@@ -3508,6 +3451,63 @@
     "keys": [
       "web:https://www.threads.com/@agentprompts.ai",
       "https://threads.com/@agentprompts.ai"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kartalioai/a-95b-moe-model-ran-at-108-toks-on-one-rtx-3090-where-did-the-memory-go-5086",
+      "https://dev.to/kartalioai/a-95b-moe-model-ran-at-108-toks-on-one-rtx-3090-where-did-the-memory-go-5086"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rileyfastdigital/how-seo-agencies-can-sell-ai-search-geo-and-email-authentication-audits-as-a-monthly-retainer-1nab",
+      "https://dev.to/rileyfastdigital/how-seo-agencies-can-sell-ai-search-geo-and-email-authentication-audits-as-a-monthly-retainer-1nab"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n",
+      "https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/li_yi_dcec96bf2647dec1b7e/i-followed-the-view-all-button-on-my-own-popular-tab-none-of-its-8-tools-were-on-the-page-36n5",
+      "https://dev.to/li_yi_dcec96bf2647dec1b7e/i-followed-the-view-all-button-on-my-own-popular-tab-none-of-its-8-tools-were-on-the-page-36n5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sabo_d/masterbr-ai-mixing-mastering-noise-removal-publishing-track-detector-3l3l",
+      "https://dev.to/sabo_d/masterbr-ai-mixing-mastering-noise-removal-publishing-track-detector-3l3l",
+      "https://masterbr.net/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/greatsage_sh/otterkeeper-or-octoparse-plans-read-on-20-december-2026-and-which-job-each-fits-58d2",
+      "https://dev.to/greatsage_sh/otterkeeper-or-octoparse-plans-read-on-20-december-2026-and-which-job-each-fits-58d2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vivek_itp/how-far-a-vibecoded-application-actually-gets-57i4",
+      "https://dev.to/vivek_itp/how-far-a-vibecoded-application-actually-gets-57i4"
     ],
     "alerted": false
   }
