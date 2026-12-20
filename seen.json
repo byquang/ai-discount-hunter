@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j",
-      "https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50879512",
-      "https://kaggle.com/discussions/product-feedback/766456"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-      "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
       "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
     ],
@@ -3508,6 +3487,27 @@
     "keys": [
       "community:https://dev.to/stackbenchreviews/higgsfield-ai-review-plans-credit-math-and-video-generation-output-3gln",
       "https://dev.to/stackbenchreviews/higgsfield-ai-review-plans-credit-math-and-video-generation-output-3gln"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/malikatif/grammarly-premium-price-in-pakistan-is-it-worth-it-for-students-o9o",
+      "https://dev.to/malikatif/grammarly-premium-price-in-pakistan-is-it-worth-it-for-students-o9o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/claude_gravity/ai-video-prompts-that-survive-frame-one-the-hook-character-lock-and-qc-checklist-54le",
+      "https://dev.to/claude_gravity/ai-video-prompts-that-survive-frame-one-the-hook-character-lock-and-qc-checklist-54le"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techfindstodayhq/gpt-live-12-and-full-duplex-voice-what-changes-for-builders-id9",
+      "https://dev.to/techfindstodayhq/gpt-live-12-and-full-duplex-voice-what-changes-for-builders-id9"
     ],
     "alerted": false
   }
