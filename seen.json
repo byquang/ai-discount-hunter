@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the",
-      "https://threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mp3sss31/adaptive-practice-item-selection-spacing-and-the-bandit-problems-nobody-warns-you-about-4mm2",
-      "https://dev.to/mp3sss31/adaptive-practice-item-selection-spacing-and-the-bandit-problems-nobody-warns-you-about-4mm2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a",
       "https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a"
     ],
@@ -3508,6 +3494,20 @@
     "keys": [
       "community:https://dev.to/woaini/expressive-speech-tts-apis-minimax-open-platform-and-amazon-polly-compared-for-2026-4780",
       "https://dev.to/woaini/expressive-speech-tts-apis-minimax-open-platform-and-amazon-polly-compared-for-2026-4780"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/arjunaj7/a-prompt-cache-is-only-warm-when-a-request-reads-it-e6f",
+      "https://dev.to/arjunaj7/a-prompt-cache-is-only-warm-when-a-request-reads-it-e6f"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vanmaiyeuemsttt/self-hosting-n8n-dify-and-ollama-in-2026-real-ram-sizing-monthly-cost-breakdown-4md2",
+      "https://dev.to/vanmaiyeuemsttt/self-hosting-n8n-dify-and-ollama-in-2026-real-ram-sizing-monthly-cost-breakdown-4md2"
     ],
     "alerted": false
   }
