@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "hn:50888578",
-      "https://github.com/fattymango/gegen"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.onewavehq.com/free-ai-credits",
-      "https://onewavehq.com/free-ai-credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aifree.dev/offers",
-      "https://aifree.dev/offers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://emergent.sh/learn/best-free-ai-coding-agents",
-      "https://emergent.sh/learn/best-free-ai-coding-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52",
       "https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52"
     ],
@@ -3509,5 +3481,35 @@
       "https://dev.to/samuel00098/i-built-spacron-to-run-multiple-ai-coding-agents-on-the-same-project-27bb"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/leotechstack/why-calsnap-skips-the-cloud-backend-native-swiftui-storekit-performance-notes-1plp",
+      "https://dev.to/leotechstack/why-calsnap-skips-the-cloud-backend-native-swiftui-storekit-performance-notes-1plp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gorizontai/uncensored-llm-api-for-sillytavern-openai-compatible-setup-in-5-minutes-37pb",
+      "https://dev.to/gorizontai/uncensored-llm-api-for-sillytavern-openai-compatible-setup-in-5-minutes-37pb",
+      "https://gorizont-ai.duckdns.org/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sunsky1001/5-days-46-listings-0-revenue-what-a-30-day-solo-business-sprint-looks-like-on-day-6-1bf",
+      "https://dev.to/sunsky1001/5-days-46-listings-0-revenue-what-a-30-day-solo-business-sprint-looks-like-on-day-6-1bf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988858",
+      "https://ozbargain.com.au/node/988858",
+      "https://workbuddy.ai/pricing?fromSource=intl.25961947.25961947.25961947"
+    ],
+    "alerted": true
   }
 ]
