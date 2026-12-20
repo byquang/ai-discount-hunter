@@ -179,12 +179,11 @@ class ScanTests(unittest.TestCase):
         post.return_value = Mock(status_code=status, **{"json.return_value": payload})
         return post
 
-    def test_no_candidates_sends_one_update_without_classification(self):
+    def test_no_candidates_skips_classification_and_telegram(self):
         self.discover.return_value = DiscoveryResult([])
         self.assertEqual(main(), 0)
         self.classify.assert_not_called()
-        self.assertEqual(self.send_message.call_count, 1)
-        self.assertIn("No new promotions found in this scan", self.send_message.call_args.args[-1])
+        self.send_message.assert_not_called()
 
     def test_only_first_scheduled_run_in_an_hour_searches_tavily(self):
         self.discover.return_value = DiscoveryResult([])
@@ -251,44 +250,41 @@ class ScanTests(unittest.TestCase):
         official = Candidate("official:1", "100% off", "Claim by Friday", community.url)
         self.assertEqual(select_candidates([community, official], self.seen), [official])
 
-    def test_all_rejected_sends_one_update_and_records_the_checked_post(self):
+    def test_rejected_candidate_is_recorded_without_a_telegram_message(self):
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.return_value = [None]
         self.assertEqual(main(), 0)
-        self.assertEqual(self.send_message.call_count, 1)
-        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+        self.send_message.assert_not_called()
         self.assertTrue(Seen(self.seen.path).contains(POST.keys))
 
-    def test_duplicate_claim_still_gets_an_empty_scan_update(self):
+    def test_duplicate_claim_sends_no_telegram_message(self):
         self.seen.remember((url_key(OFFER.url),), alerted=True)
         self.seen.save()
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.return_value = [OFFER]
         self.assertEqual(main(), 0)
-        self.assertEqual(self.send_message.call_count, 1)
-        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+        self.send_message.assert_not_called()
 
-    def test_partial_scan_discloses_missing_sources(self):
+    def test_partial_scan_without_offers_sends_no_telegram_message(self):
         self.discover.return_value = DiscoveryResult([], partial=True)
         self.assertEqual(main(), 0)
-        self.assertEqual(self.send_message.call_count, 1)
-        self.assertIn("Some sources could not be checked", self.send_message.call_args.args[-1])
+        self.send_message.assert_not_called()
 
-    def test_promotion_is_not_followed_by_an_empty_update(self):
+    def test_new_promotion_sends_one_offer_alert(self):
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.return_value = [OFFER]
         self.assertEqual(main(), 0)
         self.assertEqual(self.send_message.call_count, 1)
         self.assertEqual(self.send_message.call_args.args[-1], format_alert(OFFER))
 
-    def test_total_source_failure_does_not_send_an_empty_update(self):
+    def test_total_source_failure_sends_one_failure_alert(self):
         self.discover.side_effect = RuntimeError("https://example.test/?token=fake-key")
         with self.assertLogs("promo_hunter.__main__", level="ERROR"):
             self.assertEqual(main(), 1)
         self.send_message.assert_called_once()
         self.assertEqual(self.send_message.call_args.args[-1], r"Scan failed: Unexpected error \(RuntimeError\)")
 
-    def test_classification_failure_does_not_send_an_empty_update(self):
+    def test_classification_failure_sends_one_failure_alert(self):
         self.discover.return_value = DiscoveryResult([POST])
         self.classify.side_effect = ValueError("Unusable verdict")
         with self.assertLogs("promo_hunter.__main__", level="ERROR"):
@@ -367,7 +363,7 @@ class ScanTests(unittest.TestCase):
             self.assertEqual(main(), 0)
         self.classify.assert_not_called()
         self.assertEqual(post.call_args.kwargs["json"]["model"], "override")
-        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+        self.send_message.assert_not_called()
 
     def test_both_providers_fail_with_one_failure_alert_and_no_seen_candidates(self):
         self.discover.return_value = DiscoveryResult([POST])
@@ -415,12 +411,13 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(self.send_message.call_args.args[-1], "Scan failed: No classifier API key is configured")
 
     def test_telegram_delivery_failure_is_not_followed_by_a_failure_alert(self):
-        self.discover.return_value = DiscoveryResult([])
+        self.discover.return_value = DiscoveryResult([POST])
+        self.classify.return_value = [OFFER]
         self.send_message.side_effect = TelegramError("Telegram sendMessage returned HTTP 403")
         with self.assertLogs("promo_hunter.__main__", level="ERROR") as logs:
             self.assertEqual(main(), 1)
         self.send_message.assert_called_once()
-        self.assertIn("No new promotions found", self.send_message.call_args.args[-1])
+        self.assertEqual(self.send_message.call_args.args[-1], format_alert(OFFER))
         self.assertIn("Telegram sendMessage returned HTTP 403", logs.output[0])
 
     def test_failed_telegram_failure_alert_does_not_retry(self):
