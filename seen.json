@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.shiksha.com/engineering/computer-science-engineering-chp",
-      "https://shiksha.com/engineering/computer-science-engineering-chp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/TheAIColonyRD/status/2131783976389951589",
-      "https://x.com/TheAIColonyRD/status/2131783976389951589"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Sonofpeace0001/status/2131622575327388147",
-      "https://x.com/Sonofpeace0001/status/2131622575327388147"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can",
       "https://threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can"
     ],
@@ -3508,6 +3487,27 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/987792",
       "https://ozbargain.com.au/node/987792"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/docstar_io/build-vs-buy-a-documentation-platform-how-to-decide-56ha",
+      "https://dev.to/docstar_io/build-vs-buy-a-documentation-platform-how-to-decide-56ha"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nexvolu/nano-banana-3-is-free-in-googles-apps-the-api-is-not-3mnf",
+      "https://dev.to/nexvolu/nano-banana-3-is-free-in-googles-apps-the-api-is-not-3mnf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/duong_nguyen_binh/we-benchmarked-chatgpt-claude-and-gemini-on-50-lunisolar-calendar-zi-wei-dou-shu-charts--3ap7",
+      "https://dev.to/duong_nguyen_binh/we-benchmarked-chatgpt-claude-and-gemini-on-50-lunisolar-calendar-zi-wei-dou-shu-charts--3ap7"
     ],
     "alerted": false
   }
