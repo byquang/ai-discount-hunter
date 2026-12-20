@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko",
-      "https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50881400",
       "https://cadarn.com/"
     ],
@@ -3508,6 +3501,13 @@
     "keys": [
       "community:https://dev.to/interiorfieldnotes/ninety-six-views-1flm",
       "https://dev.to/interiorfieldnotes/ninety-six-views-1flm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50975131",
+      "https://news.ycombinator.com/item?id=50975131"
     ],
     "alerted": false
   }
