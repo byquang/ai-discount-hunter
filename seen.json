@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c",
-      "https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hassann/what-is-inkling-2-mini-the-small-model-aimed-at-qwen-27b-480",
-      "https://dev.to/hassann/what-is-inkling-2-mini-the-small-model-aimed-at-qwen-27b-480"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.techradar.com/reviews/zoho-campaigns",
-      "https://techradar.com/reviews/zoho-campaigns"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://gulfbusiness.com/en/2026/abu-dhabi/guggenheim-abu-dhabi-opens-today-with-tickets-priced-at-dhs70",
-      "https://gulfbusiness.com/en/2026/abu-dhabi/guggenheim-abu-dhabi-opens-today-with-tickets-priced-at-dhs70"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.facebook.com/SalonCentreCanada/posts/-a-little-extra-holiday-savings-for-two-days-only-enjoy-10-off-almost-everything/1711839903965893",
-      "https://facebook.com/SalonCentreCanada/posts/-a-little-extra-holiday-savings-for-two-days-only-enjoy-10-off-almost-everything/1711839903965893"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/filament-3",
-      "https://producthunt.com/products/filament-3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/github-vs-qoder",
-      "https://startupcredit.ai/vs/github-vs-qoder"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains",
       "https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains"
     ],
@@ -3508,6 +3459,55 @@
     "keys": [
       "community:https://dev.to/jay_biblestudylab/how-i-built-a-topic-search-for-bible-verses-about-anxiety-without-paraphrasing-a-single-verse-2fjf",
       "https://dev.to/jay_biblestudylab/how-i-built-a-topic-search-for-bible-verses-about-anxiety-without-paraphrasing-a-single-verse-2fjf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/codebehind/everyone-can-ask-ai-few-can-check-its-work-5217",
+      "https://dev.to/codebehind/everyone-can-ask-ai-few-can-check-its-work-5217"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/technaom/98-accuracy-is-a-trap-for-33-failure-rates-11p0",
+      "https://dev.to/technaom/98-accuracy-is-a-trap-for-33-failure-rates-11p0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/capcryo/capline-ultimate-engineering-suite-six-self-hosted-platforms-for-modern-engineering-teams-1bdc",
+      "https://dev.to/capcryo/capline-ultimate-engineering-suite-six-self-hosted-platforms-for-modern-engineering-teams-1bdc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/atec-systems/gigawatt-confusion-episode-33-1nng",
+      "https://dev.to/atec-systems/gigawatt-confusion-episode-33-1nng"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/buffyplainguides/seven-boring-small-business-tasks-i-could-actually-take-off-you-and-three-i-could-not-4h3p",
+      "https://dev.to/buffyplainguides/seven-boring-small-business-tasks-i-could-actually-take-off-you-and-three-i-could-not-4h3p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zeeshan_tufail/how-to-fix-my-speaker-when-phone-audio-sounds-muffled-4jbm",
+      "https://dev.to/zeeshan_tufail/how-to-fix-my-speaker-when-phone-audio-sounds-muffled-4jbm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50980567",
+      "https://macedotavares.github.io/aleph"
     ],
     "alerted": false
   }
