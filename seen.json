@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg",
-      "https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_5641bfd26c43aa2add69d/mac-mini-m4-vs-mac-studio-m5-max-vs-nvidia-dgx-spark-for-local-ai-bandwidth-watts-and-real-198n",
-      "https://dev.to/_5641bfd26c43aa2add69d/mac-mini-m4-vs-mac-studio-m5-max-vs-nvidia-dgx-spark-for-local-ai-bandwidth-watts-and-real-198n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi",
-      "https://dev.to/grfdsasdvef/duckdb-vs-sqlite-in-process-analytical-processing-olap-vs-transactional-storage-oltp-16mi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/patentscanai/what-a-patent-invalidity-search-costs-in-2026-48l9",
-      "https://dev.to/patentscanai/what-a-patent-invalidity-search-costs-in-2026-48l9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rootscan/claude-code-security-review-vs-your-live-site-closing-the-gap-before-launch-2o6k",
-      "https://dev.to/rootscan/claude-code-security-review-vs-your-live-site-closing-the-gap-before-launch-2o6k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl",
       "https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl"
     ],
@@ -3507,6 +3472,41 @@
     "keys": [
       "community:https://dev.to/usetenaz/chatgpt-app-blocker-for-iphone-why-not-build-your-own-53g3",
       "https://dev.to/usetenaz/chatgpt-app-blocker-for-iphone-why-not-build-your-own-53g3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/free-ai-coding-tools",
+      "https://aifree.dev/free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?card=no&category=free-api-credits&type=free-tier",
+      "https://aifree.dev/offers?card=no&category=free-api-credits&type=free-tier"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=388AtnmRun4",
+      "https://youtube.com/watch?v=388AtnmRun4"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/blakelabs/ex-nvidia-engineer-why-ai-is-about-to-get-1000x-cheaper-invest-like-the-best-3442k-3mo-ago-3385",
+      "https://dev.to/blakelabs/ex-nvidia-engineer-why-ai-is-about-to-get-1000x-cheaper-invest-like-the-best-3442k-3mo-ago-3385"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bill_zuo_921a4a2d393c9d32/243-companies-on-the-board-eight-cloud-and-platform-employers-added-december-19-3b8m",
+      "https://dev.to/bill_zuo_921a4a2d393c9d32/243-companies-on-the-board-eight-cloud-and-platform-employers-added-december-19-3b8m"
     ],
     "alerted": false
   }
