@@ -22,7 +22,7 @@ from .filtering import (
 )
 from .sources import discover, scheduled_web_scope
 from .state import Seen, reserve_search_hour
-from .telegram import TelegramError, format_alert, format_empty_scan, format_failed_scan, send_message
+from .telegram import TelegramError, format_alert, format_failed_scan, send_message
 
 LOG = logging.getLogger(__name__)
 
@@ -199,8 +199,6 @@ def main() -> int:
                     sent = process_batch(batch, offers, seen, lambda text: notify(session, text))
                 finally:
                     seen.save()
-            if not sent:
-                notify(session, format_empty_scan(result.partial))
             LOG.info("Classified %s of %s source results; sent %s alerts", len(batch), len(candidates), sent)
             return 0
     except TelegramError as exc:

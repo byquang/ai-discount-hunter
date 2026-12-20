@@ -27,12 +27,6 @@ def format_alert(offer: Offer) -> str:
     ])
 
 
-def format_empty_scan(partial: bool) -> str:
-    if partial:
-        return "*AI Promo Hunter:* No new promotions found in the sources checked\nSome sources could not be checked"
-    return "*AI Promo Hunter:* No new promotions found in this scan"
-
-
 def format_failed_scan(reason: str) -> str:
     return f"Scan failed: {escape(reason, 240)}"
 
