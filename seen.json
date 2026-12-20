@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "hn:50881400",
-      "https://cadarn.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/libme/ai-coding-assistant-per-seat-subscription-vs-bring-your-own-api-key-and-how-to-find-your-1lfb",
-      "https://dev.to/libme/ai-coding-assistant-per-seat-subscription-vs-bring-your-own-api-key-and-how-to-find-your-1lfb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ooyu_a97cfac41c3/--4i46",
-      "https://dev.to/ooyu_a97cfac41c3/--4i46"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@hridoyn75/post/Dg2NZALja3P/video-docker-is-giving-in-cloud-sandbox-compute-credits-use-it-to-run-claude-code",
-      "https://threads.com/@hridoyn75/post/Dg2NZALja3P/video-docker-is-giving-in-cloud-sandbox-compute-credits-use-it-to-run-claude-code"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@infanodes/post/Dg14GGQm413/try-it-today-before-your-next-ai-subscription-list-what-the-free-tier-already",
-      "https://threads.com/@infanodes/post/Dg14GGQm413/try-it-today-before-your-next-ai-subscription-list-what-the-free-tier-already"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@div__pradeep/post/Dg2BitYGxNf/i-test-new-ai-tools-like-this-every-weekday-so-you-dont-have-to-get-the",
-      "https://threads.com/@div__pradeep/post/Dg2BitYGxNf/i-test-new-ai-tools-like-this-every-weekday-so-you-dont-have-to-get-the"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@div__pradeep/post/Dg2BeIHG0Zi/find-the-best-price-paste-to-gemini-in-task-mode-find-a-product-under-budget",
-      "https://threads.com/@div__pradeep/post/Dg2BeIHG0Zi/find-the-best-price-paste-to-gemini-in-task-mode-find-a-product-under-budget"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the",
       "https://threads.com/@div__pradeep/post/Dg2Bb14m15v/turn-it-on-its-called-tasks-in-gemini-free-since-november-who-has-it-india-the"
     ],
@@ -3508,6 +3459,55 @@
     "keys": [
       "hn:50975131",
       "https://news.ycombinator.com/item?id=50975131"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/its-tahir/antigravity-said-individual-quota-reached-so-i-mapped-the-quota-for-every-plan-and-tested-agys-257b",
+      "https://dev.to/its-tahir/antigravity-said-individual-quota-reached-so-i-mapped-the-quota-for-every-plan-and-tested-agys-257b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rsln_stetsenko/best-mcp-form-builders-compared-2026-3fbg",
+      "https://dev.to/rsln_stetsenko/best-mcp-form-builders-compared-2026-3fbg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/veerabhadra_rao_ponna/cross-provider-memory-shared-skills-and-opt-in-live-coordination-with-civyk-recall-3ap6",
+      "https://dev.to/veerabhadra_rao_ponna/cross-provider-memory-shared-skills-and-opt-in-live-coordination-with-civyk-recall-3ap6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/9ctcsq9q/expressive-speech-styles-minimax-open-platform-and-9-other-apis-compared-for-2026-56c9",
+      "https://dev.to/9ctcsq9q/expressive-speech-styles-minimax-open-platform-and-9-other-apis-compared-for-2026-56c9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/uj0jtt1j/expressive-tts-apis-minimax-open-platform-and-5-other-apis-compared-for-2026-4aol",
+      "https://dev.to/uj0jtt1j/expressive-tts-apis-minimax-open-platform-and-5-other-apis-compared-for-2026-4aol"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/feichangd/expressive-speech-styles-in-tts-minimax-open-platform-and-4-other-apis-compared-for-2026-5ai5",
+      "https://dev.to/feichangd/expressive-speech-styles-in-tts-minimax-open-platform-and-4-other-apis-compared-for-2026-5ai5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/woaini/expressive-speech-tts-apis-minimax-open-platform-and-amazon-polly-compared-for-2026-4780",
+      "https://dev.to/woaini/expressive-speech-tts-apis-minimax-open-platform-and-amazon-polly-compared-for-2026-4780"
     ],
     "alerted": false
   }
