@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-14122026-3jg5",
-      "https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-14122026-3jg5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g",
-      "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-14-december-2026-502g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial",
-      "https://startupcredits.org/vs/coderabbit-vs-chatgpt-free-trial"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko",
       "https://dev.to/wyeco_ai/day-55-three-bids-in-reserve-40ko"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "community:https://dev.to/techfindstodayhq/gpt-live-12-and-full-duplex-voice-what-changes-for-builders-id9",
       "https://dev.to/techfindstodayhq/gpt-live-12-and-full-duplex-voice-what-changes-for-builders-id9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wynn2019295/i-built-a-local-memory-engine-so-my-ai-coding-agents-stop-forgetting-everything-1mm9",
+      "https://dev.to/wynn2019295/i-built-a-local-memory-engine-so-my-ai-coding-agents-stop-forgetting-everything-1mm9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shlok_apte/im-done-renting-my-intelligence-why-2027-is-about-running-ai-locally-bmg",
+      "https://dev.to/shlok_apte/im-done-renting-my-intelligence-why-2027-is-about-running-ai-locally-bmg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mikramzafar777/i-built-a-free-arabic-and-english-chatbot-for-websites-that-runs-on-free-ai-plans-4126",
+      "https://dev.to/mikramzafar777/i-built-a-free-arabic-and-english-chatbot-for-websites-that-runs-on-free-ai-plans-4126"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/interiorfieldnotes/ninety-six-views-1flm",
+      "https://dev.to/interiorfieldnotes/ninety-six-views-1flm"
     ],
     "alerted": false
   }
