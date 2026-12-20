@@ -1,49 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52",
-      "https://dev.to/prashant_choudhary_98e226/bashrm-wont-stop-your-coding-agent-running-rm-rf-4-things-that-help-3j52"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
-      "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
-      "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/ai-gateway/models/arrow-2.5"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
-      "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
       "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
     ],
@@ -3511,5 +3468,47 @@
       "https://workbuddy.ai/pricing?fromSource=intl.25961947.25961947.25961947"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/deiaynguyen/sonos-ace-headphones-discount-how-they-compare-for-noise-canceling-audio-41j6",
+      "https://dev.to/deiaynguyen/sonos-ace-headphones-discount-how-they-compare-for-noise-canceling-audio-41j6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mamalubitlal/http-402-is-a-feature-a-per-key-token-budget-stops-the-surprise-bill-njb",
+      "https://dev.to/mamalubitlal/http-402-is-a-feature-a-per-key-token-budget-stops-the-surprise-bill-njb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/contentrails/71-of-chatgpt-citations-go-to-pages-that-never-rank-on-googles-first-page-3mgk",
+      "https://dev.to/contentrails/71-of-chatgpt-citations-go-to-pages-that-never-rank-on-googles-first-page-3mgk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sublang/rattle-and-the-gap-between-correct-code-and-correct-systems-2878",
+      "https://dev.to/sublang/rattle-and-the-gap-between-correct-code-and-correct-systems-2878"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vidraft_lab/keugiga-dareun-rideobodeuyi-sunwireul-han-cuge-nohneun-beob-deungjae-29gae-isang-keun-bodeu-5goseseo-sangwi-biyul-12100-1wi-10gae-4nf2",
+      "https://dev.to/vidraft_lab/keugiga-dareun-rideobodeuyi-sunwireul-han-cuge-nohneun-beob-deungjae-29gae-isang-keun-bodeu-5goseseo-sangwi-biyul-12100-1wi-10gae-4nf2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50982926",
+      "https://github.com/simoneamico-ux-dev/allowance"
+    ],
+    "alerted": false
   }
 ]
