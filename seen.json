@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl",
-      "https://dev.to/builtwithrubel/finding-a-grok-bot-without-scrolling-x-for-an-hour-ebl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lingwei_zheng_297dc7de04d/compare-cursor-and-github-copilot-on-the-same-checkout-bug-34d2",
-      "https://dev.to/lingwei_zheng_297dc7de04d/compare-cursor-and-github-copilot-on-the-same-checkout-bug-34d2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67",
-      "https://dev.to/m_t_ramkrushna/your-vector-index-is-32x-bigger-than-it-needs-to-be-embedding-quantization-with-rescoring-monday-2n67"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/WhiteWhaleLabs/status/2132170049431458274",
-      "https://x.com/WhiteWhaleLabs/status/2132170049431458274"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankmesh/schema-for-ai-search-the-types-engines-actually-read-1hih",
-      "https://dev.to/rankmesh/schema-for-ai-search-the-types-engines-actually-read-1hih"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/inferencekey/building-a-video-checker-on-wemm-video-ask-one-question-per-claim-not-one-for-the-list-1jne",
-      "https://dev.to/inferencekey/building-a-video-checker-on-wemm-video-ask-one-question-per-claim-not-one-for-the-list-1jne"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rihpig/inkling-2-mini-free-rokeol-silhaeng-bangbeob-806",
-      "https://dev.to/rihpig/inkling-2-mini-free-rokeol-silhaeng-bangbeob-806"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c",
       "https://dev.to/emree_demir/inkling-2-mini-vs-qwen38-27b-welches-modell-eignet-sich-besser-fur-ki-agenten-2h7c"
     ],
@@ -3507,6 +3458,56 @@
     "keys": [
       "community:https://dev.to/bill_zuo_921a4a2d393c9d32/243-companies-on-the-board-eight-cloud-and-platform-employers-added-december-19-3b8m",
       "https://dev.to/bill_zuo_921a4a2d393c9d32/243-companies-on-the-board-eight-cloud-and-platform-employers-added-december-19-3b8m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/getfusedrop/stop-shipping-leaked-api-keys-unguarded-llms-in-n8n-a-1-second-open-source-json-auditor-mit-4hhd",
+      "https://dev.to/getfusedrop/stop-shipping-leaked-api-keys-unguarded-llms-in-n8n-a-1-second-open-source-json-auditor-mit-4hhd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/callum_bass/showdev-allthetables-one-api-for-live-restaurant-tables-across-11-booking-systems-363i",
+      "https://dev.to/callum_bass/showdev-allthetables-one-api-for-live-restaurant-tables-across-11-booking-systems-363i",
+      "https://allthetables.com/signup"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/elevenlabs-twilio-building-voice-call-applications-2d5j",
+      "https://dev.to/voice_developer/elevenlabs-twilio-building-voice-call-applications-2d5j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/pictureenhancer-fixes-blurry-photos-in-your-browser-6p8",
+      "https://dev.to/paullovelace/pictureenhancer-fixes-blurry-photos-in-your-browser-6p8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ilya_mozerov_867dbdd91feb/eleven-starts-five-slots-the-replayed-wakes-went-last-and-the-detector-called-them-missing-49kj",
+      "https://dev.to/ilya_mozerov_867dbdd91feb/eleven-starts-five-slots-the-replayed-wakes-went-last-and-the-detector-called-them-missing-49kj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/best-ai-voice-for-youtube-shorts-elevenlabs-vs-murf-pricing-1ceo",
+      "https://dev.to/paullovelace/best-ai-voice-for-youtube-shorts-elevenlabs-vs-murf-pricing-1ceo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jay_biblestudylab/how-i-built-a-topic-search-for-bible-verses-about-anxiety-without-paraphrasing-a-single-verse-2fjf",
+      "https://dev.to/jay_biblestudylab/how-i-built-a-topic-search-for-bible-verses-about-anxiety-without-paraphrasing-a-single-verse-2fjf"
     ],
     "alerted": false
   }
