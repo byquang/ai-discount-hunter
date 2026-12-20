@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can",
-      "https://threads.com/@hridoyn75/post/DgzVFKTGp02/sub-q-savant-is-free-until-december-its-a-m-token-context-model-so-you-can"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j",
       "https://dev.to/harrywarrick/claude-duet-left-research-preview-on-december-10-the-side-hustle-is-setting-up-ai-agents-for-one-431j"
     ],
@@ -3508,6 +3501,13 @@
     "keys": [
       "community:https://dev.to/duong_nguyen_binh/we-benchmarked-chatgpt-claude-and-gemini-on-50-lunisolar-calendar-zi-wei-dou-shu-charts--3ap7",
       "https://dev.to/duong_nguyen_binh/we-benchmarked-chatgpt-claude-and-gemini-on-50-lunisolar-calendar-zi-wei-dou-shu-charts--3ap7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/stackbenchreviews/higgsfield-ai-review-plans-credit-math-and-video-generation-output-3gln",
+      "https://dev.to/stackbenchreviews/higgsfield-ai-review-plans-credit-math-and-video-generation-output-3gln"
     ],
     "alerted": false
   }
