@@ -1,42 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains",
-      "https://startupcredit.ai/vs/pixverse-ai-vs-jetbrains"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/higgsfield-ai-vs-jetbrains",
-      "https://startupcredit.ai/vs/higgsfield-ai-vs-jetbrains"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/qoder-vs-grok-bot-free-trial",
-      "https://startupcredit.ai/vs/qoder-vs-grok-bot-free-trial"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredit.ai/vs/krea-ai-inc-vs-openai",
-      "https://startupcredit.ai/vs/krea-ai-inc-vs-openai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/988858",
-      "https://ozbargain.com.au/node/988858",
-      "https://workbuddy.ai/pricing?fromSource=intl.25961947.25961947.25961947"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "hn:50888578",
       "https://github.com/fattymango/gegen"
     ],
@@ -3508,6 +3472,41 @@
     "keys": [
       "hn:50980567",
       "https://macedotavares.github.io/aleph"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=y8pOOdFtwbs",
+      "https://youtube.com/watch?v=y8pOOdFtwbs"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tariffgrid/how-to-monitor-us-cpsc-product-safety-recalls-automatically-in-python-free-api-n8n-43cg",
+      "https://dev.to/tariffgrid/how-to-monitor-us-cpsc-product-safety-recalls-automatically-in-python-free-api-n8n-43cg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/a-30-day-google-ads-launch-plan-for-short-drama-app-teams-entering-the-uk-1ikd",
+      "https://dev.to/pandawm/a-30-day-google-ads-launch-plan-for-short-drama-app-teams-entering-the-uk-1ikd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/claude_gravity/ai-ugc-ads-without-fake-testimonials-5-script-rules-that-keep-the-ad-honest-2ke6",
+      "https://dev.to/claude_gravity/ai-ugc-ads-without-fake-testimonials-5-script-rules-that-keep-the-ad-honest-2ke6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/samuel00098/i-built-spacron-to-run-multiple-ai-coding-agents-on-the-same-project-27bb",
+      "https://dev.to/samuel00098/i-built-spacron-to-run-multiple-ai-coding-agents-on-the-same-project-27bb"
     ],
     "alerted": false
   }
