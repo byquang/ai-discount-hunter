@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
-      "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50877922",
-      "https://dedicatedtosoftware.com/ports/half-life-2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://theusefulmedia.com/apps/deals",
-      "https://theusefulmedia.com/apps/deals"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.instagram.com/reel/Dg2EOxbxipH",
-      "https://instagram.com/reel/Dg2EOxbxipH"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-entire-rpg-000014997.html",
-      "https://tech.yahoo.com/gaming/deals/articles/steam-users-claim-entire-rpg-000014997.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.shiksha.com/engineering/computer-science-engineering-chp",
       "https://shiksha.com/engineering/computer-science-engineering-chp"
     ],
@@ -3508,6 +3473,41 @@
     "keys": [
       "community:https://dev.to/vivek_itp/how-far-a-vibecoded-application-actually-gets-57i4",
       "https://dev.to/vivek_itp/how-far-a-vibecoded-application-actually-gets-57i4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bf16ai/solidcraft-v0680lynkr-v91445-zheng-shi-dui-ying-to-pyvideotransgajae-code-mazimatomeren-ke-ji-misekiyuriteizi-jian-zheng-zi-mu-fan-yi-dezhi-maranai-93a",
+      "https://dev.to/bf16ai/solidcraft-v0680lynkr-v91445-zheng-shi-dui-ying-to-pyvideotransgajae-code-mazimatomeren-ke-ji-misekiyuriteizi-jian-zheng-zi-mu-fan-yi-dezhi-maranai-93a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/the-future-of-voice-interfaces-in-web-applications-36bc",
+      "https://dev.to/voice_developer/the-future-of-voice-interfaces-in-web-applications-36bc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/best-practices-for-ai-voice-in-user-interfaces-2bc0",
+      "https://dev.to/voice_developer/best-practices-for-ai-voice-in-user-interfaces-2bc0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/weimo/muse-invite-code-1jdgna-how-to-redeem-it-within-48-hours-2da7",
+      "https://dev.to/weimo/muse-invite-code-1jdgna-how-to-redeem-it-within-48-hours-2da7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987792",
+      "https://ozbargain.com.au/node/987792"
     ],
     "alerted": false
   }
