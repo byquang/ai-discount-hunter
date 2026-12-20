@@ -1,56 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a",
-      "https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cygaco/how-solo-founders-make-web-apps-readable-to-google-chatgpt-claude-and-perplexity-3pje",
-      "https://dev.to/cygaco/how-solo-founders-make-web-apps-readable-to-google-chatgpt-claude-and-perplexity-3pje"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cygaco/why-lovable-bolt-and-vite-apps-look-blank-to-chatgpt-perplexity-and-google-and-3-fixes-25",
-      "https://dev.to/cygaco/why-lovable-bolt-and-vite-apps-look-blank-to-chatgpt-perplexity-and-google-and-3-fixes-25"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/github-copilot-retires-six-models-today-the-replacements-and-what-each-swap-costs-43jj",
-      "https://dev.to/paullovelace/github-copilot-retires-six-models-today-the-replacements-and-what-each-swap-costs-43jj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/odd_ai_player/i-built-document-search-for-ai-agents-without-an-llm-in-the-index-it-matches-pageindex-on-285n",
-      "https://dev.to/odd_ai_player/i-built-document-search-for-ai-agents-without-an-llm-in-the-index-it-matches-pageindex-on-285n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27",
-      "https://dev.to/tappers_/why-overloading-good-ai-agent-rules-backfires-138-tax-932-crash-e103-i27"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/saul_zhang_7708ec42a83c8c/how-to-set-up-smooth-60-fps-3d-face-filters-in-obs-studio-twitch-tiktok-live-2026-guide-355h",
-      "https://dev.to/saul_zhang_7708ec42a83c8c/how-to-set-up-smooth-60-fps-3d-face-filters-in-obs-studio-twitch-tiktok-live-2026-guide-355h",
-      "https://facefxlive.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg",
       "https://dev.to/kama0630cmyk/wan-22-is-still-the-last-open-weight-wan-you-can-run-locally-in-comfyui-3meg"
     ],
@@ -3508,6 +3458,55 @@
     "keys": [
       "community:https://dev.to/vanmaiyeuemsttt/self-hosting-n8n-dify-and-ollama-in-2026-real-ram-sizing-monthly-cost-breakdown-4md2",
       "https://dev.to/vanmaiyeuemsttt/self-hosting-n8n-dify-and-ollama-in-2026-real-ram-sizing-monthly-cost-breakdown-4md2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/trynocoder/free-lovable-alternative-testing-ai-app-builders-that-dont-burn-credits-on-bug-loops-1i67",
+      "https://dev.to/trynocoder/free-lovable-alternative-testing-ai-app-builders-that-dont-burn-credits-on-bug-loops-1i67"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bgtpltdcyber/hit-your-ai-limit-run-a-free-ai-on-your-own-computer-no-account-2o22",
+      "https://dev.to/bgtpltdcyber/hit-your-ai-limit-run-a-free-ai-on-your-own-computer-no-account-2o22"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/xamdamov_abu_bakr/a-local-llm-plans-my-ur5es-moves-it-never-gets-to-move-the-arm-2hj7",
+      "https://dev.to/xamdamov_abu_bakr/a-local-llm-plans-my-ur5es-moves-it-never-gets-to-move-the-arm-2hj7"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/haroonch_rashid_72f1d7e31/gpt-live-12-vs-gemini-live-duplex-1-which-ai-can-listen-watch-and-talk-at-the-same-time-in-2027-3hil",
+      "https://dev.to/haroonch_rashid_72f1d7e31/gpt-live-12-vs-gemini-live-duplex-1-which-ai-can-listen-watch-and-talk-at-the-same-time-in-2027-3hil"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gpastor/my-helpdesk-triage-agent-looked-fine-until-i-traced-it-with-sentry-1dfo",
+      "https://dev.to/gpastor/my-helpdesk-triage-agent-looked-fine-until-i-traced-it-with-sentry-1dfo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tej_pandya_a973bc2256ba93/buy-tokens-at-x-sell-at-y-the-margin-test-every-ai-product-should-pass-n2a",
+      "https://dev.to/tej_pandya_a973bc2256ba93/buy-tokens-at-x-sell-at-y-the-margin-test-every-ai-product-should-pass-n2a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/usetenaz/chatgpt-app-blocker-for-iphone-why-not-build-your-own-53g3",
+      "https://dev.to/usetenaz/chatgpt-app-blocker-for-iphone-why-not-build-your-own-53g3"
     ],
     "alerted": false
   }
