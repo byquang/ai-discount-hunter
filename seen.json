@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for",
-      "https://threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@rubenhassid/post/Dg63AiqEaPf/do-not-upgrade-your-claude-plan-to-month-just-because-you-keep-hitting-the",
       "https://threads.com/@rubenhassid/post/Dg63AiqEaPf/do-not-upgrade-your-claude-plan-to-month-just-because-you-keep-hitting-the"
     ],
@@ -3508,6 +3501,13 @@
     "keys": [
       "hn:50985910",
       "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50987384",
+      "https://qiroq.com/"
     ],
     "alerted": false
   }
