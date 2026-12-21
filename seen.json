@@ -1,35 +1,6 @@
 [
   {
     "keys": [
-      "hn:50910180",
-      "https://terno.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50906086",
-      "https://github.com/Nutriterm/nutriterm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/988985",
-      "https://ozbargain.com.au/node/988985",
-      "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "web:https://x.com/rubenhassid/status/2133170300556550268",
-      "https://x.com/rubenhassid/status/2133170300556550268"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/semichenkko/status/2132879777447223643",
       "https://x.com/semichenkko/status/2132879777447223643"
     ],
@@ -3508,6 +3479,34 @@
     "keys": [
       "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
       "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sandbaseai/gemini-helium-vs-gemini-4-hydrogen-same-price-fewer-tokens-2hfj",
+      "https://dev.to/sandbaseai/gemini-helium-vs-gemini-4-hydrogen-same-price-fewer-tokens-2hfj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/furkangozukara/remove-background-with-ai-locally-for-free-photos-and-video-3enj",
+      "https://dev.to/furkangozukara/remove-background-with-ai-locally-for-free-photos-and-video-3enj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sandbaseai/flux-31-image-quality-vs-fast-4k-layout-boxes-and-price-per-image-36ae",
+      "https://dev.to/sandbaseai/flux-31-image-quality-vs-fast-4k-layout-boxes-and-price-per-image-36ae"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/araidon/my-demo-app-development-flow-1f7j",
+      "https://dev.to/araidon/my-demo-app-development-flow-1f7j"
     ],
     "alerted": false
   }
