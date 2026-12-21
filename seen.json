@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/semichenkko/status/2132879777447223643",
-      "https://x.com/semichenkko/status/2132879777447223643"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/andreysuperior/status/2132774403695898648",
-      "https://x.com/andreysuperior/status/2132774403695898648"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@alimirza2k/post/DhAcsHEiFuJ/git-hub-version-control-free-claude-coding-mo-namecheap-domain-yr-cloudflare",
-      "https://threads.com/@alimirza2k/post/DhAcsHEiFuJ/git-hub-version-control-free-claude-coding-mo-namecheap-domain-yr-cloudflare"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@hridoyn75/post/Dg7l2TymPU-/k-free-ai-tokens-a-month-no-card-cosmics-free-plan-is-forever-k-in-k-out-ai",
-      "https://threads.com/@hridoyn75/post/Dg7l2TymPU-/k-free-ai-tokens-a-month-no-card-cosmics-free-plan-is-forever-k-in-k-out-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.net/@nvllionn",
-      "https://threads.net/@nvllionn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@sabrina_ramonov/post/Dg6HiGuHVeg/this-is-how-you-get-the-free-ai-editor-open-claude-code-grok-bot-or-chat-gpt",
-      "https://threads.com/@sabrina_ramonov/post/Dg6HiGuHVeg/this-is-how-you-get-the-free-ai-editor-open-claude-code-grok-bot-or-chat-gpt"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for",
       "https://threads.com/@deppyjo/video/Dg8ZIIREucY/video-try-by-yourself-use-my-bio-link-or-redeem-accqz-within-hours-of-registering-for"
     ],
@@ -3507,6 +3465,49 @@
     "keys": [
       "community:https://dev.to/araidon/my-demo-app-development-flow-1f7j",
       "https://dev.to/araidon/my-demo-app-development-flow-1f7j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers",
+      "https://aifree.dev/offers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fyxoai/ai-voice-agent-for-small-business-which-calls-to-give-it-1l9l",
+      "https://dev.to/fyxoai/ai-voice-agent-for-small-business-which-calls-to-give-it-1l9l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jhparmar/code-directed-cinema-open-3d-humans-bot-free-local-ai-inside-todays-biggest-github-research-3ano",
+      "https://dev.to/jhparmar/code-directed-cinema-open-3d-humans-bot-free-local-ai-inside-todays-biggest-github-research-3ano"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rizwan2p0/i-spent-14-hours-automating-a-3-minute-task-with-ai-agents-and-my-terminal-almost-filed-for-divorce-31c",
+      "https://dev.to/rizwan2p0/i-spent-14-hours-automating-a-3-minute-task-with-ai-agents-and-my-terminal-almost-filed-for-divorce-31c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/988985",
+      "https://ozbargain.com.au/node/988985",
+      "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50985910",
+      "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0"
     ],
     "alerted": false
   }
