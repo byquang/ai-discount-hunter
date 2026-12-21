@@ -1,63 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@shipped_ai",
-      "https://threads.com/@shipped_ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6",
-      "https://dev.to/youngmin_cho_ac2263614069/7-lightweight-mcp-memory-servers-without-a-vector-database-2026-comparison-4p6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn",
-      "https://dev.to/aitoolssimplified/connected-ai-is-more-useful-when-permissions-stay-explicit-4ngn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/handwritingtotextconverter/convert-handwritten-notes-to-text-free-a-practical-step-by-step-guide-4kpi",
-      "https://dev.to/handwritingtotextconverter/convert-handwritten-notes-to-text-free-a-practical-step-by-step-guide-4kpi"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k",
-      "https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j",
-      "https://dev.to/altitudezhangcommits/your-agents-memory-is-lying-to-it-i-built-a-claim-level-audit-5h9j",
-      "https://painpointsolved.pages.dev/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hongrong_lianghrope_dc/how-to-budget-multi-model-ai-video-renders-across-magi-2-veo-31-and-kling-40-1oc6",
-      "https://dev.to/hongrong_lianghrope_dc/how-to-budget-multi-model-ai-video-renders-across-magi-2-veo-31-and-kling-40-1oc6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc",
       "https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc"
     ],
@@ -3508,6 +3451,62 @@
     "keys": [
       "community:https://dev.to/ayka_technologies/does-an-llmstxt-file-get-a-site-cited-by-ai-4hlg",
       "https://dev.to/ayka_technologies/does-an-llmstxt-file-get-a-site-cited-by-ai-4hlg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/projedefteri/photocraft-vs-affinity-which-free-editor-320g",
+      "https://dev.to/projedefteri/photocraft-vs-affinity-which-free-editor-320g"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/moidurrehman/ai-voice-agent-cost-per-minute-vs-per-bot-pricing-explained-2027-1ee3",
+      "https://dev.to/moidurrehman/ai-voice-agent-cost-per-minute-vs-per-bot-pricing-explained-2027-1ee3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/futureagentnet/four-small-business-automations-priced-three-ways-2196-credits-1622-tasks-or-574-executions-1eib",
+      "https://dev.to/futureagentnet/four-small-business-automations-priced-three-ways-2196-credits-1622-tasks-or-574-executions-1eib"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/x402hub/how-to-connect-claude-or-cursor-to-50-pay-per-call-solana-x402-mcp-tools-in-60-seconds-3go",
+      "https://dev.to/x402hub/how-to-connect-claude-or-cursor-to-50-pay-per-call-solana-x402-mcp-tools-in-60-seconds-3go"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50990848",
+      "https://nodarkcorners.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50990727",
+      "https://diskit.cc/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/debatora/famous-arguments-scorecard-6-is-die-hard-a-christmas-movie-cj0",
+      "https://dev.to/debatora/famous-arguments-scorecard-6-is-die-hard-a-christmas-movie-cj0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ak409/how-to-stop-one-customer-or-one-agent-loop-from-blowing-up-your-openai-bill-in-net-226k",
+      "https://dev.to/ak409/how-to-stop-one-customer-or-one-agent-loop-from-blowing-up-your-openai-bill-in-net-226k"
     ],
     "alerted": false
   }
