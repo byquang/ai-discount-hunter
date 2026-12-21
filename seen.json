@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://www.instagram.com/reel/DgjkEuEzNHg",
-      "https://instagram.com/reel/DgjkEuEzNHg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://koh.com/pages/promotion-t-cs",
-      "https://koh.com/pages/promotion-t-cs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lbonavina/i-built-a-windows-notes-app-everyone-asked-why-isnt-this-on-the-web-so-i-rebuilt-it-with-ai-9f7",
-      "https://dev.to/lbonavina/i-built-a-windows-notes-app-everyone-asked-why-isnt-this-on-the-web-so-i-rebuilt-it-with-ai-9f7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50920818",
-      "https://github.com/mathnotes-app/OpenNotes"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50915152",
-      "https://tranhoangtu-it.github.io/mcp-shield"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50910578",
-      "https://proxier.com/benchmarks/open-scraping"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50910180",
       "https://terno.app/"
     ],
@@ -3508,6 +3466,48 @@
     "keys": [
       "hn:50983558",
       "https://news.ycombinator.com/item?id=50983558"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
     ],
     "alerted": false
   }
