@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-      "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://thegrantindex.com/guides/ai-coding-and-developer-workflow-credits-for-startups",
-      "https://thegrantindex.com/guides/ai-coding-and-developer-workflow-credits-for-startups"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.nodeloc.com/en/n/ai",
-      "https://nodeloc.com/en/n/ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/vs/37signals-llc-vs-jio",
-      "https://startupcredits.org/vs/37signals-llc-vs-jio"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://www.instagram.com/reel/DgjkEuEzNHg",
       "https://instagram.com/reel/DgjkEuEzNHg"
     ],
@@ -3508,6 +3466,48 @@
     "keys": [
       "hn:50982926",
       "https://github.com/simoneamico-ux-dev/allowance"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://emergent.sh/learn/best-free-ai-coding-agents",
+      "https://emergent.sh/learn/best-free-ai-coding-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetierfinder.com/category/ai-agents",
+      "https://freetierfinder.com/category/ai-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/stackscale/send-review-requests-with-make-and-gmail-no-code-435l",
+      "https://dev.to/stackscale/send-review-requests-with-make-and-gmail-no-code-435l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lanox/openrouter-alternatives-in-2026-comparing-multi-model-apis-compatibility-and-billing-lmp",
+      "https://dev.to/lanox/openrouter-alternatives-in-2026-comparing-multi-model-apis-compatibility-and-billing-lmp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/teraritz/elevenlabs-vs-murf-ai-api-studio-pricing-math-why-falcon-costs-4x-less-while-10-seat-studio-3kf4",
+      "https://dev.to/teraritz/elevenlabs-vs-murf-ai-api-studio-pricing-math-why-falcon-costs-4x-less-while-10-seat-studio-3kf4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50983558",
+      "https://news.ycombinator.com/item?id=50983558"
     ],
     "alerted": false
   }
