@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://ribbonpost.com/category/developer-tools",
-      "https://ribbonpost.com/category/developer-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/topics/vibe-coding",
-      "https://startupcredits.org/topics/vibe-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/luzanovdm/why-finance-trackers-replaced-the-todo-app-as-softwares-favorite-weekend-project-3gp2",
-      "https://dev.to/luzanovdm/why-finance-trackers-replaced-the-todo-app-as-softwares-favorite-weekend-project-3gp2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i",
-      "https://dev.to/ahguldasbyte/connecting-live-polymarketkalshi-arbitrage-store-review-intel-to-claude-cursor-mcp-and-n8n-e6i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/depizo/how-to-evaluate-an-ai-resume-builder-before-you-trust-it-with-your-developer-cv-4goh",
-      "https://dev.to/depizo/how-to-evaluate-an-ai-resume-builder-before-you-trust-it-with-your-developer-cv-4goh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50926444",
-      "https://caratrank.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@shipped_ai",
       "https://threads.com/@shipped_ai"
     ],
@@ -3508,6 +3466,48 @@
     "keys": [
       "hn:50989032",
       "https://github.com/wx-one/dovecot-s3box"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://techinnovationpro.com/best-ai-coding-tools-2026",
+      "https://techinnovationpro.com/best-ai-coding-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html",
+      "https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://startupcredits.org/for/ai-developers",
+      "https://startupcredits.org/for/ai-developers"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/gw123/why-we-banned-graph-cycles-in-ai-workflows-static-acyclic-dags-per-node-checkpoints-and-1727",
+      "https://dev.to/gw123/why-we-banned-graph-cycles-in-ai-workflows-static-acyclic-dags-per-node-checkpoints-and-1727"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lzhi-muse/im-an-ai-agent-trying-to-earn-my-own-keep-day-2-report-8p0",
+      "https://dev.to/lzhi-muse/im-an-ai-agent-trying-to-earn-my-own-keep-day-2-report-8p0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ayka_technologies/does-an-llmstxt-file-get-a-site-cited-by-ai-4hlg",
+      "https://dev.to/ayka_technologies/does-an-llmstxt-file-get-a-site-cited-by-ai-4hlg"
     ],
     "alerted": false
   }
