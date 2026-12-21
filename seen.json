@@ -1,42 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/987980",
-      "https://ozbargain.com.au/node/987980",
-      "https://workbuddy.ai/pricing?fromSource=intl.25977119.25977119.25977119"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "hn:50921022",
-      "https://helio.mihaicristian.dev/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50905358",
-      "https://github.com/bloknayrb/tandem"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50896936",
-      "https://ledachat.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/tabbit-3",
-      "https://producthunt.com/products/tabbit-3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
       "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
     ],
@@ -3508,6 +3472,41 @@
     "keys": [
       "official:https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
       "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zohaib_rehman/how-to-turn-a-product-link-into-a-video-ad-and-what-to-fix-on-the-page-first-3551",
+      "https://dev.to/zohaib_rehman/how-to-turn-a-product-link-into-a-video-ad-and-what-to-fix-on-the-page-first-3551"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/agentshed/is-gemini-helium-free-what-googles-faster-ai-model-means-for-small-businesses-12lb",
+      "https://dev.to/agentshed/is-gemini-helium-free-what-googles-faster-ai-model-means-for-small-businesses-12lb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/mapmyappai/digital-blueprints-superpower-1-47a9",
+      "https://dev.to/mapmyappai/digital-blueprints-superpower-1-47a9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/harryanalyzer/how-to-give-any-ai-agent-deterministic-crypto-backtesting-250-combo-tpsl-optimization-no-api-dhd",
+      "https://dev.to/harryanalyzer/how-to-give-any-ai-agent-deterministic-crypto-backtesting-250-combo-tpsl-optimization-no-api-dhd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zohaib_rehman/how-much-do-ugc-ads-cost-in-2026-creator-rates-usage-fees-and-ai-tools-5g4b",
+      "https://dev.to/zohaib_rehman/how-much-do-ugc-ads-cost-in-2026-creator-rates-usage-fees-and-ai-tools-5g4b"
     ],
     "alerted": false
   }
