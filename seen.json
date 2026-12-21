@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
-      "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-      "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
-      "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/sakana-fugu",
-      "https://producthunt.com/products/sakana-fugu"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/for/ai-developers",
-      "https://startupcredits.org/for/ai-developers"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freevpslab.com/posts/free-ai-coding-tools",
-      "https://freevpslab.com/posts/free-ai-coding-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freetierfinder.com/compare/best-free-ai-coding-tools",
-      "https://freetierfinder.com/compare/best-free-ai-coding-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html",
-      "https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "open-web:https://startupcredits.org/resources/qoder",
-      "https://startupcredits.org/resources/qoder"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://ribbonpost.com/category/developer-tools",
       "https://ribbonpost.com/category/developer-tools"
     ],
@@ -3507,6 +3430,84 @@
     "keys": [
       "community:https://dev.to/zohaib_rehman/how-much-do-ugc-ads-cost-in-2026-creator-rates-usage-fees-and-ai-tools-5g4b",
       "https://dev.to/zohaib_rehman/how-much-do-ugc-ads-cost-in-2026-creator-rates-usage-fees-and-ai-tools-5g4b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/how-to-transcribe-youtube-videos-free-and-fast-319a",
+      "https://dev.to/ahmasoh/how-to-transcribe-youtube-videos-free-and-fast-319a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/how-to-transcribe-facebook-videos-online-30mo",
+      "https://dev.to/ahmasoh/how-to-transcribe-facebook-videos-online-30mo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/free-programs-to-transcribe-audio-to-text-2026-guide-4nam",
+      "https://dev.to/ahmasoh/free-programs-to-transcribe-audio-to-text-2026-guide-4nam"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/speech-to-text-on-mac-word-chrome-and-libreoffice-writer-4ppn",
+      "https://dev.to/ahmasoh/speech-to-text-on-mac-word-chrome-and-libreoffice-writer-4ppn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/best-speech-to-text-apps-for-phone-and-desktop-4hjo",
+      "https://dev.to/ahmasoh/best-speech-to-text-apps-for-phone-and-desktop-4hjo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/medical-speech-to-text-software-a-guide-for-clinicians-and-builders-m5p",
+      "https://dev.to/ahmasoh/medical-speech-to-text-software-a-guide-for-clinicians-and-builders-m5p"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/how-to-properly-transcribe-an-interview-step-by-step-48mf",
+      "https://dev.to/ahmasoh/how-to-properly-transcribe-an-interview-step-by-step-48mf"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/google-speech-to-text-how-it-works-pricing-and-alternatives-4lo4",
+      "https://dev.to/ahmasoh/google-speech-to-text-how-it-works-pricing-and-alternatives-4lo4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ahmasoh/speech-to-text-in-google-docs-how-to-use-voice-typing-o9o",
+      "https://dev.to/ahmasoh/speech-to-text-in-google-docs-how-to-use-voice-typing-o9o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/987980",
+      "https://ozbargain.com.au/node/987980",
+      "https://workbuddy.ai/pricing?fromSource=intl.25977119.25977119.25977119"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50989032",
+      "https://github.com/wx-one/dovecot-s3box"
     ],
     "alerted": false
   }
