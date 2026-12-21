@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/luv_kanodia_b0b9b54a1bc18/promptperfect-shut-down-and-aiprm-wants-20mo-here-is-what-actually-works-free-4chd",
-      "https://dev.to/luv_kanodia_b0b9b54a1bc18/promptperfect-shut-down-and-aiprm-wants-20mo-here-is-what-actually-works-free-4chd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yossuf_yahya_18a700ec83d8/why-i-built-halfdesk-turning-ai-workflows-into-real-apps-548i",
-      "https://dev.to/yossuf_yahya_18a700ec83d8/why-i-built-halfdesk-turning-ai-workflows-into-real-apps-548i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fathomnews/deepseek-nearly-matches-claude-at-coding-for-13-cents-a-task-p1n",
-      "https://dev.to/fathomnews/deepseek-nearly-matches-claude-at-coding-for-13-cents-a-task-p1n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/987980",
       "https://ozbargain.com.au/node/987980",
       "https://workbuddy.ai/pricing?fromSource=intl.25977119.25977119.25977119"
@@ -3508,6 +3487,27 @@
     "keys": [
       "community:https://dev.to/huang_stephen/anthropics-rattle-proved-to-the-x86-bytes-but-the-trust-boundary-is-wider-than-the-headline-21dg",
       "https://dev.to/huang_stephen/anthropics-rattle-proved-to-the-x86-bytes-but-the-trust-boundary-is-wider-than-the-headline-21dg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/crawler-waste-freshness/",
+      "https://blog.cloudflare.com/crawler-waste-freshness"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock"
     ],
     "alerted": false
   }
