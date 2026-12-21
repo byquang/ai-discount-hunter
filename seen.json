@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc",
-      "https://dev.to/juniorsir/agent-sessions-are-becoming-portable-like-browser-tabs-and-i-am-not-sure-my-files-got-the-memo-3enc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hiapi/i-batch-generated-christmas-cards-with-one-api-and-three-image-models-44e",
-      "https://dev.to/hiapi/i-batch-generated-christmas-cards-with-one-api-and-three-image-models-44e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni",
-      "https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aifree.dev/provider/scoutcode",
-      "https://aifree.dev/provider/scoutcode"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=rlglTx1Hnjs",
-      "https://youtube.com/watch?v=rlglTx1Hnjs"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.aicredits.space/credits",
-      "https://aicredits.space/credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://mvalentsev.github.io/awesome-free-ai-coding",
-      "https://mvalentsev.github.io/awesome-free-ai-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tony_78a87db85b6e172d/six-ways-to-get-a-daily-email-about-one-topic-2026-3kg4",
-      "https://dev.to/tony_78a87db85b6e172d/six-ways-to-get-a-daily-email-about-one-topic-2026-3kg4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kerry_dickens_462dfaf5280/seo-software-for-the-ai-era-meet-ai-word-of-mouth-mdo",
-      "https://dev.to/kerry_dickens_462dfaf5280/seo-software-for-the-ai-era-meet-ai-word-of-mouth-mdo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416",
-      "https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3",
-      "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-found-a-new-antibiotic-in-a-database-nobody-read-1pm3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/demirajvazi10max/ultra-captcha-helper-is-live-on-edge-add-ons-captchas-you-can-actually-get-through-4eh0",
-      "https://dev.to/demirajvazi10max/ultra-captcha-helper-is-live-on-edge-add-ons-captchas-you-can-actually-get-through-4eh0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k",
       "https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k"
     ],
@@ -3507,6 +3423,90 @@
     "keys": [
       "community:https://dev.to/ak409/how-to-stop-one-customer-or-one-agent-loop-from-blowing-up-your-openai-bill-in-net-226k",
       "https://dev.to/ak409/how-to-stop-one-customer-or-one-agent-loop-from-blowing-up-your-openai-bill-in-net-226k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/calbuldelis69/status/2134632177845567501",
+      "https://x.com/calbuldelis69/status/2134632177845567501"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/jojeangsaing/status/2134567543369330834",
+      "https://x.com/jojeangsaing/status/2134567543369330834"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+      "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50993629",
+      "https://investi.ge/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"
     ],
     "alerted": false
   }
