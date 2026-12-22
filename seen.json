@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/builtwithrubel/a-launch-day-postmortem-template-for-authors-what-broke-what-you-learned-pkf",
-      "https://dev.to/builtwithrubel/a-launch-day-postmortem-template-for-authors-what-broke-what-you-learned-pkf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/woojinlim530/what-do-people-actually-do-with-a-local-llm-6-real-workflows-worth-building-a-rig-for-4hme",
-      "https://dev.to/woojinlim530/what-do-people-actually-do-with-a-local-llm-6-real-workflows-worth-building-a-rig-for-4hme"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/guiadeti/google-lanca-titanium-modelo-de-ia-dedicado-a-ciberseguranca-37a6",
-      "https://dev.to/guiadeti/google-lanca-titanium-modelo-de-ia-dedicado-a-ciberseguranca-37a6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/KanikaBK/status/2132807162598678976",
-      "https://x.com/KanikaBK/status/2132807162598678976"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free",
-      "https://threads.com/@alimirza2k/post/DhBHMEQEoig/the-startup-code-git-hub-free-claude-domain-namecheap-yr-dns-cloudflare-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026",
-      "https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freetierfinder.com/guides/free-ai-coding-assistants",
-      "https://freetierfinder.com/guides/free-ai-coding-assistants"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/watch?v=Hslk0D4dXvE",
-      "https://youtube.com/watch?v=Hslk0D4dXvE"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/modeltunnel_ai_b65e9efdff/seedance-400-dollar-short-film-budget-breakdown-2397",
-      "https://dev.to/modeltunnel_ai_b65e9efdff/seedance-400-dollar-short-film-budget-breakdown-2397"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19",
       "https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19"
     ],
@@ -3508,6 +3445,69 @@
     "keys": [
       "hn:51002839",
       "https://news.ycombinator.com/item?id=51002839"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/free-ai-coding-tools?refill=weekly",
+      "https://aifree.dev/free-ai-coding-tools?refill=weekly"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.toolify.ai/learn/free-ai-tools",
+      "https://toolify.ai/learn/free-ai-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://costbench.com/best/free-ai-coding-tools",
+      "https://costbench.com/best/free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dativotalon/2026-in-ai-recap-3255",
+      "https://dev.to/dativotalon/2026-in-ai-recap-3255"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/e-learning-narration-costs-murf-studio-vs-elevenlabs-for-course-creators-5g55",
+      "https://dev.to/paullovelace/e-learning-narration-costs-murf-studio-vs-elevenlabs-for-course-creators-5g55"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51009979",
+      "https://extend.ai/officekit"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51007067",
+      "https://bento.threedots.tech/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/abdobostawe97/home-manager-an-openclaw-agent-that-keeps-a-households-dates-2l6l",
+      "https://dev.to/abdobostawe97/home-manager-an-openclaw-agent-that-keeps-a-households-dates-2l6l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51007656",
+      "https://github.com/grandua/Digital-Worker-Demo"
     ],
     "alerted": false
   }
