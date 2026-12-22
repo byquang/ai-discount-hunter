@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@syntx_global/post/DhBGBlbjc_t/holiday-season-is-here-its-the-perfect-time-for-holiday-photoshoots-festive",
-      "https://threads.com/@syntx_global/post/DhBGBlbjc_t/holiday-season-is-here-its-the-perfect-time-for-holiday-photoshoots-festive"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@johnsavage.ai/post/DhBGWewghT-/video-i-made-a-d-game-without-writing-one-line-of-code-claude-built-the-game-and",
-      "https://threads.com/@johnsavage.ai/post/DhBGWewghT-/video-i-made-a-d-game-without-writing-one-line-of-code-claude-built-the-game-and"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@faridzhuan.firdaus/post/DhAmqBUIfPu/student-with-a-school-email-heres-what-ai-companies-give-tiny-fish-usd-api",
-      "https://threads.com/@faridzhuan.firdaus/post/DhAmqBUIfPu/student-with-a-school-email-heres-what-ai-companies-give-tiny-fish-usd-api"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@hikmahhusnuzon/post/DhA7RwMo0eh/free-ai-handout-deep-seek-v-flash-on-runcomputer-is-free-no-balance-needed-no",
-      "https://threads.com/@hikmahhusnuzon/post/DhA7RwMo0eh/free-ai-handout-deep-seek-v-flash-on-runcomputer-is-free-no-balance-needed-no"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@contentpaysyou/post/Dg_OudGj625/evaluating-whether-an-ai-tool-is-worth-seven-dollars-a-month-requires-looking",
-      "https://threads.com/@contentpaysyou/post/Dg_OudGj625/evaluating-whether-an-ai-tool-is-worth-seven-dollars-a-month-requires-looking"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/testingcatalog/status/2132759613976015218",
-      "https://x.com/testingcatalog/status/2132759613976015218"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
-      "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50927560",
-      "https://wisdomtable.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/_b7db7bf33bfbe7ca8f60e9/pixverse-v7-api-pricing-dec-2026-60s-2k-video-from-0029s-vs-official-falai-runway-d44",
-      "https://dev.to/_b7db7bf33bfbe7ca8f60e9/pixverse-v7-api-pricing-dec-2026-60s-2k-video-from-0029s-vs-official-falai-runway-d44"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50930040",
-      "https://trytex.ai/blog/free-credit-is-cash"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/builtwithrubel/a-launch-day-postmortem-template-for-authors-what-broke-what-you-learned-pkf",
       "https://dev.to/builtwithrubel/a-launch-day-postmortem-template-for-authors-what-broke-what-you-learned-pkf"
     ],
@@ -3508,6 +3438,76 @@
     "keys": [
       "hn:50994412",
       "https://tv.ope.cool/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/AgentSparko/status/2134976284027478206",
+      "https://x.com/AgentSparko/status/2134976284027478206"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/Milonsa87650356/status/2134906388468129832",
+      "https://x.com/Milonsa87650356/status/2134906388468129832"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/DevAdventur3s/status/2134692796045173052",
+      "https://x.com/DevAdventur3s/status/2134692796045173052"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Munna00_1/status/2134686561237082140",
+      "https://x.com/Munna00_1/status/2134686561237082140"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/munaguovuo/status/2134664620690243884",
+      "https://x.com/munaguovuo/status/2134664620690243884"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/EmonData/status/2134983723279950291",
+      "https://x.com/EmonData/status/2134983723279950291"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.producthunt.com/products/t3-air",
+      "https://producthunt.com/products/t3-air"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "https://vercel.com/changelog/chat-sdk-opentelemetry"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51002839",
+      "https://news.ycombinator.com/item?id=51002839"
     ],
     "alerted": false
   }
