@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19",
-      "https://dev.to/monarene/what-does-an-ai-agent-really-cost-on-gcp-standard-vs-priority-vs-flex-vs-provisioned-throughput-j19"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262",
-      "https://dev.to/joemarsh1305150/coordinating-a-multi-agent-ai-engineering-crew-on-a-247-production-system-with-lease-locks-and-1262"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/san30/deepseek-v41-flash-1214-parallel-tool-calls-peak-hour-pricing-and-what-to-change-in-your-agent-442j",
-      "https://dev.to/san30/deepseek-v41-flash-1214-parallel-tool-calls-peak-hour-pricing-and-what-to-change-in-your-agent-442j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/seanbabalala/building-a-12-tool-streamable-http-remote-mcp-server-on-cloudflare-workers-zero-local-install-5hen",
-      "https://dev.to/seanbabalala/building-a-12-tool-streamable-http-remote-mcp-server-on-cloudflare-workers-zero-local-install-5hen"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sebbasstian/ai-hulud-worm-cach-kiem-tra-repo-cua-agent-lap-trinh-co-bi-nhiem-khong-1e3h",
-      "https://dev.to/sebbasstian/ai-hulud-worm-cach-kiem-tra-repo-cua-agent-lap-trinh-co-bi-nhiem-khong-1e3h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c",
-      "https://dev.to/4sapi/stop-managing-separate-llm-api-keys-a-practical-guide-to-one-key-multi-model-integration-o9c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@yamada03106/post/Dg-EJxTkXuK/swapping-of-chat-gpt-credit-for-claude-says-a-lot-about-where-your-usage",
-      "https://threads.com/@yamada03106/post/Dg-EJxTkXuK/swapping-of-chat-gpt-credit-for-claude-says-a-lot-about-where-your-usage"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/clickpe",
-      "https://producthunt.com/products/clickpe"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50932138",
-      "https://news.ycombinator.com/item?id=50932138"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://prooria.com/articles/best-ai-coding-assistant-2026.html",
-      "https://prooria.com/articles/best-ai-coding-assistant-2026.html"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jwrkh0943ctrl/your-agent-is-calculating-etsy-fees-wrong-the-fee-base-problem-41eo",
-      "https://dev.to/jwrkh0943ctrl/your-agent-is-calculating-etsy-fees-wrong-the-fee-base-problem-41eo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hacksgr/dangerous-new-service-creates-fake-sexual-content-with-artificial-intelligence-2j74",
-      "https://dev.to/hacksgr/dangerous-new-service-creates-fake-sexual-content-with-artificial-intelligence-2j74"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65",
       "https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65"
     ],
@@ -3508,6 +3424,90 @@
     "keys": [
       "hn:51007656",
       "https://github.com/grandua/Digital-Worker-Demo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/seconddeep/core-anchored-vocabulary-expansion-for-semantic-retrieval-46o9",
+      "https://dev.to/seconddeep/core-anchored-vocabulary-expansion-for-semantic-retrieval-46o9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rychomynboop/muse-invite-code-gpjoub-free-redeem-within-48-hours-12k6",
+      "https://dev.to/rychomynboop/muse-invite-code-gpjoub-free-redeem-within-48-hours-12k6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/indosa_edu_220a41c2f04985/i-wasted-whole-evenings-restyling-slide-decks-until-i-turned-it-into-a-skill-14bi",
+      "https://dev.to/indosa_edu_220a41c2f04985/i-wasted-whole-evenings-restyling-slide-decks-until-i-turned-it-into-a-skill-14bi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51014101",
+      "https://news.ycombinator.com/item?id=51014101"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51013925",
+      "https://github.com/amarcheschi/nedo_agnostic"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51013390",
+      "https://skillrabbit.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51012662",
+      "https://omina.sh/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:51012418",
+      "https://chatgpt.com/plugins/whop"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51012217",
+      "https://news.ycombinator.com/item?id=51012217"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51012039",
+      "https://playfrontier.pages.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51011099",
+      "https://knobs.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
+      "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026"
     ],
     "alerted": false
   }
