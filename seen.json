@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k",
-      "https://dev.to/mengyu2022sudo/asking-muse-to-build-the-one-link-your-instagram-bio-points-to-524k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/elevenlabs-vs-google-cloud-tts-developer-comparison-j81",
-      "https://dev.to/voice_developer/elevenlabs-vs-google-cloud-tts-developer-comparison-j81"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lilcaps2/enterprise-ai-coding-assistant-with-soc2-and-zero-data-retention-elevenlabs-vs-synthesia-guide-4abp",
-      "https://dev.to/lilcaps2/enterprise-ai-coding-assistant-with-soc2-and-zero-data-retention-elevenlabs-vs-synthesia-guide-4abp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rex_xx/how-to-get-a-muse-invite-code-and-redeem-1-billion-free-tokens-2026-guide-4875",
-      "https://dev.to/rex_xx/how-to-get-a-muse-invite-code-and-redeem-1-billion-free-tokens-2026-guide-4875"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bf16ai/deepseek-v41-flash-1214-uncensored-at-024m-why-its-not-q4-plus-live-setup-for-remote-mcp-3gig",
-      "https://dev.to/bf16ai/deepseek-v41-flash-1214-uncensored-at-024m-why-its-not-q4-plus-live-setup-for-remote-mcp-3gig"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50928922",
-      "https://collectivvsa.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-electricians-in-2026-29b0",
-      "https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-electricians-in-2026-29b0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hackboxvicky/one-invite-was-marked-single-use-two-administrators-came-out-of-it-3hf8",
-      "https://dev.to/hackboxvicky/one-invite-was-marked-single-use-two-administrators-came-out-of-it-3hf8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/IFTTT/status/2133221863790661903",
-      "https://x.com/IFTTT/status/2133221863790661903"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@syntx_global/post/DhBGBlbjc_t/holiday-season-is-here-its-the-perfect-time-for-holiday-photoshoots-festive",
       "https://threads.com/@syntx_global/post/DhBGBlbjc_t/holiday-season-is-here-its-the-perfect-time-for-holiday-photoshoots-festive"
     ],
@@ -3507,6 +3444,70 @@
     "keys": [
       "official:https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
       "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/habib7442/ixigo-is-buying-yatra-why-indias-biggest-travel-app-deal-of-2026-is-really-about-your-companys-32h",
+      "https://dev.to/habib7442/ixigo-is-buying-yatra-why-indias-biggest-travel-app-deal-of-2026-is-really-about-your-companys-32h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/resuhive/best-free-youtube-transcript-tools-tested-on-the-same-video-1k5h",
+      "https://dev.to/resuhive/best-free-youtube-transcript-tools-tested-on-the-same-video-1k5h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50998757",
+      "https://github.com/Samyrrrrrr990/openleads"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/euk_ela_a3e7ed01aa3f7314e/claude-opus-56-kept-the-old-price-but-thinking-cant-be-turned-off-4-migration-checks-1kkm",
+      "https://dev.to/euk_ela_a3e7ed01aa3f7314e/claude-opus-56-kept-the-old-price-but-thinking-cant-be-turned-off-4-migration-checks-1kkm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/daimones/when-your-ai-builds-someone-elses-weapons-the-anthropic-threat-report-and-the-sovereign-ai-1hfh",
+      "https://dev.to/daimones/when-your-ai-builds-someone-elses-weapons-the-anthropic-threat-report-and-the-sovereign-ai-1hfh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jongwook_park/i-built-a-30-day-short-form-content-system-so-i-stop-staring-at-a-blank-screen-7fa",
+      "https://dev.to/jongwook_park/i-built-a-30-day-short-form-content-system-so-i-stop-staring-at-a-blank-screen-7fa"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/989958",
+      "https://ozbargain.com.au/node/989958",
+      "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:50997745",
+      "https://github.com/theogravity/white-whale"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:50994412",
+      "https://tv.ope.cool/"
     ],
     "alerted": false
   }
