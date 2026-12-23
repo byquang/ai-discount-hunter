@@ -1,49 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65",
-      "https://dev.to/anhdn/give-your-ai-agent-the-web-turn-any-url-into-clean-markdown-with-one-mcp-server-5h65"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/faizydroid/letting-anyone-try-an-ai-feature-without-an-account-and-without-a-bill-2a77",
-      "https://dev.to/faizydroid/letting-anyone-try-an-ai-feature-without-an-account-and-without-a-bill-2a77"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gladsign/what-i-learnt-building-an-ai-website-builder-for-small-businesses-in-india-45a1",
-      "https://dev.to/gladsign/what-i-learnt-building-an-ai-website-builder-for-small-businesses-in-india-45a1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/teqniaat/putting-a-free-ai-chat-on-a-blogger-page-with-an-apps-script-proxy-cg8",
-      "https://dev.to/teqniaat/putting-a-free-ai-chat-on-a-blogger-page-with-an-apps-script-proxy-cg8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/saanchit_kannsra_bbc5b7df/semiconductor-and-ai-revolution-press-information-bureau-55n7",
-      "https://dev.to/saanchit_kannsra_bbc5b7df/semiconductor-and-ai-revolution-press-information-bureau-55n7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/989328",
-      "https://ozbargain.com.au/node/989328",
-      "https://hianna.ai/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip",
       "https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip"
     ],
@@ -3508,6 +3465,48 @@
     "keys": [
       "official:https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
       "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/morphstage/why-i-built-a-lightweight-browser-tool-for-ai-video-templates-105n",
+      "https://dev.to/morphstage/why-i-built-a-lightweight-browser-tool-for-ai-video-templates-105n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dansasser/can-chatgpt-answer-your-business-phone-for-free-a-livekit-example-49pi",
+      "https://dev.to/dansasser/can-chatgpt-answer-your-business-phone-for-free-a-livekit-example-49pi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jhparmar/ai-governance-memos-git-native-agents-full-duplex-voice-apis-dec-23-2026-700-am-ist-edition-396",
+      "https://dev.to/jhparmar/ai-governance-memos-git-native-agents-full-duplex-voice-apis-dec-23-2026-700-am-ist-edition-396"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/clipme/powdergg-framedropai-eklipse-migration-guide-2027-cloud-ai-stream-clipping-benchmarks-494e",
+      "https://dev.to/clipme/powdergg-framedropai-eklipse-migration-guide-2027-cloud-ai-stream-clipping-benchmarks-494e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/create-a-voice-powered-news-reader-app-3ld",
+      "https://dev.to/voice_developer/create-a-voice-powered-news-reader-app-3ld"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/daimones/the-same-ai-that-profiles-dissidents-runs-your-ngo-why-civil-society-needs-sovereign-ai-6nk",
+      "https://dev.to/daimones/the-same-ai-that-profiles-dissidents-runs-your-ngo-why-civil-society-needs-sovereign-ai-6nk"
     ],
     "alerted": false
   }
