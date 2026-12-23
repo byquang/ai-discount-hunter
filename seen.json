@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip",
-      "https://dev.to/hero-games/gpt-image-26-in-practice-four-editing-patterns-that-beat-prompt-re-rolling-4dip"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675",
-      "https://dev.to/yeikiu/your-frontend-isnt-the-product-anymore-my-agent-is-3675"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Mr_Buzzoni/status/2133445839477481532",
-      "https://x.com/Mr_Buzzoni/status/2133445839477481532"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/semichenkko/status/2132879398340878731",
-      "https://x.com/semichenkko/status/2132879398340878731"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@aicreatorbase/post/DhCH-7LCFjg/bonus-part-hey-i-made-something-for-you-a-free-vault-of-prompts-and-guides-to",
-      "https://threads.com/@aicreatorbase/post/DhCH-7LCFjg/bonus-part-hey-i-made-something-for-you-a-free-vault-of-prompts-and-guides-to"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.producthunt.com/products/caramel-2-3",
-      "https://producthunt.com/products/caramel-2-3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
-      "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nilesharma0108/midjourney-alternatives-in-2026-8-image-generators-compared-by-price-api-and-license-55d4",
-      "https://dev.to/nilesharma0108/midjourney-alternatives-in-2026-8-image-generators-compared-by-price-api-and-license-55d4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/apispec/llm-api-pricing-free-tiers-in-2026-deepseek-vs-openai-vs-claude-vs-gemini-real-token-math-3476",
-      "https://dev.to/apispec/llm-api-pricing-free-tiers-in-2026-deepseek-vs-openai-vs-claude-vs-gemini-real-token-math-3476"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6",
       "https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6"
     ],
@@ -3507,6 +3444,69 @@
     "keys": [
       "community:https://dev.to/daimones/the-same-ai-that-profiles-dissidents-runs-your-ngo-why-civil-society-needs-sovereign-ai-6nk",
       "https://dev.to/daimones/the-same-ai-that-profiles-dissidents-runs-your-ngo-why-civil-society-needs-sovereign-ai-6nk"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ZHhn0622/status/2135352906643607610",
+      "https://x.com/ZHhn0622/status/2135352906643607610"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/rhedak1/status/2135287175747109011",
+      "https://x.com/rhedak1/status/2135287175747109011"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Kaibahhh/status/2135213905337286768",
+      "https://x.com/Kaibahhh/status/2135213905337286768"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/sairahul1/status/2135019763411939694",
+      "https://x.com/sairahul1/status/2135019763411939694"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/calbuldelis69/status/2135009703549603888",
+      "https://x.com/calbuldelis69/status/2135009703549603888"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/testingcatalog/status/2134974680545071152",
+      "https://x.com/testingcatalog/status/2134974680545071152"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
     ],
     "alerted": false
   }
