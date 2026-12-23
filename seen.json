@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "hn:50937514",
-      "https://stockgone.app/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/vsynary/at-least-six-other-tools-use-the-crawlcheck-name-here-is-how-to-tell-which-one-you-have-354n",
-      "https://dev.to/vsynary/at-least-six-other-tools-use-the-crawlcheck-name-here-is-how-to-tell-which-one-you-have-354n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43",
       "https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43"
     ],
@@ -3508,6 +3494,20 @@
     "keys": [
       "hn:51021952",
       "https://wikimile.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@devmooi/post/DhNcnS-kplI/%EC%9B%90%EB%9E%98%EB%8F%84-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A5%BC-%EB%A9%94%EC%9D%B8%EC%9C%BC%EB%A1%9C-%EC%93%B0%EA%B3%A0-%EC%9E%88%EC%97%88%EC%A7%80%EB%A7%8C-%EC%9A%94%EC%A6%98-%EB%93%80%EC%97%A3-%EB%8D%95%EB%B6%84%EC%97%90-%ED%94%84%EB%A1%9C-%EA%B0%80%EC%A7%80%EA%B3%A0-%EC%95%84%EC%A3%BC-%EC%95%8C%EC%B0%A8%EA%B2%8C-%EC%83%9D%ED%99%9C-%EC%A4%91httpsclaudeaireferralzjdfxo01d",
+      "https://threads.com/@devmooi/post/DhNcnS-kplI/%EC%9B%90%EB%9E%98%EB%8F%84-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A5%BC-%EB%A9%94%EC%9D%B8%EC%9C%BC%EB%A1%9C-%EC%93%B0%EA%B3%A0-%EC%9E%88%EC%97%88%EC%A7%80%EB%A7%8C-%EC%9A%94%EC%A6%98-%EB%93%80%EC%97%A3-%EB%8D%95%EB%B6%84%EC%97%90-%ED%94%84%EB%A1%9C-%EA%B0%80%EC%A7%80%EA%B3%A0-%EC%95%84%EC%A3%BC-%EC%95%8C%EC%B0%A8%EA%B2%8C-%EC%83%9D%ED%99%9C-%EC%A4%91httpsclaudeaireferralzjdfxo01d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
     ],
     "alerted": false
   }
