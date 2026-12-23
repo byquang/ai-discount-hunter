@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6",
-      "https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sidbuilding/what-jabils-ai-revenue-actually-tells-you-about-margins-1mcf",
-      "https://dev.to/sidbuilding/what-jabils-ai-revenue-actually-tells-you-about-margins-1mcf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shubhampalriwala/how-do-i-connect-user-feedback-to-what-my-ai-agent-actually-did-3j4",
-      "https://dev.to/shubhampalriwala/how-do-i-connect-user-feedback-to-what-my-ai-agent-actually-did-3j4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50934156",
-      "https://atacama.sh/app"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9",
-      "https://dev.to/morphonai/how-much-does-it-cost-to-build-an-ai-app-in-2026-3cp9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "https://blog.cloudflare.com/consent-aware-rum-zaraz"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/freedom-on-the-net/",
-      "https://blog.cloudflare.com/freedom-on-the-net"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50934456",
-      "https://parfumtracker.app/en"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50936289",
-      "https://openii.gs/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50936378",
-      "https://news.ycombinator.com/item?id=50936378"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jaevisbuildlog/amazon-ergo-opens-its-weights-ibm-docling-v2-parses-pdfs-and-affrescoui-edits-live-apps-27d3",
-      "https://dev.to/jaevisbuildlog/amazon-ergo-opens-its-weights-ibm-docling-v2-parses-pdfs-and-affrescoui-edits-live-apps-27d3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50937514",
       "https://stockgone.app/"
     ],
@@ -3507,6 +3430,84 @@
     "keys": [
       "official:https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
       "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?audience=students",
+      "https://aifree.dev/offers?audience=students"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026",
+      "https://ai-master.dev/en/article/meilleurs-outils-ia-gratuits-decembre-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/realtime-harness-is-live-voice-as-a-channel-to-the-agent-you-already-run-4b9k",
+      "https://dev.to/paullovelace/realtime-harness-is-live-voice-as-a-channel-to-the-agent-you-already-run-4b9k"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/modeltunnel_ai_b65e9efdff/turning-seedance-20-video-tokens-into-a-price-per-clip-10ji",
+      "https://dev.to/modeltunnel_ai_b65e9efdff/turning-seedance-20-video-tokens-into-a-price-per-clip-10ji"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/modeltunnel_ai_b65e9efdff/what-100-seedream-55-drafts-cost-and-where-the-price-steps-up-3ijl",
+      "https://dev.to/modeltunnel_ai_b65e9efdff/what-100-seedream-55-drafts-cost-and-where-the-price-steps-up-3ijl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/paullovelace/opentv-is-live-200-remixable-templates-for-agent-made-short-video-4npd",
+      "https://dev.to/paullovelace/opentv-is-live-200-remixable-templates-for-agent-made-short-video-4npd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/how-to-voice-type-in-any-app-on-your-android-phone-in-2026-private-works-offline-4i83",
+      "https://dev.to/alichherawalla/how-to-voice-type-in-any-app-on-your-android-phone-in-2026-private-works-offline-4i83"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/how-to-use-your-phone-as-a-private-ai-server-for-your-laptop-in-2026-over-wi-fi-no-cloud-215c",
+      "https://dev.to/alichherawalla/how-to-use-your-phone-as-a-private-ai-server-for-your-laptop-in-2026-over-wi-fi-no-cloud-215c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51021640",
+      "https://news.ycombinator.com/item?id=51021640"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/989328",
+      "https://ozbargain.com.au/node/989328",
+      "https://hianna.ai/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:51021952",
+      "https://wikimile.com/"
     ],
     "alerted": false
   }
