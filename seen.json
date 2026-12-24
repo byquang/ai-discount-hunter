@@ -1,34 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/orcdev/status/2133532199840518182",
-      "https://x.com/orcdev/status/2133532199840518182"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@imnunotavares/video/DhBhzBoMKbQ/video-free-git-hub-repos-taking-off-right-now-and-every-one-plugs-into-your-ai",
-      "https://threads.com/@imnunotavares/video/DhBhzBoMKbQ/video-free-git-hub-repos-taking-off-right-now-and-every-one-plugs-into-your-ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
-      "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
       "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
     ],
@@ -3508,6 +3480,34 @@
     "keys": [
       "hn:51038091",
       "https://giftwrappedgames.com/?demo="
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51040489",
+      "https://github.com/robmusial/mkfreebase"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51029005",
+      "https://elarisbrowser.com/"
     ],
     "alerted": false
   }
