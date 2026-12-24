@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "https://vercel.com/blog/the-state-of-production-ai-in-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aifree.dev/offer/scoutcode-free-weekly-ai-credit",
-      "https://aifree.dev/offer/scoutcode-free-weekly-ai-credit"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pslscale/rating-faces-on-the-1-8-psl-scale-with-ai-how-psl-scale-works-281m",
-      "https://dev.to/pslscale/rating-faces-on-the-1-8-psl-scale-with-ai-how-psl-scale-works-281m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8",
-      "https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/priya_juttu_59eaec12701fd/strict-json-no-function-calling-wrapping-hindsight-recall-safely-by-dhanush-jek",
-      "https://dev.to/priya_juttu_59eaec12701fd/strict-json-no-function-calling-wrapping-hindsight-recall-safely-by-dhanush-jek"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/franklinai/gemini-live-can-turn-a-camera-walkthrough-into-a-google-sheet-1mh7",
-      "https://dev.to/franklinai/gemini-live-can-turn-a-camera-walkthrough-into-a-google-sheet-1mh7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jaevisbuildlog/i-asked-pickle-to-call-sk-telecom-about-paying-off-my-phone-310i",
-      "https://dev.to/jaevisbuildlog/i-asked-pickle-to-call-sk-telecom-about-paying-off-my-phone-310i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50938666",
-      "https://staynearer.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50939828",
       "https://github.com/niko3x/vdwt"
     ],
@@ -3508,6 +3452,62 @@
     "keys": [
       "hn:51031290",
       "https://news.ycombinator.com/item?id=51031290"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/0xzouzou/status/2135524536439484782",
+      "https://x.com/0xzouzou/status/2135524536439484782"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ShuaiMilo/status/2135504558915011016",
+      "https://x.com/ShuaiMilo/status/2135504558915011016"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/0xSilentOne/status/2135411103241023580",
+      "https://x.com/0xSilentOne/status/2135411103241023580"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/lwssfxhj/status/2135600154598351154",
+      "https://x.com/lwssfxhj/status/2135600154598351154"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/fanfankp/status/2135534402956313005",
+      "https://x.com/fanfankp/status/2135534402956313005"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://replit.com/blog/openai-daybreak-early-access",
+      "https://replit.com/blog/openai-daybreak-early-access"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51033310",
+      "https://news.ycombinator.com/item?id=51033310"
     ],
     "alerted": false
   }
