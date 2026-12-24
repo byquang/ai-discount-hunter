@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43",
-      "https://dev.to/kevin_menesesgonzlez/7-best-mcp-servers-for-financial-data-in-2027-tested-2h43"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ahmed_c6cb6b2c93920ead7d6/what-really-happens-to-the-planet-when-you-chat-with-an-ai-4h3l",
-      "https://dev.to/ahmed_c6cb6b2c93920ead7d6/what-really-happens-to-the-planet-when-you-chat-with-an-ai-4h3l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/a95yman/can-you-really-build-software-for-a-business-without-knowing-how-to-code-38d8",
-      "https://dev.to/a95yman/can-you-really-build-software-for-a-business-without-knowing-how-to-code-38d8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ethanzhou/who-owns-the-quote-when-a-travel-agent-misstates-a-price-4jc5",
-      "https://dev.to/ethanzhou/who-owns-the-quote-when-a-travel-agent-misstates-a-price-4jc5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50936869",
-      "https://impulselabs.ai/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://replit.com/blog/openai-daybreak-early-access",
-      "https://replit.com/blog/openai-daybreak-early-access"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/blog/the-state-of-production-ai-in-2026",
       "https://vercel.com/blog/the-state-of-production-ai-in-2026"
     ],
@@ -3508,6 +3459,55 @@
     "keys": [
       "official:https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
       "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/voice_developer/build-a-voice-powered-accessibility-tool-266l",
+      "https://dev.to/voice_developer/build-a-voice-powered-accessibility-tool-266l"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/99plug/superlist-pricing-tco-audit-2026-thursday-build-in-public-autonomous-os-note-14hd",
+      "https://dev.to/99plug/superlist-pricing-tco-audit-2026-thursday-build-in-public-autonomous-os-note-14hd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51032259",
+      "https://news.ycombinator.com/item?id=51032259"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51030778",
+      "https://fuse.science/agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51032534",
+      "https://github.com/duelpointai/duelpoint-bench"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51031691",
+      "https://news.ycombinator.com/item?id=51031691"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51031290",
+      "https://news.ycombinator.com/item?id=51031290"
     ],
     "alerted": false
   }
