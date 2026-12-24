@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "hn:50939828",
-      "https://github.com/niko3x/vdwt"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50939633",
-      "https://mothersnsisters.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jeff_feldman_7ab3898/new-mac-for-elixir-and-phoenix-in-2026-8-things-id-install-before-mix-phxnew-livebook-30i8",
-      "https://dev.to/jeff_feldman_7ab3898/new-mac-for-elixir-and-phoenix-in-2026-8-things-id-install-before-mix-phxnew-livebook-30i8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://huggingface.co/blog/allenai/molmo3-vllm",
-      "https://huggingface.co/blog/allenai/molmo3-vllm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
-      "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nlocoding/ptc-codebeamer-ai-features-2026-complete-guide-and-comparison-p4c",
-      "https://dev.to/nlocoding/ptc-codebeamer-ai-features-2026-complete-guide-and-comparison-p4c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/fun_fun_19313eced54af3c68/automate-appointment-booking-5-stages-from-form-to-no-show-3fbk",
-      "https://dev.to/fun_fun_19313eced54af3c68/automate-appointment-booking-5-stages-from-form-to-no-show-3fbk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/edgrows_aivario/the-cheapest-way-to-code-with-claude-in-december-2026-plan-by-plan-221l",
-      "https://dev.to/edgrows_aivario/the-cheapest-way-to-code-with-claude-in-december-2026-plan-by-plan-221l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yzh317179958/self-hosted-zendesk-fin-ai-alternative-2026-cost-guide-317f",
-      "https://dev.to/yzh317179958/self-hosted-zendesk-fin-ai-alternative-2026-cost-guide-317f"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2",
-      "https://dev.to/yzh317179958/ai-automation-for-3pl-overseas-warehouses-erpwms-3hb2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/orcdev/status/2133532199840518182",
       "https://x.com/orcdev/status/2133532199840518182"
     ],
@@ -3508,6 +3438,76 @@
     "keys": [
       "hn:51033310",
       "https://news.ycombinator.com/item?id=51033310"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/cbihalsen/what-is-omnidoc-omnidoctop-2026-developer-benchmark-layout-kept-pdf-translation-structured-168o",
+      "https://dev.to/cbihalsen/what-is-omnidoc-omnidoctop-2026-developer-benchmark-layout-kept-pdf-translation-structured-168o"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-your-test-names-are-documentation-in-2026-9-hot-takes-from-pytest-and-swift-42m",
+      "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-your-test-names-are-documentation-in-2026-9-hot-takes-from-pytest-and-swift-42m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ajirichest/one-prompt-one-18-second-faceless-test-a-january-setup-that-fits-in-ten-minutes-2ck0",
+      "https://dev.to/ajirichest/one-prompt-one-18-second-faceless-test-a-january-setup-that-fits-in-ten-minutes-2ck0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nil_w/make-your-own-animated-reaction-gifs-with-ai-even-if-you-cant-draw-1o2m",
+      "https://dev.to/nil_w/make-your-own-animated-reaction-gifs-with-ai-even-if-you-cant-draw-1o2m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/applied_efficiency/your-button-says-submit-nobody-knows-what-happens-next-m9j",
+      "https://dev.to/applied_efficiency/your-button-says-submit-nobody-knows-what-happens-next-m9j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rick_leffke_6541e28129e2a/why-ai-agent-monitoring-lags-behind-the-tools-doing-the-work-2egj",
+      "https://dev.to/rick_leffke_6541e28129e2a/why-ai-agent-monitoring-lags-behind-the-tools-doing-the-work-2egj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51039208",
+      "https://news.ycombinator.com/item?id=51039208"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51038456",
+      "https://causality-lab.vercel.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51038159",
+      "https://doctwill.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51038091",
+      "https://giftwrappedgames.com/?demo="
     ],
     "alerted": false
   }
