@@ -1,41 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
-      "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://darrelwilson.com/ai-tool-deals-free-credits",
-      "https://darrelwilson.com/ai-tool-deals-free-credits"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/looplia/evaluating-ai-tools-by-bottleneck-instead-of-feature-lists-4pnb",
-      "https://dev.to/looplia/evaluating-ai-tools-by-bottleneck-instead-of-feature-lists-4pnb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob",
-      "https://dev.to/nabeelbaghoor/my-ai-reports-fall-back-across-two-openai-keys-out-of-credits-and-slow-down-are-both-a-429-58ob"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h",
-      "https://dev.to/lowvramlab_official/llamacpp-moe-cache-fit-on-8-gb-qwen4-35b-a3b-flags-tested-216h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9",
       "https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9"
     ],
@@ -3508,6 +3473,41 @@
     "keys": [
       "hn:51029005",
       "https://elarisbrowser.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Grow_withAI/status/2135695845001478503",
+      "https://x.com/Grow_withAI/status/2135695845001478503"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/chlovelyn/status/2135577385462313420",
+      "https://x.com/chlovelyn/status/2135577385462313420"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/0xLogicrw/status/2135615300364374174",
+      "https://x.com/0xLogicrw/status/2135615300364374174"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51045045",
+      "https://news.ycombinator.com/item?id=51045045"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51043871",
+      "https://youcanevalthat.ai/"
     ],
     "alerted": false
   }
