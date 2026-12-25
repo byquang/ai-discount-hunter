@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9",
-      "https://dev.to/siamak_freydoonnejad_bf1c/how-profound-fits-into-ai-ecommerce-automation-2026-37k9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g",
-      "https://dev.to/sam_claassen/how-do-we-centralize-the-ai-automations-scattered-across-our-personal-claude-and-chatgpt-accounts-564g"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/semichenkko/status/2133644460051304666",
-      "https://x.com/semichenkko/status/2133644460051304666"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@rubenhassid/post/DhAjkhogLk3/you-can-subscribe-for-free",
-      "https://threads.com/@rubenhassid/post/DhAjkhogLk3/you-can-subscribe-for-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@infanodes/post/DhAEAO8G8ES/million-free-ai-tokens-a-day-a-month-experiential-labs-gives-a-free-api-key",
-      "https://threads.com/@infanodes/post/DhAEAO8G8ES/million-free-ai-tokens-a-day-a-month-experiential-labs-gives-a-free-api-key"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through",
-      "https://threads.com/@rubenhassid/post/DhAjgwugAjI/how-much-money-youve-spent-this-month-how-much-of-youve-already-lived-through"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yanoai/25000-laptops-231725-target-the-filipino-teachers-training-backlog-45d",
-      "https://dev.to/yanoai/25000-laptops-231725-target-the-filipino-teachers-training-backlog-45d"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/arsnqizhihanoss/two-of-my-agents-first-three-picks-got-rugged-in-six-minutes-1hji",
-      "https://dev.to/arsnqizhihanoss/two-of-my-agents-first-three-picks-got-rugged-in-six-minutes-1hji"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd",
-      "https://dev.to/josezuma/how-i-run-17-hermes-agents-for-two-companies-setup-costs-and-rules-nfd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/marupxyyz01/i-hid-40-prompt-injections-in-support-tickets-the-uncensored-model-fell-for-8-then-i-fixed-it-44e5",
-      "https://dev.to/marupxyyz01/i-hid-40-prompt-injections-in-support-tickets-the-uncensored-model-fell-for-8-then-i-fixed-it-44e5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/seconddeep/can-user-only-retrieval-recover-the-evidence-needed-for-technical-writing-464i",
-      "https://dev.to/seconddeep/can-user-only-retrieval-recover-the-evidence-needed-for-technical-writing-464i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/cloud360global/build-a-dashboard-from-a-csv-without-waiting-on-a-data-team-3065",
-      "https://dev.to/cloud360global/build-a-dashboard-from-a-csv-without-waiting-on-a-data-team-3065",
-      "https://cloud360global.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9",
       "https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9"
     ],
@@ -3508,6 +3423,90 @@
     "keys": [
       "hn:51043871",
       "https://youcanevalthat.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://5blogsternation.com/best-free-ai-coding-assistant",
+      "https://5blogsternation.com/best-free-ai-coding-assistant"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://claw.mobile/tools",
+      "https://claw.mobile/tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/omniverse_depin/rtx-4090-at-089hr-and-the-reserved-discount-myth-two-reproducible-gpu-price-benchmarks-2l65",
+      "https://dev.to/omniverse_depin/rtx-4090-at-089hr-and-the-reserved-discount-myth-two-reproducible-gpu-price-benchmarks-2l65"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://huggingface.co/blog/allenai/molmo3-vllm",
+      "https://huggingface.co/blog/allenai/molmo3-vllm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+      "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/wzm111/building-a-free-geo-ai-crawler-readability-workbench-inside-cloudflare-workers-10ms-cpu-budget-gf8",
+      "https://dev.to/wzm111/building-a-free-geo-ai-crawler-readability-workbench-inside-cloudflare-workers-10ms-cpu-budget-gf8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saquib_jawed/benchmark-against-humans-not-perfection-judging-ai-in-source-to-pay-free-whitepaper-2ccb",
+      "https://dev.to/saquib_jawed/benchmark-against-humans-not-perfection-judging-ai-in-source-to-pay-free-whitepaper-2ccb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/saquib_jawed/the-ontology-imperative-for-enterprise-and-agentic-ai-free-whitepaper-1a16",
+      "https://dev.to/saquib_jawed/the-ontology-imperative-for-enterprise-and-agentic-ai-free-whitepaper-1a16"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/raphaeleditorial/best-midjourney-alternatives-in-2026-8-tools-ranked-by-value-1co",
+      "https://dev.to/raphaeleditorial/best-midjourney-alternatives-in-2026-8-tools-ranked-by-value-1co"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/phonebox/delivery-and-grocery-app-automation-on-android-instacart-uber-eats-and-doordash-45pj",
+      "https://dev.to/phonebox/delivery-and-grocery-app-automation-on-android-instacart-uber-eats-and-doordash-45pj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51046629",
+      "https://github.com/sameer-manek/neutrino2-pascal-cuda"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51045840",
+      "https://github.com/bojanrajkovic/tyrian4duo"
     ],
     "alerted": false
   }
