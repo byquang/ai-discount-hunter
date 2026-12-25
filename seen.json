@@ -1,13 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9",
-      "https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-11-to-2026-12-18-mo-xing-dai-hao-kai-shi-zi-dong-huan-quan-zhong-3jm9"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h",
       "https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h"
     ],
@@ -3507,6 +3500,13 @@
     "keys": [
       "hn:51045840",
       "https://github.com/bojanrajkovic/tyrian4duo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51047992",
+      "https://news.ycombinator.com/item?id=51047992"
     ],
     "alerted": false
   }
