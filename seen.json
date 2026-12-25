@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h",
-      "https://dev.to/careernote/the-5-part-request-frame-that-stops-you-rewriting-ai-drafts-3-templates-4g9h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk",
-      "https://dev.to/guiadeti/claude-amplia-voz-para-50-idiomas-e-lanca-ditado-em-beta-2lpk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/Manu_Sisti/status/2133683727700246705",
-      "https://x.com/Manu_Sisti/status/2133683727700246705"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/itsolelehmann/status/2133553095187603807",
-      "https://x.com/itsolelehmann/status/2133553095187603807"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@trendspider/post/DhEQWA5HGaj/nasdaq-qqq-free-trials-are-back-todays-a-good-day-trendspider-cc-happy-holidays",
-      "https://threads.com/@trendspider/post/DhEQWA5HGaj/nasdaq-qqq-free-trials-are-back-todays-a-good-day-trendspider-cc-happy-holidays"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-      "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aifree.dev/offer/github-copilot-free",
-      "https://aifree.dev/offer/github-copilot-free"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ajirichest/150-prompts-taught-me-the-folder-was-the-problem-4c78",
-      "https://dev.to/ajirichest/150-prompts-taught-me-the-folder-was-the-problem-4c78"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/juniorsir/your-coding-agent-does-not-need-to-see-your-actual-api-key-2k40",
-      "https://dev.to/juniorsir/your-coding-agent-does-not-need-to-see-your-actual-api-key-2k40"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zibo_836062585e4e9cfcee32/how-to-migrate-your-chatgpt-projects-context-to-claude-or-gemini-100-local-no-coding-3743",
-      "https://dev.to/zibo_836062585e4e9cfcee32/how-to-migrate-your-chatgpt-projects-context-to-claude-or-gemini-100-local-no-coding-3743",
-      "https://zibotastic.gumroad.com/l/contextrelay-lifetime/LAUNCH50"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/so_mo_912916eaad5389ead0a/hire-base44-developers-2026-hourly-rates-github-export-rescue-3be2",
-      "https://dev.to/so_mo_912916eaad5389ead0a/hire-base44-developers-2026-hourly-rates-github-export-rescue-3be2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sarantoon/gemini-titanium-google-epidomedlpngkanaichebrthiiecchbak-chrome-140-cchud-309b",
-      "https://dev.to/sarantoon/gemini-titanium-google-epidomedlpngkanaichebrthiiecchbak-chrome-140-cchud-309b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627",
       "https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627"
     ],
@@ -3509,5 +3424,90 @@
       "https://news.ycombinator.com/item?id=51047992"
     ],
     "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://huggingface.co/blog/Oathbreaker-AI/free-uncensored-ai-api-credits-abliterated-models",
+      "https://huggingface.co/blog/Oathbreaker-AI/free-uncensored-ai-api-credits-abliterated-models"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://vicoa.ai/blog/best-ai-coding-agents",
+      "https://vicoa.ai/blog/best-ai-coding-agents"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.aipricing.guru/ai-tool-pricing",
+      "https://aipricing.guru/ai-tool-pricing"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://openchamber.dev/blog/is-claude-code-free",
+      "https://openchamber.dev/blog/is-claude-code-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=lgu_3kkjn-8",
+      "https://youtube.com/watch?v=lgu_3kkjn-8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://practicaldev-herokuapp-com.freetls.fastly.net/jimclydegm/6-best-ai-coding-assistants-for-vs-code-in-2026-1l88",
+      "https://practicaldev-herokuapp-com.freetls.fastly.net/jimclydegm/6-best-ai-coding-assistants-for-vs-code-in-2026-1l88"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/altryne/thursdai-dec-24-openais-agents-got-married-we-have-the-photos-57g0",
+      "https://dev.to/altryne/thursdai-dec-24-openais-agents-got-married-we-have-the-photos-57g0"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/viswaretas_kotra/unsloth-vs-axolotl-which-should-you-use-to-fine-tune-an-llm-2am8",
+      "https://dev.to/viswaretas_kotra/unsloth-vs-axolotl-which-should-you-use-to-fine-tune-an-llm-2am8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/0xbaqi/my-ai-traders-books-said-n7400-profit-she-had-lost-n20600-2e9",
+      "https://dev.to/0xbaqi/my-ai-traders-books-said-n7400-profit-she-had-lost-n20600-2e9"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51052236",
+      "https://news.ycombinator.com/item?id=51052236"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51051509",
+      "https://github.com/ErikHellman/kiri"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/990405",
+      "https://ozbargain.com.au/node/990405",
+      "https://openai.com/ads/holiday"
+    ],
+    "alerted": true
   }
 ]
