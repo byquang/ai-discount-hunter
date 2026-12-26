@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8",
-      "https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel",
-      "https://dev.to/serphant/prompt-sets-not-vanity-scores-a-repeatable-test-for-ai-visibility-bel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/aakashgupta/status/2133788347109945384",
-      "https://x.com/aakashgupta/status/2133788347109945384"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/StudentOffersHQ/status/2133715179171115385",
-      "https://x.com/StudentOffersHQ/status/2133715179171115385"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/eddiejaoude/status/2133559685580288494",
-      "https://x.com/eddiejaoude/status/2133559685580288494"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.com/@marc.kaz/post/DhDjFz1jJvG/video-stop-burning-hundreds-on-ai-video-credits-this-open-source-skill-turns-claude",
-      "https://threads.com/@marc.kaz/post/DhDjFz1jJvG/video-stop-burning-hundreds-on-ai-video-credits-this-open-source-skill-turns-claude"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://www.threads.net/@satyamtechinsights",
-      "https://threads.net/@satyamtechinsights"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
     ],
@@ -3507,6 +3458,55 @@
     "keys": [
       "community:https://dev.to/simon_sun/stop-fighting-three-different-api-protocols-for-claude-code-codex-and-cursor-plus-native-1c7b",
       "https://dev.to/simon_sun/stop-fighting-three-different-api-protocols-for-claude-code-codex-and-cursor-plus-native-1c7b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/getrich_snail/running-seedance-26-midjourney-v82-suno-v61-inside-local-comfyui-workflows-5hmg",
+      "https://dev.to/getrich_snail/running-seedance-26-midjourney-v82-suno-v61-inside-local-comfyui-workflows-5hmg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/soheil_abbasi_5cecfa64fde/the-ai-experimentation-cheat-sheet-46-methods-for-startup-validation-ebo",
+      "https://dev.to/soheil_abbasi_5cecfa64fde/the-ai-experimentation-cheat-sheet-46-methods-for-startup-validation-ebo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/redlex/switching-models-mid-session-breaks-your-prompt-cache-what-github-copilot-fusions-cache-boundary-2k76",
+      "https://dev.to/redlex/switching-models-mid-session-breaks-your-prompt-cache-what-github-copilot-fusions-cache-boundary-2k76"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51059630",
+      "https://gigbot.work/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/zoha1b/why-boolean-search-misses-modern-engineers-and-where-semantic-retrieval-actually-helps-3k9m",
+      "https://dev.to/zoha1b/why-boolean-search-misses-modern-engineers-and-where-semantic-retrieval-actually-helps-3k9m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/990693",
+      "https://ozbargain.com.au/node/990693"
     ],
     "alerted": false
   }
