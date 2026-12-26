@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp",
-      "https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll",
-      "https://dev.to/mrbizarro/de-8-go-sur-macbook-a-256-go-sur-mac-studio-benchmarks-mlx-sur-5-253-macs-video-ia-locale--2nll"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/kimolsen/ai-sales-agent-test-applying-a-discount-policy-with-claude-in-observe-mode-1dl5",
       "https://dev.to/kimolsen/ai-sales-agent-test-applying-a-discount-policy-with-claude-in-observe-mode-1dl5"
     ],
@@ -3507,6 +3486,27 @@
     "keys": [
       "hn:51065358",
       "https://news.ycombinator.com/item?id=51065358"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/toolpotion/your-coding-agents-dont-ask-again-can-save-a-password-in-the-repo-2p0b",
+      "https://dev.to/toolpotion/your-coding-agents-dont-ask-again-can-save-a-password-in-the-repo-2p0b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/aitoolssimplified/claude-sonnet-56-is-free-by-default-a-prompt-structure-for-small-business-tasks-2a8b",
+      "https://dev.to/aitoolssimplified/claude-sonnet-56-is-free-by-default-a-prompt-structure-for-small-business-tasks-2a8b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rambozambo/my-ai-agent-sent-a-refund-months-later-the-customer-disputes-it-what-record-settles-it-3pg8",
+      "https://dev.to/rambozambo/my-ai-agent-sent-a-refund-months-later-the-customer-disputes-it-what-record-settles-it-3pg8"
     ],
     "alerted": false
   }
