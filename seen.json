@@ -1,83 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/988571",
-      "https://ozbargain.com.au/node/988571"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ebrahemhany/how-to-build-a-full-website-with-an-ai-assistant-from-your-phone-c58",
-      "https://dev.to/ebrahemhany/how-to-build-a-full-website-with-an-ai-assistant-from-your-phone-c58"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tunapayresearch/consent-becomes-a-budget-four-delegation-problems-even-a-flawless-ai-model-cannot-fix-52m8",
-      "https://dev.to/tunapayresearch/consent-becomes-a-budget-four-delegation-problems-even-a-flawless-ai-model-cannot-fix-52m8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sandi_rumput/my-bounty-agent-burned-706489-input-tokens-on-one-run-sentry-agent-tracing-showed-me-the-tool-was-4dgh",
-      "https://dev.to/sandi_rumput/my-bounty-agent-burned-706489-input-tokens-on-one-run-sentry-agent-tracing-showed-me-the-tool-was-4dgh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868",
-      "https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/qi9098/status/2133088583808659838",
-      "https://x.com/qi9098/status/2133088583808659838"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/walse/mistral-5-flash-vs-claude-haiku-55-untuk-agen-coding-1100",
-      "https://dev.to/walse/mistral-5-flash-vs-claude-haiku-55-untuk-agen-coding-1100"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-      "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lucas_ferreira/mistral-5-flash-vs-claude-haiku-55-para-agentes-de-programacao-5hab",
-      "https://dev.to/lucas_ferreira/mistral-5-flash-vs-claude-haiku-55-para-agentes-de-programacao-5hab"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rihpig/koding-eijeonteureul-wihan-mistral-5-flash-vs-claude-haiku-55-bigyo-5bea",
-      "https://dev.to/rihpig/koding-eijeonteureul-wihan-mistral-5-flash-vs-claude-haiku-55-bigyo-5bea"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8",
       "https://dev.to/hassann/mistral-5-flash-vs-claude-haiku-55-for-coding-agents-56j8"
     ],
@@ -3507,6 +3430,83 @@
     "keys": [
       "official:https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
       "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/free-ai-coding-tools?refill=monthly",
+      "https://aifree.dev/free-ai-coding-tools?refill=monthly"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://5blogsternation.com/best-ai-coding-assistant",
+      "https://5blogsternation.com/best-ai-coding-assistant"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=sKk657XboPo",
+      "https://youtube.com/watch?v=sKk657XboPo"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=8VyVHVJes5c",
+      "https://youtube.com/watch?v=8VyVHVJes5c"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://darrelwilson.com/ai-tool-deals-free-credits",
+      "https://darrelwilson.com/ai-tool-deals-free-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freebuff.com/blog/cheapest-way-to-use-ai-for-coding-and-free-vibe-coding-tools-2026",
+      "https://freebuff.com/blog/cheapest-way-to-use-ai-for-coding-and-free-vibe-coding-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/echakiri/proxmox-vs-vmware-after-broadcom-choose-the-operating-model-2o4e",
+      "https://dev.to/echakiri/proxmox-vs-vmware-after-broadcom-choose-the-operating-model-2o4e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kevin_menesesgonzlez/context7-mcp-vs-cli-in-claude-code-12-openai-sdk-upgrades-checked-on-the-real-sdk-2gp4",
+      "https://dev.to/kevin_menesesgonzlez/context7-mcp-vs-cli-in-claude-code-12-openai-sdk-upgrades-checked-on-the-real-sdk-2gp4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nova_jay/image-to-prompt-qa-five-real-cases-original-outputs-and-editorial-fixes-2pjg",
+      "https://dev.to/nova_jay/image-to-prompt-qa-five-real-cases-original-outputs-and-editorial-fixes-2pjg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51058513",
+      "https://github.com/sim-museum/serious-games-week"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/simon_sun/stop-fighting-three-different-api-protocols-for-claude-code-codex-and-cursor-plus-native-1c7b",
+      "https://dev.to/simon_sun/stop-fighting-three-different-api-protocols-for-claude-code-codex-and-cursor-plus-native-1c7b"
     ],
     "alerted": false
   }
