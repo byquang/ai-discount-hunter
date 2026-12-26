@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627",
-      "https://dev.to/sidegiants/mac-catalyst-got-our-ios-browser-running-on-the-mac-after-changing-three-files-and-mac-habits-took-2627"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3",
-      "https://dev.to/garv_seth/how-i-got-a-4b-model-to-drive-macos-apps-in-78-ms-fully-local-ii3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50945633",
-      "https://squarespace.com/forma"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594",
-      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-55-reranking-a-second-smarter-look-1594"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dikzma/gpt-63-astra-it-hears-audio-watches-video-and-works-for-a-day-3o3j",
-      "https://dev.to/dikzma/gpt-63-astra-it-hears-audio-watches-video-and-works-for-a-day-3o3j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-54-hybrid-search-and-rank-fusion-2801",
-      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-54-hybrid-search-and-rank-fusion-2801"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-53-keyword-search-and-bm25-3ic",
-      "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-53-keyword-search-and-bm25-3ic"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/988571",
       "https://ozbargain.com.au/node/988571"
     ],
@@ -3509,5 +3453,61 @@
       "https://openai.com/ads/holiday"
     ],
     "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/airekeblz/status/2136055069351276699",
+      "https://x.com/airekeblz/status/2136055069351276699"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/BJauhi/status/2135981920190370242",
+      "https://x.com/BJauhi/status/2135981920190370242"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/JackAIClub/status/2135930964362887431",
+      "https://x.com/JackAIClub/status/2135930964362887431"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/okapi_fukugyo/status/2136052909813256303",
+      "https://x.com/okapi_fukugyo/status/2136052909813256303"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/crazyox/status/2136037392314495095",
+      "https://x.com/crazyox/status/2136037392314495095"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/baibaikei/status/2135963204497125716",
+      "https://x.com/baibaikei/status/2135963204497125716"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51055504",
+      "https://humantimelineproject.pages.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+    ],
+    "alerted": false
   }
 ]
