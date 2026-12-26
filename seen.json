@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
-      "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.youtube.com/shorts/wRCTdvYpBMM",
-      "https://youtube.com/shorts/wRCTdvYpBMM"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://freebuff.com/blog/free-ai-coding-agents-with-no-billing-setup-or-credit-card-2026",
-      "https://freebuff.com/blog/free-ai-coding-agents-with-no-billing-setup-or-credit-card-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.powerfulai.tools/blog/best-ai-for-coding",
-      "https://powerfulai.tools/blog/best-ai-for-coding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.cryptopolitan.com/best-ai-coding-assistants-2026-compared",
-      "https://cryptopolitan.com/best-ai-coding-assistants-2026-compared"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yuyang_zhang_88/prompt-caching-is-a-prefix-match-not-a-discount-switch-57c2",
-      "https://dev.to/yuyang_zhang_88/prompt-caching-is-a-prefix-match-not-a-discount-switch-57c2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp",
       "https://dev.to/book0feli/mcp-server-to-check-payments-before-an-ai-agent-pays-kjp"
     ],
@@ -3507,6 +3465,48 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/990693",
       "https://ozbargain.com.au/node/990693"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/holytraction/pi-coding-agent-minimalist-cli-guide-and-remote-vps-setup-268b",
+      "https://dev.to/holytraction/pi-coding-agent-minimalist-cli-guide-and-remote-vps-setup-268b"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/startupcafe/show-dev-open-discussion-building-juristech-solutions-juristech-sentinel-9-legal-ai-modules-12e3",
+      "https://dev.to/startupcafe/show-dev-open-discussion-building-juristech-solutions-juristech-sentinel-9-legal-ai-modules-12e3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/technaom/5-ai-data-cleaning-tools-ranked-by-real-world-accuracy-3pdn",
+      "https://dev.to/technaom/5-ai-data-cleaning-tools-ranked-by-real-world-accuracy-3pdn"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51063362",
+      "https://icarus-ide.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hafidzdev/new-york-signs-data-center-law-36-mw-moratorium-through-2027-1m-per-mw-for-host-towns-38km",
+      "https://dev.to/hafidzdev/new-york-signs-data-center-law-36-mw-moratorium-through-2027-1m-per-mw-for-host-towns-38km"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51065358",
+      "https://news.ycombinator.com/item?id=51065358"
     ],
     "alerted": false
   }
