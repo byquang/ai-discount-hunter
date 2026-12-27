@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd",
-      "https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0",
-      "https://dev.to/stefanneculai/the-agentic-coding-ade-bubble-2jd0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/furkangozukara/runpod-vs-massed-compute-vs-simplepod-for-ai-compared-4jg7",
-      "https://dev.to/furkangozukara/runpod-vs-massed-compute-vs-simplepod-for-ai-compared-4jg7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/duobay/cellular-wi-fi-or-phone-tether-connectivity-for-a-voice-llm-device-4apc",
-      "https://dev.to/duobay/cellular-wi-fi-or-phone-tether-connectivity-for-a-voice-llm-device-4apc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/guiadeti/openai-lanca-gpt-live-12-com-video-ao-vivo-e-compartilhamento-de-tela-43fm",
-      "https://dev.to/guiadeti/openai-lanca-gpt-live-12-com-video-ao-vivo-e-compartilhamento-de-tela-43fm"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b",
-      "https://dev.to/jackson_def719af7dc64ef1f/muse-video-2-api-on-kerox-async-video-generation-with-polling-webhooks-c8b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
-      "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jay_offerku/designing-a-12-point-rubric-engine-for-product-manager-interview-portfolios-54bb",
-      "https://dev.to/jay_offerku/designing-a-12-point-rubric-engine-for-product-manager-interview-portfolios-54bb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ovulab/mistrals-new-model-reads-500k-tokens-for-56-cents-haiku-charges-275-1c75",
-      "https://dev.to/ovulab/mistrals-new-model-reads-500k-tokens-for-56-cents-haiku-charges-275-1c75"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gabrielanhaia/trimming-chat-history-is-a-business-rule-test-it-without-a-tokenizer-cb1",
-      "https://dev.to/gabrielanhaia/trimming-chat-history-is-a-business-rule-test-it-without-a-tokenizer-cb1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://www.ozbargain.com.au/node/988430",
       "https://ozbargain.com.au/node/988430"
     ],
@@ -3506,6 +3436,76 @@
     "keys": [
       "hn:51070800",
       "https://news.ycombinator.com/item?id=51070800"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.anakin.ai/blog/best-free-ai-tools-2026",
+      "https://anakin.ai/blog/best-free-ai-tools-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.ghzcreative.ai/blog/ai-coding-tools-free",
+      "https://ghzcreative.ai/blog/ai-coding-tools-free"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.getlykke.com/blog/free-ai-coding-tools-for-students",
+      "https://getlykke.com/blog/free-ai-coding-tools-for-students"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/bbt-id/langganan-claude-atau-api-key-di-osfoundry-berapa-biaya-masing-masing-e6a",
+      "https://dev.to/bbt-id/langganan-claude-atau-api-key-di-osfoundry-berapa-biaya-masing-masing-e6a"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pealar12/7-ways-your-support-agent-fails-in-production-a-synthetic-audit-walkthrough-n17",
+      "https://dev.to/pealar12/7-ways-your-support-agent-fails-in-production-a-synthetic-audit-walkthrough-n17"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51077121",
+      "https://notoriousbfg.com/the-cabin"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51076271",
+      "https://github.com/rebalhassan/hamnava"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51075877",
+      "https://prance.party/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/pandawm/how-home-and-furniture-brands-can-get-cited-by-ai-assistants-in-the-nordics-gj4",
+      "https://dev.to/pandawm/how-home-and-furniture-brands-can-get-cited-by-ai-assistants-in-the-nordics-gj4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/r7lab/6425-yc-startups-hn-hiring-podcast-host-emails-in-16s-zero-api-keys-pure-python-3-2kcp",
+      "https://dev.to/r7lab/6425-yc-startups-hn-hiring-podcast-host-emails-in-16s-zero-api-keys-pure-python-3-2kcp"
     ],
     "alerted": false
   }
