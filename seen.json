@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7",
-      "https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hisashispace/i-built-a-video-clipper-with-claude-code-heres-how-1gbp",
-      "https://dev.to/hisashispace/i-built-a-video-clipper-with-claude-code-heres-how-1gbp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alwyabdullah/my-recommender-got-stuck-on-the-same-5-items-a-little-randomness-fixed-most-of-it-47l0",
-      "https://dev.to/alwyabdullah/my-recommender-got-stuck-on-the-same-5-items-a-little-randomness-fixed-most-of-it-47l0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tooljet/self-host-tooljet-for-enterprise-applications-77i",
-      "https://dev.to/tooljet/self-host-tooljet-for-enterprise-applications-77i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://www.ozbargain.com.au/node/988172",
-      "https://ozbargain.com.au/node/988172"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kentaro_kamiya/claude-code-compact-vs-clear-vs-a-new-session-what-each-keeps-and-how-to-hand-off-7be",
-      "https://dev.to/kentaro_kamiya/claude-code-compact-vs-clear-vs-a-new-session-what-each-keeps-and-how-to-hand-off-7be"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/apificialcom/gala-is-the-name-6n3",
-      "https://dev.to/apificialcom/gala-is-the-name-6n3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/melissadissouza/from-figma-frames-to-production-ui-a-deterministic-engineering-guide-174p",
-      "https://dev.to/melissadissouza/from-figma-frames-to-production-ui-a-deterministic-engineering-guide-174p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h",
-      "https://dev.to/kaptraxyz/where-can-i-test-an-ai-agent-that-trades-and-pays-other-agents-our-on-chain-agent-arena-is-open-3h6h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shovelssignals/openai-charges-100month-for-skydive-and-wont-sell-it-in-europe-of-course-github-cloned-it-19i2",
-      "https://dev.to/shovelssignals/openai-charges-100month-for-skydive-and-wont-sell-it-in-europe-of-course-github-cloned-it-19i2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jonathan_ivy/pause-is-a-protocol-not-a-button-modeling-an-ai-run-in-react-1mdo",
-      "https://dev.to/jonathan_ivy/pause-is-a-protocol-not-a-button-modeling-an-ai-run-in-react-1mdo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/frankchu/95b-on-1-gpu-mistral-5-nanos-math-checked-3664",
-      "https://dev.to/frankchu/95b-on-1-gpu-mistral-5-nanos-math-checked-3664"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8",
       "https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8"
     ],
@@ -3506,6 +3422,90 @@
     "keys": [
       "official:https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
       "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier&stt=ovhcloud-ai-endpoints-free-tier&tts=sarvam-ai-free-api-credits",
+      "https://aifree.dev/offers?host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier&stt=ovhcloud-ai-endpoints-free-tier&tts=sarvam-ai-free-api-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=P43RGg_jhKY",
+      "https://youtube.com/watch?v=P43RGg_jhKY"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/es/free-ai-coding-tools",
+      "https://aifree.dev/es/free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/ai-for-health-insurance-brokers-what-to-automate-nji",
+      "https://dev.to/alichherawalla/ai-for-health-insurance-brokers-what-to-automate-nji"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/ai-for-commercial-insurance-brokers-what-to-automate-20jp",
+      "https://dev.to/alichherawalla/ai-for-commercial-insurance-brokers-what-to-automate-20jp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/can-insurance-brokers-use-claude-with-client-data-36fe",
+      "https://dev.to/alichherawalla/can-insurance-brokers-use-claude-with-client-data-36fe"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/the-best-ai-tools-for-insurance-brokers-2od2",
+      "https://dev.to/alichherawalla/the-best-ai-tools-for-insurance-brokers-2od2"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/ange_loisy_57577b96d5fa73/how-do-i-connect-samena-to-claude-19n",
+      "https://dev.to/ange_loisy_57577b96d5fa73/how-do-i-connect-samena-to-claude-19n"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/ai-for-insurance-brokers-what-a-small-agency-can-automate-4knb",
+      "https://dev.to/alichherawalla/ai-for-insurance-brokers-what-a-small-agency-can-automate-4knb"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/alichherawalla/ai-for-accounting-firms-what-a-small-firm-can-automate-227e",
+      "https://dev.to/alichherawalla/ai-for-accounting-firms-what-a-small-firm-can-automate-227e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51070240",
+      "https://unitysvc.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/perrylink/no-claude-licensing-in-practice-26-public-projects-and-15-owners-1me1",
+      "https://dev.to/perrylink/no-claude-licensing-in-practice-26-public-projects-and-15-owners-1me1"
     ],
     "alerted": false
   }
