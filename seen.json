@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8",
-      "https://dev.to/conorbronsdon/how-to-build-an-ai-system-when-you-have-no-customer-data-4kp8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50953720",
-      "https://sapphire-lang.org/playground"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://aifree.dev/offers?refill=monthly",
-      "https://aifree.dev/offers?refill=monthly"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.anakin.ai/blog/best-free-ai-tools-2026",
-      "https://anakin.ai/blog/best-free-ai-tools-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/gregory_candela/send-me-your-failing-javascript-test-4a7c",
-      "https://dev.to/gregory_candela/send-me-your-failing-javascript-test-4a7c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/best-ai-social-media-scraper-for-lead-generation-what-apify-actors-really-cost-per-1000-leads-37aj",
-      "https://dev.to/paullovelace/best-ai-social-media-scraper-for-lead-generation-what-apify-actors-really-cost-per-1000-leads-37aj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/paullovelace/paa-video-full-release-people-also-ask-questions-become-answer-videos-with-saved-avatars-and-376a",
-      "https://dev.to/paullovelace/paa-video-full-release-people-also-ask-questions-become-answer-videos-with-saved-avatars-and-376a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd",
       "https://dev.to/paullovelace/sidechime-finds-your-next-customers-in-social-conversations-25-free-credits-8-platforms-and-the-3gnd"
     ],
@@ -3506,6 +3457,55 @@
     "keys": [
       "community:https://dev.to/perrylink/no-claude-licensing-in-practice-26-public-projects-and-15-owners-1me1",
       "https://dev.to/perrylink/no-claude-licensing-in-practice-26-public-projects-and-15-owners-1me1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/CandaceJ47942/status/2136703063033602345",
+      "https://x.com/CandaceJ47942/status/2136703063033602345"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/omarvvvr/status/2136529911649349774",
+      "https://x.com/omarvvvr/status/2136529911649349774"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/qiuqiuqiu245/status/2136684681772851561",
+      "https://x.com/qiuqiuqiu245/status/2136684681772851561"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/AI_DVD6/status/2136587792507371609",
+      "https://x.com/AI_DVD6/status/2136587792507371609"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51075166",
+      "https://pinin.ai/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51072218",
+      "https://opensurgery.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51070800",
+      "https://news.ycombinator.com/item?id=51070800"
     ],
     "alerted": false
   }
