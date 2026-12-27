@@ -1,77 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/kimolsen/ai-sales-agent-test-applying-a-discount-policy-with-claude-in-observe-mode-1dl5",
-      "https://dev.to/kimolsen/ai-sales-agent-test-applying-a-discount-policy-with-claude-in-observe-mode-1dl5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/builditomi/build-anything-from-one-sentence-what-we-shipped-in-omi-build-21bb",
-      "https://dev.to/builditomi/build-anything-from-one-sentence-what-we-shipped-in-omi-build-21bb",
-      "https://build.builditomi.com/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/certpathways/gh-300-study-guide-2026-6-official-domains-weights-5-brutal-exam-traps-23bn",
-      "https://dev.to/certpathways/gh-300-study-guide-2026-6-official-domains-weights-5-brutal-exam-traps-23bn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/keashan_jayaweera_a2e23f4/how-to-create-an-infographic-video-in-minutes-using-zynthreel-31ep",
-      "https://dev.to/keashan_jayaweera_a2e23f4/how-to-create-an-infographic-video-in-minutes-using-zynthreel-31ep"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/anini_omega_en/turn-1-anime-portrait-into-a-38-expression-talking-ai-character-zero-login-interactive-demo--fg8",
-      "https://dev.to/anini_omega_en/turn-1-anime-portrait-into-a-38-expression-talking-ai-character-zero-login-interactive-demo--fg8"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/doan_idriz/claude-code-forgets-between-sessions-what-to-do-about-it-2nai",
-      "https://dev.to/doan_idriz/claude-code-forgets-between-sessions-what-to-do-about-it-2nai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/pastliiight_96/why-we-shipped-6-deterministic-pre-commit-gates-as-both-github-actions-and-a-zero-dependency-local-5010",
-      "https://dev.to/pastliiight_96/why-we-shipped-6-deterministic-pre-commit-gates-as-both-github-actions-and-a-zero-dependency-local-5010"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/anatadare/sawit-steel-building-a-3-mbt-battle-bot-that-went-470-10-in-broad-testing-2hk7",
-      "https://dev.to/anatadare/sawit-steel-building-a-3-mbt-battle-bot-that-went-470-10-in-broad-testing-2hk7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50949810",
-      "https://snewpapers.com/connect"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7",
       "https://dev.to/thedollarcraft/self-hosted-n8n-ollama-vps-cost-in-2026-real-ram-renewal-math-40b7"
     ],
@@ -3507,6 +3436,76 @@
     "keys": [
       "community:https://dev.to/rambozambo/my-ai-agent-sent-a-refund-months-later-the-customer-disputes-it-what-record-settles-it-3pg8",
       "https://dev.to/rambozambo/my-ai-agent-sent-a-refund-months-later-the-customer-disputes-it-what-record-settles-it-3pg8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/jojeangsaing/status/2136456417515299258",
+      "https://x.com/jojeangsaing/status/2136456417515299258"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/StarDomain_/status/2136431261153382504",
+      "https://x.com/StarDomain_/status/2136431261153382504"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/shimis_88/status/2136395525754941947",
+      "https://x.com/shimis_88/status/2136395525754941947"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/RwatitFahsa/status/2136323802917388593",
+      "https://x.com/RwatitFahsa/status/2136323802917388593"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/HadiATG666/status/2136292714975252924",
+      "https://x.com/HadiATG666/status/2136292714975252924"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/LanzhiAI/status/2136464614997021020",
+      "https://x.com/LanzhiAI/status/2136464614997021020"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/shenghouxuyao/status/2136310684757713212",
+      "https://x.com/shenghouxuyao/status/2136310684757713212"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:51068497",
+      "https://startscreen.gg/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51067972",
+      "https://promptdatabased.com/prompt-finder"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
     ],
     "alerted": false
   }
