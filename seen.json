@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5",
-      "https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/las-ia-recuerdan-tus-chats-pasados-dic-2026-m6e",
-      "https://dev.to/rankedbytask/las-ia-recuerdan-tus-chats-pasados-dic-2026-m6e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/do-ai-tools-remember-your-past-chats-memory-statements-for-11-tools-dec-2026-2he1",
-      "https://dev.to/rankedbytask/do-ai-tools-remember-your-past-chats-memory-statements-for-11-tools-dec-2026-2he1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aidata_broker/auditing-private-codebases-slack-and-support-tickets-before-licensing-to-ai-labs-with-runnable-380o",
-      "https://dev.to/aidata_broker/auditing-private-codebases-slack-and-support-tickets-before-licensing-to-ai-labs-with-runnable-380o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p",
-      "https://dev.to/aidata_broker/benchmarking-ai-training-data-costs-programmatically-querying-1791-sourced-rates-via-mcp-and-35p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "official:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
       "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot"
     ],
@@ -3506,6 +3464,48 @@
     "keys": [
       "official:https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
       "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51091520",
+      "https://kivwick.in/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51090170",
+      "https://windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51089748",
+      "https://github.com/elearningplugins/briansjobsearch-mcp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51086987",
+      "https://machstt.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51088408",
+      "https://marbler.corporateshill.com/welcome"
     ],
     "alerted": false
   }
