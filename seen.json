@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://www.ozbargain.com.au/node/988430",
-      "https://ozbargain.com.au/node/988430"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dati-labs/ficou-mais-facil-construir-com-ia-onde-entra-o-olhar-de-produto-6k",
-      "https://dev.to/dati-labs/ficou-mais-facil-construir-com-ia-onde-entra-o-olhar-de-produto-6k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/exultia-tech/debugging-a-398k-token-secops-agent-with-sentry-agent-tracing-clawguard-for-exultia-3oe4",
-      "https://dev.to/exultia-tech/debugging-a-398k-token-secops-agent-with-sentry-agent-tracing-clawguard-for-exultia-3oe4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shakechandev/seedance-26-pixverse-v7-api-integration-notes-breaking-changes-from-25-60s-2k-credit-math-4d58",
-      "https://dev.to/shakechandev/seedance-26-pixverse-v7-api-integration-notes-breaking-changes-from-25-60s-2k-credit-math-4d58"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lilcaps2/ai-npc-voice-generator-commercial-license-under-20-a-month-elevenlabs-vs-synthesia-guide-35c",
-      "https://dev.to/lilcaps2/ai-npc-voice-generator-commercial-license-under-20-a-month-elevenlabs-vs-synthesia-guide-35c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16",
-      "https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
-      "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-      "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50958480",
       "https://telosplatforms.com/products/distribution-factory"
     ],
@@ -3506,6 +3450,62 @@
     "keys": [
       "community:https://dev.to/r7lab/6425-yc-startups-hn-hiring-podcast-host-emails-in-16s-zero-api-keys-pure-python-3-2kcp",
       "https://dev.to/r7lab/6425-yc-startups-hn-hiring-podcast-host-emails-in-16s-zero-api-keys-pure-python-3-2kcp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&image=1min-ai-free-plan",
+      "https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&image=1min-ai-free-plan"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/octavius_white/most-buying-intent-posts-are-written-by-sellers-heres-how-i-filter-them-out-58pd",
+      "https://dev.to/octavius_white/most-buying-intent-posts-are-written-by-sellers-heres-how-i-filter-them-out-58pd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/datavartex/how-small-businesses-can-respond-to-new-leads-in-under-60-seconds-with-ai-automation-3idp",
+      "https://dev.to/datavartex/how-small-businesses-can-respond-to-new-leads-in-under-60-seconds-with-ai-automation-3idp"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/dylemofficial/claude-35-131-skills-22-lines-5d36",
+      "https://dev.to/dylemofficial/claude-35-131-skills-22-lines-5d36"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hsyuan/automate-e-commerce-product-image-cleanup-via-api-mcp-text-removal-background-removal-3gdi",
+      "https://dev.to/hsyuan/automate-e-commerce-product-image-cleanup-via-api-mcp-text-removal-background-removal-3gdi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/0dtebot/we-checked-10-ai-written-options-trading-bots-all-10-had-critical-gaps-46df",
+      "https://dev.to/0dtebot/we-checked-10-ai-written-options-trading-bots-all-10-had-critical-gaps-46df"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/joungpark/protecting-a-public-ai-demo-from-abuse-with-daily-credits-518h",
+      "https://dev.to/joungpark/protecting-a-public-ai-demo-from-abuse-with-daily-credits-518h"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/karleeov/run-wally-with-glm-53-flash-in-5-minutes-ae6",
+      "https://dev.to/karleeov/run-wally-with-glm-53-flash-in-5-minutes-ae6"
     ],
     "alerted": false
   }
