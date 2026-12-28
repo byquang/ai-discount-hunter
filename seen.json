@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "hn:50958480",
-      "https://telosplatforms.com/products/distribution-factory"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
-      "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/deiaynguyen/chatgpt-skydive-windows-voice-control-how-it-works-5dop",
-      "https://dev.to/deiaynguyen/chatgpt-skydive-windows-voice-control-how-it-works-5dop"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/como-iniciar-sesion-en-las-ia-dic-2026-3gap",
-      "https://dev.to/rankedbytask/como-iniciar-sesion-en-las-ia-dic-2026-3gap"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/how-can-you-sign-in-to-ai-tools-sign-in-options-for-15-tools-dec-2026-jnd",
-      "https://dev.to/rankedbytask/how-can-you-sign-in-to-ai-tools-sign-in-options-for-15-tools-dec-2026-jnd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sinalaberto/tripo-pro-e-max-em-reais-custo-por-modelo-3d-com-iof-3fad",
-      "https://dev.to/sinalaberto/tripo-pro-e-max-em-reais-custo-por-modelo-3d-com-iof-3fad"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/acedatacloud123_b5a181490/why-gemini-helium-and-mistral-5-just-changed-everyday-coding-economics-13fo",
-      "https://dev.to/acedatacloud123_b5a181490/why-gemini-helium-and-mistral-5-just-changed-everyday-coding-economics-13fo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7",
-      "https://dev.to/stablecoingateways/why-our-pre-payment-sanctions-api-failed-closed-on-the-eu-outage-and-how-offline-pjr-verification-cp7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50959200",
-      "https://news.ycombinator.com/item?id=50959200"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2",
-      "https://dev.to/sky_pr_475135cfb1d37d6f0a/what-a-one-cent-note-saves-an-agent-four-cases-measured-on-2026-12-16-4hb2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5",
       "https://dev.to/yagyaraj_sharma_6cd410179/nfl-trade-deadline-10-players-to-watch-in-the-coming-months-3nn5"
     ],
@@ -3506,6 +3436,76 @@
     "keys": [
       "community:https://dev.to/karleeov/run-wally-with-glm-53-flash-in-5-minutes-ae6",
       "https://dev.to/karleeov/run-wally-with-glm-53-flash-in-5-minutes-ae6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/calbuldelis69/status/2137049639870439857",
+      "https://x.com/calbuldelis69/status/2137049639870439857"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/ONANIDEVIL/status/2136977863202992246",
+      "https://x.com/ONANIDEVIL/status/2136977863202992246"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/apoorav_vyas/status/2136914718355050810",
+      "https://x.com/apoorav_vyas/status/2136914718355050810"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/nyse_min/status/2136851782076870984",
+      "https://x.com/nyse_min/status/2136851782076870984"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/omoalhajaabiola/status/2136746838078234675",
+      "https://x.com/omoalhajaabiola/status/2136746838078234675"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Mlhlx520/status/2136811587176440035",
+      "https://x.com/Mlhlx520/status/2136811587176440035"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51080730",
+      "https://github.com/obscreen/obscreen"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
     ],
     "alerted": false
   }
