@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "official:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://claw.mobile/tools?vs=replit-vs-vercel",
-      "https://claw.mobile/tools?vs=replit-vs-vercel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://www.designwithfocus.com/blog/jetbrains-ai-tools",
-      "https://designwithfocus.com/blog/jetbrains-ai-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/offhandapp/how-to-connect-meta-muse-to-chatgpt-dot-via-mcp-4e36",
-      "https://dev.to/offhandapp/how-to-connect-meta-muse-to-chatgpt-dot-via-mcp-4e36"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2",
-      "https://dev.to/rankedbytask/do-ai-tools-let-you-organize-chats-and-files-into-projects-dec-2026-52g2"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j",
-      "https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk",
       "https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk"
     ],
@@ -3506,6 +3464,48 @@
     "keys": [
       "hn:51088408",
       "https://marbler.corporateshill.com/welcome"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/GrokHackers/status/2137097026269741332",
+      "https://x.com/GrokHackers/status/2137097026269741332"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/lxfater/status/2137068463021572366",
+      "https://x.com/lxfater/status/2137068463021572366"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/xiaomovps/status/2137156399469867090",
+      "https://x.com/xiaomovps/status/2137156399469867090"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/gm365/status/2137065931021177082",
+      "https://x.com/gm365/status/2137065931021177082"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51095813",
+      "https://livefly.net/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51093337",
+      "https://henlang.github.io/Manual"
     ],
     "alerted": false
   }
