@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk",
-      "https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/luka_3f773b010e03a19a242a/cutting-sillytavern-lorebook-character-card-api-costs-by-90-with-openai-compatible-prompt-caching-2bab",
-      "https://dev.to/luka_3f773b010e03a19a242a/cutting-sillytavern-lorebook-character-card-api-costs-by-90-with-openai-compatible-prompt-caching-2bab"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
-      "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50960198",
-      "https://news.ycombinator.com/item?id=50960198"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-      "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/venturepitchonline/free-online-pitch-6-japanese-ai-biotech-saas-startups-at-venture-pitch-online-vol127-2n5k",
-      "https://dev.to/venturepitchonline/free-online-pitch-6-japanese-ai-biotech-saas-startups-at-venture-pitch-online-vol127-2n5k"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rel8ble/turning-a-whole-docs-site-into-llm-ready-markdown-for-rag-with-python-17-pages-in-27-seconds-no-2h28",
-      "https://dev.to/rel8ble/turning-a-whole-docs-site-into-llm-ready-markdown-for-rag-with-python-17-pages-in-27-seconds-no-2h28"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj",
       "https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj"
     ],
@@ -3506,6 +3457,55 @@
     "keys": [
       "hn:51093337",
       "https://henlang.github.io/Manual"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/koltregaskes/status/2137549396351029333",
+      "https://x.com/koltregaskes/status/2137549396351029333"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Dhruvkumar16797/status/2137370528247861464",
+      "https://x.com/Dhruvkumar16797/status/2137370528247861464"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/Dhruvkumar16797/status/2137370528247861464/photo/1",
+      "https://x.com/Dhruvkumar16797/status/2137370528247861464/photo/1"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/zhaxinX/status/2137357528593830273",
+      "https://x.com/zhaxinX/status/2137357528593830273"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Lukamvpme/status/2137314795246223823",
+      "https://x.com/Lukamvpme/status/2137314795246223823"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:51099805",
+      "https://japanailist.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51098909",
+      "https://news.ycombinator.com/item?id=51098909"
     ],
     "alerted": false
   }
