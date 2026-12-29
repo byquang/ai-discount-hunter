@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj",
-      "https://dev.to/racestreetsystems/what-an-ai-receptionist-for-an-hvac-company-costs-2dlj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jarbirdrouterops/cutting-cline-roo-code-claude-opus-55-bills-with-a-1-line-base-url-swap-live-spreads-1f3e",
-      "https://dev.to/jarbirdrouterops/cutting-cline-roo-code-claude-opus-55-bills-with-a-1-line-base-url-swap-live-spreads-1f3e"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848",
-      "https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "official:https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
-      "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j",
-      "https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/navedaicreate/claude-code-pricing-simplified-start-small-upgrade-when-limits-bite-1m12",
-      "https://dev.to/navedaicreate/claude-code-pricing-simplified-start-small-upgrade-when-limits-bite-1m12"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/learningtech_xm_fe5358192/turning-a-prompt-into-speech-music-and-sound-effects-with-seed-audio-41c0",
-      "https://dev.to/learningtech_xm_fe5358192/turning-a-prompt-into-speech-music-and-sound-effects-with-seed-audio-41c0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/suberisdiash/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-3ikc",
-      "https://dev.to/suberisdiash/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-3ikc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hunzilanisar/the-repetitive-work-ai-should-be-doing-for-small-businesses-1l66",
-      "https://dev.to/hunzilanisar/the-repetitive-work-ai-should-be-doing-for-small-businesses-1l66"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/solobiztools/four-rules-and-twelve-workflows-as-javascript-a-done-spec-prompt-builder-a-meeting-notes-parser-552i",
-      "https://dev.to/solobiztools/four-rules-and-twelve-workflows-as-javascript-a-done-spec-prompt-builder-a-meeting-notes-parser-552i"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/code_2/why-rust-is-the-heartbeat-of-any-developer-who-wants-to-win-in-the-ai-era-2027-3f9l",
-      "https://dev.to/code_2/why-rust-is-the-heartbeat-of-any-developer-who-wants-to-win-in-the-ai-era-2027-3f9l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50961785",
-      "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb",
       "https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb"
     ],
@@ -3506,6 +3422,90 @@
     "keys": [
       "hn:51098909",
       "https://news.ycombinator.com/item?id=51098909"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/free-ai-coding-tools?refill=once",
+      "https://aifree.dev/free-ai-coding-tools?refill=once"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://github.com/Kashan-2912/awesome-free-ai-credits",
+      "https://github.com/Kashan-2912/awesome-free-ai-credits"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://freeaiforthat.com/tools/tooljet",
+      "https://freeaiforthat.com/tools/tooljet"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/rimsha_kanwal/day-5090-swap-the-answer-order-and-a-2023-chatgpt-judge-changes-425-of-its-verdicts-4fo8",
+      "https://dev.to/rimsha_kanwal/day-5090-swap-the-answer-order-and-a-2023-chatgpt-judge-changes-425-of-its-verdicts-4fo8"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51107279",
+      "https://tiltedpint.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/fares_mekni_9ffc54f9f459f/rag-in-nodejs-with-no-api-key-using-free-local-models-ollama-typescript-bhm",
+      "https://dev.to/fares_mekni_9ffc54f9f459f/rag-in-nodejs-with-no-api-key-using-free-local-models-ollama-typescript-bhm"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/deepak_alonode/zapier-chatbots-alternatives-for-agencies-in-2027-what-to-check-before-migrating-46kg",
+      "https://dev.to/deepak_alonode/zapier-chatbots-alternatives-for-agencies-in-2027-what-to-check-before-migrating-46kg"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/tayier-ai/claude-opus-56-vs-gpt-63-astra-i-tested-11-ai-models-on-real-invoices-same-score-54x-cheaper-25in",
+      "https://dev.to/tayier-ai/claude-opus-56-vs-gpt-63-astra-i-tested-11-ai-models-on-real-invoices-same-score-54x-cheaper-25in"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51107192",
+      "https://github.com/matmanna/dactyl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51106691",
+      "https://app.uxwoz.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51105481",
+      "https://news.ycombinator.com/item?id=51105481"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51104753",
+      "https://github.com/polis-sites/polis"
     ],
     "alerted": false
   }
