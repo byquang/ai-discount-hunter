@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb",
-      "https://dev.to/muhammad_rauf_94e46dca55a/four-continents-hit-in-one-month-what-the-december-2026-ai-cyberattack-wave-demands-from-40eb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/techfindstodayhq/mistral-5-nano-and-flash-what-total-and-active-parameters-mean-for-self-hosting-1pg6",
-      "https://dev.to/techfindstodayhq/mistral-5-nano-and-flash-what-total-and-active-parameters-mean-for-self-hosting-1pg6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/techfindstodayhq/from-prompt-to-iphone-and-android-a-practical-first-test-of-lovable-native-apps-5d4j",
-      "https://dev.to/techfindstodayhq/from-prompt-to-iphone-and-android-a-practical-first-test-of-lovable-native-apps-5d4j"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/quady3d-ai/wiring-an-ai-coding-agent-to-3d-generation-mcp-tools-plus-a-workflow-skill-34g6",
-      "https://dev.to/quady3d-ai/wiring-an-ai-coding-agent-to-3d-generation-mcp-tools-plus-a-workflow-skill-34g6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitrainingjobs/querying-5505-live-ai-training-rl-environment-roles-from-claude-or-cursor-zero-auth-mcp-v19--4a3c",
-      "https://dev.to/aitrainingjobs/querying-5505-live-ai-training-rl-environment-roles-from-claude-or-cursor-zero-auth-mcp-v19--4a3c"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/beagle_siruta_347dac03519/bytedance-seedance-26-26-flash-api-real-pricing-breakdown-breaking-changes-vs-25-and-2b1p",
-      "https://dev.to/beagle_siruta_347dac03519/bytedance-seedance-26-26-flash-api-real-pricing-breakdown-breaking-changes-vs-25-and-2b1p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dorianaluminaria/53000-lines-built-with-ai-only-two-bug-fixes-12m6",
-      "https://dev.to/dorianaluminaria/53000-lines-built-with-ai-only-two-bug-fixes-12m6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/stepinto/britain-plans-to-regulate-a-30-line-chatbot-but-not-its-model-4knl",
-      "https://dev.to/stepinto/britain-plans-to-regulate-a-30-line-chatbot-but-not-its-model-4knl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alkeke45cpu/hashing-csvyaml-conversion-and-iban-validation-for-agents-0001-per-call-in-usdc-x402-no-api-5agd",
-      "https://dev.to/alkeke45cpu/hashing-csvyaml-conversion-and-iban-validation-for-agents-0001-per-call-in-usdc-x402-no-api-5agd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rajatdudeja64cpu/i-built-a-7-agent-ai-marketing-saas-at-0mo-infra-cost-with-hard-google-ads-spend-caps-2lmf",
-      "https://dev.to/rajatdudeja64cpu/i-built-a-7-agent-ai-marketing-saas-at-0mo-infra-cost-with-hard-google-ads-spend-caps-2lmf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/aditi_gupta_8d81622a592aa/mistral-5-nano-and-flash-api-settings-costs-and-gotchas-4jh6",
       "https://dev.to/aditi_gupta_8d81622a592aa/mistral-5-nano-and-flash-api-settings-costs-and-gotchas-4jh6"
     ],
@@ -3506,6 +3436,78 @@
     "keys": [
       "hn:51104753",
       "https://github.com/polis-sites/polis"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/usamaqadri/agent-reach-free-mit-let-your-ai-agent-read-x-reddit-and-youtube-login-catch-1b13",
+      "https://dev.to/usamaqadri/agent-reach-free-mit-let-your-ai-agent-read-x-reddit-and-youtube-login-catch-1b13"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51110923",
+      "https://news.ycombinator.com/item?id=51110923"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51102621",
+      "https://homemade.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51101819",
+      "https://github.com/akshitsrivastava04/neurolens"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/990968",
+      "https://ozbargain.com.au/node/990968",
+      "https://developers.openai.com/api/docs/guides/chatgpt-api-credits"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/990936",
+      "https://ozbargain.com.au/node/990936",
+      "https://learning.sap.com/joule-studio-certification"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "official:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/odd_background_328/a-model-cost-row-missing-from-your-charge-filter-check-the-axis-14ko",
+      "https://dev.to/odd_background_328/a-model-cost-row-missing-from-your-charge-filter-check-the-axis-14ko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51105902",
+      "https://github.com/moglearn/pronunciada"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51105807",
+      "https://play.gamingcouch.com/"
     ],
     "alerted": false
   }
