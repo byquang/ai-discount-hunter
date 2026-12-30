@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/aditi_gupta_8d81622a592aa/mistral-5-nano-and-flash-api-settings-costs-and-gotchas-4jh6",
-      "https://dev.to/aditi_gupta_8d81622a592aa/mistral-5-nano-and-flash-api-settings-costs-and-gotchas-4jh6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/subbunomula/how-i-stopped-ai-coding-agents-from-silently-dropping-auth-guards-tree-sitter-sarif-58m3",
-      "https://dev.to/subbunomula/how-i-stopped-ai-coding-agents-from-silently-dropping-auth-guards-tree-sitter-sarif-58m3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shweta22hub/i-got-a-local-llama-32-model-to-leak-its-system-prompt-heres-what-worked-1pa1",
-      "https://dev.to/shweta22hub/i-got-a-local-llama-32-model-to-leak-its-system-prompt-heres-what-worked-1pa1"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/nlqueries/how-to-compare-nl2sql-tools-by-setup-extensibility-and-maintenance-1dd3",
       "https://dev.to/nlqueries/how-to-compare-nl2sql-tools-by-setup-extensibility-and-maintenance-1dd3"
     ],
@@ -3508,6 +3487,27 @@
     "keys": [
       "hn:51105807",
       "https://play.gamingcouch.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vanigamiqcoder/the-agent-benchmark-is-a-test-of-your-network-boundary-not-your-model-24fl",
+      "https://dev.to/vanigamiqcoder/the-agent-benchmark-is-a-test-of-your-network-boundary-not-your-model-24fl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vibefriends/oh-my-pi-omp-v1990-guide-multi-model-routing-prewalk-cost-control-media-migration-295j",
+      "https://dev.to/vibefriends/oh-my-pi-omp-v1990-guide-multi-model-routing-prewalk-cost-control-media-migration-295j"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/vanigamiqcoder/the-data-vendors-are-all-saying-the-same-thing-now-ncp",
+      "https://dev.to/vanigamiqcoder/the-data-vendors-are-all-saying-the-same-thing-now-ncp"
     ],
     "alerted": false
   }
