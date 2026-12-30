@@ -1,55 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rabayid/december-2026-llm-api-price-report-two-promotions-ended-and-what-they-cost-55ka",
-      "https://dev.to/rabayid/december-2026-llm-api-price-report-two-promotions-ended-and-what-they-cost-55ka"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/hamza_abid_c2f50f67ddeed5/treat-ai-prompts-like-testable-specifications-a-6-point-review-25j7",
-      "https://dev.to/hamza_abid_c2f50f67ddeed5/treat-ai-prompts-like-testable-specifications-a-6-point-review-25j7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o",
-      "https://dev.to/shubhampalriwala/what-llm-as-a-judge-costs-in-production-and-how-to-cut-it-2j2o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/naengsustudio/how-i-organized-my-entire-2027-workflow-5-free-ai-prompts-10kd",
-      "https://dev.to/naengsustudio/how-i-organized-my-entire-2027-workflow-5-free-ai-prompts-10kd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/alpstar/get-notified-when-claude-code-finishes-on-your-mac-2291",
-      "https://dev.to/alpstar/get-notified-when-claude-code-finishes-on-your-mac-2291"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xy_j_8f5ba2d1c734383b5ad7/muse-invite-codes-b8wbbi-15jans-1-billion-tokens-for-both-sides-dec-2026-3j88",
-      "https://dev.to/xy_j_8f5ba2d1c734383b5ad7/muse-invite-codes-b8wbbi-15jans-1-billion-tokens-for-both-sides-dec-2026-3j88"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolssimplified/i-stopped-trusting-ai-answers-at-face-value-heres-my-2-minute-verification-routine-5ejc",
-      "https://dev.to/aitoolssimplified/i-stopped-trusting-ai-answers-at-face-value-heres-my-2-minute-verification-routine-5ejc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc",
       "https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc"
     ],
@@ -3509,6 +3460,55 @@
     "keys": [
       "community:https://dev.to/kensaurus/my-ai-reviewer-rejects-a-lot-of-fixes-i-checked-20-of-the-rejections-and-6-were-wrong-m70",
       "https://dev.to/kensaurus/my-ai-reviewer-rejects-a-lot-of-fixes-i-checked-20-of-the-rejections-and-6-were-wrong-m70"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/calbuldelis69/status/2137889064296603777",
+      "https://x.com/calbuldelis69/status/2137889064296603777"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@aifree.dev",
+      "https://threads.com/@aifree.dev"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51119781",
+      "https://kylekukshtel.com/weight-space-programming-pixel-art-krea2-grid-alignment"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51121691",
+      "https://hn-readings.pages.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51119965",
+      "https://github.com/basecommit/partingclouds"
     ],
     "alerted": false
   }
