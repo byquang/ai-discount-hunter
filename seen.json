@@ -1,90 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl",
-      "https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dsg319/chatgpt-live-video-what-it-does-and-how-to-use-it-safely-223l",
-      "https://dev.to/dsg319/chatgpt-live-video-what-it-does-and-how-to-use-it-safely-223l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/amir_ali/before-you-index-a-pdf-extract-and-clean-its-text-42fj",
-      "https://dev.to/amir_ali/before-you-index-a-pdf-extract-and-clean-its-text-42fj"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/haroonch_rashid_72f1d7e31/codetovideo-free-guide-turn-your-web-app-into-a-demo-video-with-a-local-ai-in-2027-1307",
-      "https://dev.to/haroonch_rashid_72f1d7e31/codetovideo-free-guide-turn-your-web-app-into-a-demo-video-with-a-local-ai-in-2027-1307"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50965904",
-      "https://aurumapp.org/payday-calculator"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rambozambo/a-million-visitors-in-30-days-and-they-came-to-verify-first-2316",
-      "https://dev.to/rambozambo/a-million-visitors-in-30-days-and-they-came-to-verify-first-2316"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl",
-      "https://dev.to/tej_pandya_a973bc2256ba93/self-host-or-pay-for-hosting-a-small-break-even-check-for-open-source-tools-4hpl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/GateTiou/status/2133704045802008615",
-      "https://x.com/GateTiou/status/2133704045802008615"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/qi9098/status/2133803810099466629",
-      "https://x.com/qi9098/status/2133803810099466629"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50966447",
-      "https://myenhancer.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50966836",
-      "https://github.com/pieria-art/Pieria"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://resourify.com/topics/ai-coding-agents",
-      "https://resourify.com/topics/ai-coding-agents"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "open-web:https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier",
       "https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier"
     ],
@@ -3509,6 +3425,90 @@
     "keys": [
       "hn:51129586",
       "https://taiko.weichart.de/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/free-ai-coding-tools?refill=daily",
+      "https://aifree.dev/free-ai-coding-tools?refill=daily"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://tokenthrift.io/deals",
+      "https://tokenthrift.io/deals"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://darrelwilson.com/free-shit",
+      "https://darrelwilson.com/free-shit"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shawnsameul/ai-powered-churn-prediction-and-retention-workflows-for-saas-3a9d",
+      "https://dev.to/shawnsameul/ai-powered-churn-prediction-and-retention-workflows-for-saas-3a9d"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio",
+      "https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/hafidzdev/claude-codes-creator-hasnt-read-every-code-change-in-a-while-review-is-moving-up-a-level-1iha",
+      "https://dev.to/hafidzdev/claude-codes-creator-hasnt-read-every-code-change-in-a-while-review-is-moving-up-a-level-1iha"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/toastervip/i-built-relaydesk-so-quebec-businesses-dont-lose-french-leads-at-1140pm-25of",
+      "https://dev.to/toastervip/i-built-relaydesk-so-quebec-businesses-dont-lose-french-leads-at-1140pm-25of"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/reddy_guuduru/are-you-free-on-14-february-is-not-a-booking-1lbj",
+      "https://dev.to/reddy_guuduru/are-you-free-on-14-february-is-not-a-booking-1lbj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51137049",
+      "https://p2chat.michaelwflaherty.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51136936",
+      "https://github.com/fritzpaz/agent-web-ranker"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51136144",
+      "https://novag3.com/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/990932",
+      "https://ozbargain.com.au/node/990932"
     ],
     "alerted": false
   }
