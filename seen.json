@@ -1,20 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78",
-      "https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o",
-      "https://dev.to/saiteja_basika/why-i-keep-completed-promises-in-hindsight-d2o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl",
       "https://dev.to/malik_chohra/why-your-product-needs-an-mcp-server-3cpl"
     ],
@@ -3509,6 +3495,20 @@
     "keys": [
       "hn:51127682",
       "https://news.ycombinator.com/item?id=51127682"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51131999",
+      "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51129586",
+      "https://taiko.weichart.de/"
     ],
     "alerted": false
   }
