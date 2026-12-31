@@ -1,48 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg",
-      "https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4",
-      "https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/yousif_alias_c623bba6573f/ai-first-buyers-pick-on-price-far-less-clutch-survey-finds-1o87",
-      "https://dev.to/yousif_alias_c623bba6573f/ai-first-buyers-pick-on-price-far-less-clutch-survey-finds-1o87"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/titanguard132/venice-ai-vs-openrouter-together-ai-2026-2027-zero-data-retention-api-pricing-uncensored-3fgn",
-      "https://dev.to/titanguard132/venice-ai-vs-openrouter-together-ai-2026-2027-zero-data-retention-api-pricing-uncensored-3fgn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/titanguard132/connect-the-official-venice-ai-mcp-server-veniceaimcp-server-to-claude-desktop-cursor-cline-4chl",
-      "https://dev.to/titanguard132/connect-the-official-venice-ai-mcp-server-veniceaimcp-server-to-claude-desktop-cursor-cline-4chl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/xodiaai/how-to-build-a-website-with-claude-over-mcp-382m",
-      "https://dev.to/xodiaai/how-to-build-a-website-with-claude-over-mcp-382m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78",
       "https://dev.to/claudecraftai/gemini-helium-deep-dive-googles-ultra-fast-replacement-for-gemini-hydrogen-explained-4p78"
     ],
@@ -3509,6 +3467,48 @@
     "keys": [
       "hn:51124486",
       "https://news.ycombinator.com/item?id=51124486"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/LycorisX666/status/2138189855972597908",
+      "https://x.com/LycorisX666/status/2138189855972597908"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/QQTeng/status/2138059355220308237",
+      "https://x.com/QQTeng/status/2138059355220308237"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/QQTeng/status/2137821275502649374",
+      "https://x.com/QQTeng/status/2137821275502649374"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/GateTiou/status/2138054002746986981",
+      "https://x.com/GateTiou/status/2138054002746986981"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51127682",
+      "https://news.ycombinator.com/item?id=51127682"
     ],
     "alerted": false
   }
