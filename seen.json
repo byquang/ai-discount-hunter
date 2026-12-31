@@ -1,69 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc",
-      "https://dev.to/anas_kanafani/transparent-and-explainable-ai-recommendation-engines-1hlc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b",
-      "https://dev.to/ah_b/planning-a-2-minute-ai-video-for-the-flovaai-x-happywan-contest-rules-and-credit-checklist-291b"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ganesh_sivakumar_359edfcd/more-ai-generated-ads-do-not-mean-more-evidence-1ikl",
-      "https://dev.to/ganesh_sivakumar_359edfcd/more-ai-generated-ads-do-not-mean-more-evidence-1ikl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/que-ia-publican-un-descuento-anual-dic-2026-104a",
-      "https://dev.to/rankedbytask/que-ia-publican-un-descuento-anual-dic-2026-104a"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ilhamzjr/hackathon-scout-for-openclaw-a-0-weekly-digest-that-finds-hackathons-you-can-actually-enter-286m",
-      "https://dev.to/ilhamzjr/hackathon-scout-for-openclaw-a-0-weekly-digest-that-finds-hackathons-you-can-actually-enter-286m"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/wlsdks/i-let-coding-agents-talk-to-each-other-directly-it-worked-and-it-was-expensive-2a41",
-      "https://dev.to/wlsdks/i-let-coding-agents-talk-to-each-other-directly-it-worked-and-it-was-expensive-2a41"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rankedbytask/which-ai-tools-publish-an-annual-discount-dec-2026-1973",
-      "https://dev.to/rankedbytask/which-ai-tools-publish-an-annual-discount-dec-2026-1973"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ronnie_hey/byok-bring-your-own-api-key-vs-flat-rate-ai-apps-do-you-actually-use-byok-tools-or-is-pasting-cb0",
-      "https://dev.to/ronnie_hey/byok-bring-your-own-api-key-vs-flat-rate-ai-apps-do-you-actually-use-byok-tools-or-is-pasting-cb0"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zhuanxyz/free-credits-are-easy-trust-is-the-signup-page-143",
-      "https://dev.to/zhuanxyz/free-credits-are-easy-trust-is-the-signup-page-143"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg",
       "https://dev.to/rankedbytask/which-ai-tools-publish-a-developer-api-dec-2026-5egg"
     ],
@@ -3509,6 +3446,69 @@
     "keys": [
       "hn:51119965",
       "https://github.com/basecommit/partingclouds"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Xuyus28/status/2137838282243240441",
+      "https://x.com/Xuyus28/status/2137838282243240441"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Xiaoyits/status/2137816921269784763",
+      "https://x.com/Xiaoyits/status/2137816921269784763"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/MarshalXuan/status/2137790467018215719",
+      "https://x.com/MarshalXuan/status/2137790467018215719"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/gdrpaul/status/2137760733291032900",
+      "https://x.com/gdrpaul/status/2137760733291032900"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/AYi_AInotes/status/2137728489461776715",
+      "https://x.com/AYi_AInotes/status/2137728489461776715"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/DhhhdmPk-Pb/claude-pro-berapa-sih-claude-pro-is-month-or-year-you-get-way-more-usage-than",
+      "https://threads.com/@meta.ai/post/DhhhdmPk-Pb/claude-pro-berapa-sih-claude-pro-is-month-or-year-you-get-way-more-usage-than"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51126490",
+      "https://retrotechcollector.app/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51124778",
+      "https://loccomp.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51124486",
+      "https://news.ycombinator.com/item?id=51124486"
     ],
     "alerted": false
   }
