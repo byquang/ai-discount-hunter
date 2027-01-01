@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "open-web:https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier",
-      "https://aifree.dev/offers?gpu=kaggle-free-gpu-tpu&host=cloudflare-workers-free-plan&llm=ovhcloud-ai-endpoints-free-tier"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "open-web:https://ribbonpost.com/free/developer-tools",
-      "https://ribbonpost.com/free/developer-tools"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rick-orphen/what-a-green-build-cant-tell-your-coding-agent-1oel",
-      "https://dev.to/rick-orphen/what-a-green-build-cant-tell-your-coding-agent-1oel"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/koansak/how-to-make-claude-code-and-codex-review-each-others-code-5gf4",
-      "https://dev.to/koansak/how-to-make-claude-code-and-codex-review-each-others-code-5gf4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/im_ad/hugging-face-for-normal-developers-what-it-is-and-how-i-plug-it-into-projects-1ohf",
-      "https://dev.to/im_ad/hugging-face-for-normal-developers-what-it-is-and-how-i-plug-it-into-projects-1ohf"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/furkangozukara/how-to-train-a-lora-on-a-low-vram-gpu-6-gb-and-8-gb-13g5",
-      "https://dev.to/furkangozukara/how-to-train-a-lora-on-a-low-vram-gpu-6-gb-and-8-gb-13g5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/voice_developer/how-to-optimize-voice-ai-costs-in-production-5am3",
-      "https://dev.to/voice_developer/how-to-optimize-voice-ai-costs-in-production-5am3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jahnavi_konanki/feedback-iq-building-a-user-feedback-synthesizer-with-long-term-agent-memory-3bfk",
-      "https://dev.to/jahnavi_konanki/feedback-iq-building-a-user-feedback-synthesizer-with-long-term-agent-memory-3bfk"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50967906",
-      "https://pebblestonecms.com/"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50968353",
-      "https://news.ycombinator.com/item?id=50968353"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "hn:50968272",
       "https://github.com/Flux159/nebula"
     ],
@@ -3509,6 +3439,76 @@
     "keys": [
       "community:https://www.ozbargain.com.au/node/990932",
       "https://ozbargain.com.au/node/990932"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/lis1091fu/status/2138248283571335300",
+      "https://x.com/lis1091fu/status/2138248283571335300"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Dlife2026/status/2138217281712763022",
+      "https://x.com/Dlife2026/status/2138217281712763022"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/cxjwin/status/2138182960746827805",
+      "https://x.com/cxjwin/status/2138182960746827805"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/LycorisX666/status/2138158840113758641",
+      "https://x.com/LycorisX666/status/2138158840113758641"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://www.threads.com/@meta.ai/post/Dhjxfl8j_4q/yang-di-screenshot-itu-bukan-promo-gratis-sebulan-resmi-claude-pro-emang-gak",
+      "https://threads.com/@meta.ai/post/Dhjxfl8j_4q/yang-di-screenshot-itu-bukan-promo-gratis-sebulan-resmi-claude-pro-emang-gak"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "https://youtube.com/watch?v=ec9bL6xDotI"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51140704",
+      "https://news.ycombinator.com/item?id=51140704"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51139868",
+      "https://physionlabs.ai/nexcloud/icml"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "official:https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51140488",
+      "https://news.ycombinator.com/item?id=51140488"
     ],
     "alerted": false
   }
