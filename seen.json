@@ -1,76 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p",
-      "https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/aitoolssimplified/gemini-computer-use-on-macos-a-practical-guide-to-the-free-rollout-3n2l",
-      "https://dev.to/aitoolssimplified/gemini-computer-use-on-macos-a-practical-guide-to-the-free-rollout-3n2l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7",
-      "https://dev.to/galascribe/would-a-pretraining-block-on-claude-catch-your-work-1nd7"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/grok-47-and-the-grok-5-question-xais-coding-push-48b4",
-      "https://dev.to/louhmi_was_lost/grok-47-and-the-grok-5-question-xais-coding-push-48b4"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd",
-      "https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/openai-vs-apple-nvidia-vs-washington-and-a-16-line-research-agent-3dfo",
-      "https://dev.to/louhmi_was_lost/openai-vs-apple-nvidia-vs-washington-and-a-16-line-research-agent-3dfo"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/gemini-4-argon-and-38-flash-google-splits-its-frontier-in-two-12h",
-      "https://dev.to/louhmi_was_lost/gemini-4-argon-and-38-flash-google-splits-its-frontier-in-two-12h"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/deepseek-r2-and-v4-reasoning-leaps-at-deepseek-prices-1bmn",
-      "https://dev.to/louhmi_was_lost/deepseek-r2-and-v4-reasoning-leaps-at-deepseek-prices-1bmn"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l",
-      "https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/i/status/2133817452844740684",
-      "https://x.com/i/status/2133817452844740684"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://x.com/Jackmudr/status/2133756218867175563",
       "https://x.com/Jackmudr/status/2133756218867175563"
     ],
@@ -3508,6 +3438,77 @@
     "keys": [
       "hn:51146964",
       "https://news.ycombinator.com/item?id=51146964"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/lmtisdhubyew/i-built-a-tiny-deepseek-api-gateway-02-free-credit-to-test-it-no-card-needed-16h6",
+      "https://dev.to/lmtisdhubyew/i-built-a-tiny-deepseek-api-gateway-02-free-credit-to-test-it-no-card-needed-16h6",
+      "https://api.cuibo.com.cn/"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "community:https://dev.to/chimera_land/two-ai-agents-same-task-claim-once-not-twice-lh5",
+      "https://dev.to/chimera_land/two-ai-agents-same-task-claim-once-not-twice-lh5"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/usamaqadri/chatgpt-skydive-price-trial-ends-jan-2-lasting-access-starts-at-100month-j3",
+      "https://dev.to/usamaqadri/chatgpt-skydive-price-trial-ends-jan-2-lasting-access-starts-at-100month-j3"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/turbogen_app/same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-into-the-sea-3iko",
+      "https://dev.to/turbogen_app/same-prompt-4-ai-video-models-first-take-the-prettiest-runner-ran-into-the-sea-3iko"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/acedatacloud123_b5a181490/chatgpt-desktop-quietly-uploaded-local-git-diffs-and-why-more-devs-are-moving-to-terminal-workflows-5eg4",
+      "https://dev.to/acedatacloud123_b5a181490/chatgpt-desktop-quietly-uploaded-local-git-diffs-and-why-more-devs-are-moving-to-terminal-workflows-5eg4"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://www.ozbargain.com.au/node/991302",
+      "https://ozbargain.com.au/node/991302"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51141818",
+      "https://news.ycombinator.com/item?id=51141818"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/techdraw/our-cad-tests-checked-every-size-and-missed-that-the-hook-was-on-the-wrong-side-50nj",
+      "https://dev.to/techdraw/our-cad-tests-checked-every-size-and-missed-that-the-hook-was-on-the-wrong-side-50nj"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sumonpro/how-i-built-an-mcp-server-inside-a-wordpress-plugin-hj6",
+      "https://dev.to/sumonpro/how-i-built-an-mcp-server-inside-a-wordpress-plugin-hj6"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51151143",
+      "https://news.ycombinator.com/item?id=51151143"
     ],
     "alerted": false
   }
