@@ -1,62 +1,6 @@
 [
   {
     "keys": [
-      "community:https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce",
-      "https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/interiorfieldnotes/the-last-mile-is-made-of-credentials-37j3",
-      "https://dev.to/interiorfieldnotes/the-last-mile-is-made-of-credentials-37j3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc",
-      "https://dev.to/virtualinterviewai/how-to-practice-a-b1b2-or-h-1b-visa-interview-with-ai-before-your-consulate-appointment-2026-4hpc"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/ooyu_a97cfac41c3/how-solo-devs-quietly-drifted-to-250mo-in-ai-subscriptions-and-the-42mo-byok-reset-4ola",
-      "https://dev.to/ooyu_a97cfac41c3/how-solo-devs-quietly-drifted-to-250mo-in-ai-subscriptions-and-the-42mo-byok-reset-4ola"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/lilcaps2/runpod-pod-vs-digitalocean-l40s-droplet-break-even-calculator-elevenlabs-vs-synthesia-guide-5ekh",
-      "https://dev.to/lilcaps2/runpod-pod-vs-digitalocean-l40s-droplet-break-even-calculator-elevenlabs-vs-synthesia-guide-5ekh"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/govind_yadav/i-built-codez-an-open-source-ai-coding-agent-in-rust-that-saves-85-on-every-task-39l",
-      "https://dev.to/govind_yadav/i-built-codez-an-open-source-ai-coding-agent-in-rust-that-saves-85-on-every-task-39l"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3",
-      "https://dev.to/oncrew/dec-2026-answering-service-pricing-index-97-vendors-ruby-hikes-to-255-1770mo-56e3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50970619",
-      "https://linjal.app/template/spectrum"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p",
       "https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p"
     ],
@@ -3508,6 +3452,62 @@
     "keys": [
       "community:https://dev.to/sebyx07/-2bjd",
       "https://dev.to/sebyx07/-2bjd"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51149719",
+      "https://tico.dev/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51148198",
+      "https://news.ycombinator.com/item?id=51148198"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51148136",
+      "https://github.com/ossianericson/netsentinel"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51147606",
+      "https://whimsy.fm/archive"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51147000",
+      "https://cogore.com/"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51145721",
+      "https://vnymay.github.io/Manicule"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51143592",
+      "https://eulerpool.com/financial-data-api"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51146964",
+      "https://news.ycombinator.com/item?id=51146964"
     ],
     "alerted": false
   }
