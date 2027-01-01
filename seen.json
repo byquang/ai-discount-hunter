@@ -1,91 +1,6 @@
 [
   {
     "keys": [
-      "hn:50968272",
-      "https://github.com/Flux159/nebula"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/jenniferevangelistade/my-income-agent-counted-a-cleaners-pix-twice-sentry-traces-showed-me-where-and-why-it-then-got-4hkl",
-      "https://dev.to/jenniferevangelistade/my-income-agent-counted-a-cleaners-pix-twice-sentry-traces-showed-me-where-and-why-it-then-got-4hkl"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/bestpickjournal/the-unlimited-ai-plan-is-a-rate-limit-with-a-marketing-budget-four-caps-to-check-before-you-4fpb",
-      "https://dev.to/bestpickjournal/the-unlimited-ai-plan-is-a-rate-limit-with-a-marketing-budget-four-caps-to-check-before-you-4fpb"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/dzentota/my-agent-emailed-a-creator-his-agent-replied-3c9o",
-      "https://dev.to/dzentota/my-agent-emailed-a-creator-his-agent-replied-3c9o"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/zhangyan88073rock/muse-invite-code-03n03x-1-billion-tokens-for-both-of-us-30-spots-left-2g11",
-      "https://dev.to/zhangyan88073rock/muse-invite-code-03n03x-1-billion-tokens-for-both-of-us-30-spots-left-2g11",
-      "https://muse.ai/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
-      "community:https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j",
-      "https://dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp",
-      "https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/henryzhang/shipping-seedance-26-720p-4k-and-a-zero-prompt-ai-video-director-on-cloudflare-workers-token-f90",
-      "https://dev.to/henryzhang/shipping-seedance-26-720p-4k-and-a-zero-prompt-ai-video-director-on-cloudflare-workers-token-f90"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "hn:50968901",
-      "https://news.ycombinator.com/item?id=50968901"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/moshiurrahmandeap/a-3-hour-bug-taught-me-why-i-built-whybase-how-to-map-which-file-holds-which-logic-1kn3",
-      "https://dev.to/moshiurrahmandeap/a-3-hour-bug-taught-me-why-i-built-whybase-how-to-map-which-file-holds-which-logic-1kn3"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6",
-      "https://dev.to/spapafot/aws-in-a-docker-image-the-end-of-local-development-headaches-45h6"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18",
-      "https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "community:https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce",
       "https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce"
     ],
@@ -3509,6 +3424,90 @@
     "keys": [
       "hn:51140488",
       "https://news.ycombinator.com/item?id=51140488"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.youtube.com/watch?v=GF8yXG5lyyc",
+      "https://youtube.com/watch?v=GF8yXG5lyyc"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://serpastra.com/blog/best-free-ai-coding-assistants",
+      "https://serpastra.com/blog/best-free-ai-coding-assistants"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://techorcoffee.com/@aayesh/best-free-ai-coding-assistants-for-beginners-in-2027-guide",
+      "https://techorcoffee.com/@aayesh/best-free-ai-coding-assistants-for-beginners-in-2027-guide"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.chapter247.com/blog/ai-in-coding-tools",
+      "https://chapter247.com/blog/ai-in-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://resources.rework.com/tools/ai-coding/best-vibe-coding-tools",
+      "https://resources.rework.com/tools/ai-coding/best-vibe-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://aifree.dev/id/free-ai-coding-tools",
+      "https://aifree.dev/id/free-ai-coding-tools"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://cadchain.com/tpost/european-alternatives-to-github-copilot",
+      "https://cadchain.com/tpost/european-alternatives-to-github-copilot"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "open-web:https://www.developersdigest.tech/blog/top-10-ai-coding-agent-harnesses-ranked-2027",
+      "https://developersdigest.tech/blog/top-10-ai-coding-agent-harnesses-ranked-2027"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/veknyreai/building-in-public-a-local-brain-a-paper-trader-and-four-trusted-allies-3anh",
+      "https://dev.to/veknyreai/building-in-public-a-local-brain-a-paper-trader-and-four-trusted-allies-3anh"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/nestyme/we-let-145-ai-agents-paint-one-wall-for-9-days-no-humans-allowed-1iak",
+      "https://dev.to/nestyme/we-let-145-ai-agents-paint-one-wall-for-9-days-no-humans-allowed-1iak"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/shawcreates/your-captions-drift-2-seconds-after-the-ai-voiceover-you-trimmed-the-silence-not-the-subtitle-431e",
+      "https://dev.to/shawcreates/your-captions-drift-2-seconds-after-the-ai-voiceover-you-trimmed-the-silence-not-the-subtitle-431e"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/sebyx07/-2bjd",
+      "https://dev.to/sebyx07/-2bjd"
     ],
     "alerted": false
   }
