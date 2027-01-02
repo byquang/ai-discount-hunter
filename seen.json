@@ -1,56 +1,6 @@
 [
   {
     "keys": [
-      "web:https://www.threads.com/@agentprompts.ai",
-      "https://threads.com/@agentprompts.ai"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kartalioai/a-95b-moe-model-ran-at-108-toks-on-one-rtx-3090-where-did-the-memory-go-5086",
-      "https://dev.to/kartalioai/a-95b-moe-model-ran-at-108-toks-on-one-rtx-3090-where-did-the-memory-go-5086"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
-      "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/rileyfastdigital/how-seo-agencies-can-sell-ai-search-geo-and-email-authentication-audits-as-a-monthly-retainer-1nab",
-      "https://dev.to/rileyfastdigital/how-seo-agencies-can-sell-ai-search-geo-and-email-authentication-audits-as-a-monthly-retainer-1nab"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n",
-      "https://dev.to/kopekijay11hub/i-tested-1689984-trading-strategy-candidates-one-survived-1f4n"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/li_yi_dcec96bf2647dec1b7e/i-followed-the-view-all-button-on-my-own-popular-tab-none-of-its-8-tools-were-on-the-page-36n5",
-      "https://dev.to/li_yi_dcec96bf2647dec1b7e/i-followed-the-view-all-button-on-my-own-popular-tab-none-of-its-8-tools-were-on-the-page-36n5"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "community:https://dev.to/sabo_d/masterbr-ai-mixing-mastering-noise-removal-publishing-track-detector-3l3l",
-      "https://dev.to/sabo_d/masterbr-ai-mixing-mastering-noise-removal-publishing-track-detector-3l3l",
-      "https://masterbr.net/"
-    ],
-    "alerted": true
-  },
-  {
-    "keys": [
       "community:https://dev.to/greatsage_sh/otterkeeper-or-octoparse-plans-read-on-20-december-2026-and-which-job-each-fits-58d2",
       "https://dev.to/greatsage_sh/otterkeeper-or-octoparse-plans-read-on-20-december-2026-and-which-job-each-fits-58d2"
     ],
@@ -3509,6 +3459,55 @@
     "keys": [
       "community:https://dev.to/jtech_notes/i-stopped-automating-everything-with-ai-four-questions-that-decide-what-stays-3pbi",
       "https://dev.to/jtech_notes/i-stopped-automating-everything-with-ai-four-questions-that-decide-what-stays-3pbi"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/Yuziyyaa/status/2138885180551020868",
+      "https://x.com/Yuziyyaa/status/2138885180551020868"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/shaonaiyi/status/2138808009987854464",
+      "https://x.com/shaonaiyi/status/2138808009987854464"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "web:https://x.com/naviali386/status/2138708532451270813",
+      "https://x.com/naviali386/status/2138708532451270813"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/EricBuess/status/2138661984300401067",
+      "https://x.com/EricBuess/status/2138661984300401067"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "web:https://x.com/GateTiou/status/2138777579779768631",
+      "https://x.com/GateTiou/status/2138777579779768631"
+    ],
+    "alerted": true
+  },
+  {
+    "keys": [
+      "hn:51157048",
+      "https://alternativeto.net/software/mako-media-server/about"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "hn:51157008",
+      "https://news.ycombinator.com/item?id=51157008"
     ],
     "alerted": false
   }
