@@ -1,27 +1,6 @@
 [
   {
     "keys": [
-      "web:https://x.com/Jackmudr/status/2133756218867175563",
-      "https://x.com/Jackmudr/status/2133756218867175563"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/rohanpaul_ai/status/2133716247632281843",
-      "https://x.com/rohanpaul_ai/status/2133716247632281843"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
-      "web:https://x.com/StudentOffersHQ/status/2133715171029950604",
-      "https://x.com/StudentOffersHQ/status/2133715171029950604"
-    ],
-    "alerted": false
-  },
-  {
-    "keys": [
       "web:https://www.threads.com/@agentprompts.ai",
       "https://threads.com/@agentprompts.ai"
     ],
@@ -3509,6 +3488,27 @@
     "keys": [
       "hn:51151143",
       "https://news.ycombinator.com/item?id=51151143"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/musiown/building-a-tiny-link-sharing-tool-for-ai-generated-tracks-lessons-from-beta-2kfl",
+      "https://dev.to/musiown/building-a-tiny-link-sharing-tool-for-ai-generated-tracks-lessons-from-beta-2kfl"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/kishore_asir_gnasekaran/sentinel-ai-mental-health-analysis-442m",
+      "https://dev.to/kishore_asir_gnasekaran/sentinel-ai-mental-health-analysis-442m"
+    ],
+    "alerted": false
+  },
+  {
+    "keys": [
+      "community:https://dev.to/jtech_notes/i-stopped-automating-everything-with-ai-four-questions-that-decide-what-stays-3pbi",
+      "https://dev.to/jtech_notes/i-stopped-automating-everything-with-ai-four-questions-that-decide-what-stays-3pbi"
     ],
     "alerted": false
   }
